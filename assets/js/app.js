@@ -80,8 +80,6 @@ window.SB = window.SB || {};
     var card = ui.el('div', { class: 'author-card' }, [ termBar, body ]);
 
     var musicCfg = cfg.music || {};
-    var audio = ui.el('audio', { id: 'music-audio', preload: 'none' });
-    if (musicCfg.src) audio.setAttribute('src', musicCfg.src);
     var music = ui.el('div', { class: 'music-player' }, [
       ui.el('div', { class: 'music-head' }, [
         ui.el('span', { class: 'music-icon', text: '🎵' }),
@@ -94,8 +92,7 @@ window.SB = window.SB || {};
       ui.el('div', { class: 'music-row' }, [
         ui.el('button', { class: 'music-btn', id: 'music-toggle', type: 'button', text: '▶' }),
         ui.el('span', { class: 'music-time', id: 'music-time', text: '00:00' })
-      ]),
-      audio
+      ])
     ]);
 
     var sideBlock = ui.el('div', { class: 'side-block' }, [ ui.el('div', { class: 'side-title', text: '// 标签云' }) ]);
@@ -137,29 +134,6 @@ window.SB = window.SB || {};
     tick();
   }
 
-  function initMusic() {
-    var audio = document.getElementById('music-audio');
-    var btn = document.getElementById('music-toggle');
-    var prog = document.getElementById('music-progress');
-    var time = document.getElementById('music-time');
-    var title = document.getElementById('music-title');
-    var sub = document.getElementById('music-sub');
-    if (!audio || !btn) return;
-    function fmt(s){ if(!isFinite(s)||isNaN(s)) return 'LIVE'; var m=Math.floor(s/60), ss=Math.floor(s%60); return (m<10?'0':'')+m+':'+(ss<10?'0':'')+ss; }
-    btn.addEventListener('click', function(){
-      if (!audio.src) { sub.textContent='// no signal'; return; }
-      if (audio.paused) {
-        audio.play().then(function(){ btn.textContent='⏸'; }).catch(function(){ sub.textContent='播放被拒绝/跨域'; });
-      } else { audio.pause(); btn.textContent='▶'; }
-    });
-    audio.addEventListener('timeupdate', function(){
-      if (isFinite(audio.duration) && audio.duration) prog.style.width = (audio.currentTime/audio.duration*100)+'%';
-      time.textContent = fmt(audio.currentTime);
-    });
-    audio.addEventListener('ended', function(){ btn.textContent='▶'; prog.style.width='0'; });
-    audio.addEventListener('error', function(){ sub.textContent='// no signal'; });
-  }
-
   async function boot() {
     initTheme();
     setFooter();
@@ -187,7 +161,7 @@ window.SB = window.SB || {};
     renderSidebar();
     if (SB.matrix && SB.matrix.start) SB.matrix.start();
     initTypewriter();
-    initMusic();
+    if (SB.music) SB.music.init({ root: document.querySelector('.music-player') });
     await SB.router.start(document.getElementById('app'));
   }
 
