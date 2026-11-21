@@ -13,6 +13,7 @@ SB.config = {
   music: {
     // 本地离线音源（放 assets/audio/ 下，填相对路径即可）。数组可放多首，顺序播放、循环。
     local: [
+      { title: '爱的故事上集 (DJ版)', artist: '梦涵', src: 'assets/audio/love-story-dj.mp3' },
       { title: 'Ambient Drone', artist: '内置氛围音', src: 'assets/audio/ambient-drone.mp3' }
     ],
     // 在线电台音源（本地文件不可用时才轮到，可留空数组 [] 完全禁用网络流）
