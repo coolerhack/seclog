@@ -11,16 +11,12 @@ SB.config = {
     email: 'k4@seclog.dev'
   },
   music: {
-    // 本地离线音源（放 assets/audio/ 下，填相对路径即可）。数组可放多首，顺序播放、循环。
+    // 本地离线音源：只保留这一首，不再降级到氛围音或网络电台。
     local: [
-      { title: '爱的故事上集 (DJ版)', artist: '梦涵', src: 'assets/audio/love-story-dj.mp3' },
-      { title: 'Ambient Drone', artist: '内置氛围音', src: 'assets/audio/ambient-drone.mp3' }
+      { title: '爱的故事上集 (DJ版)', artist: '梦涵', src: 'assets/audio/love-story-dj.mp3' }
     ],
-    // 在线电台音源（本地文件不可用时才轮到，可留空数组 [] 完全禁用网络流）
-    sources: [
-      { title: 'Drone Zone', artist: 'SomaFM', src: 'https://ice1.somafm.com/dronezone-128-mp3' },
-      { title: 'Drone Zone', artist: 'SomaFM · 备用', src: 'https://ice2.somafm.com/dronezone-128-mp3' }
-    ]
+    // 无网络源：加载失败时播放器会明确报错，不再偷偷切换。
+    sources: []
   },
   postsPath: 'content/posts',
   aboutPath: 'content/about.md',
