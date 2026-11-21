@@ -1,7 +1,87 @@
 {
-  "generatedAt": "2026-10-21T16:01:41.114Z",
-  "count": 5,
+  "generatedAt": "2026-11-21T06:07:08.872Z",
+  "count": 10,
   "posts": [
+    {
+      "id": 1006,
+      "slug": "1006-cve-2026-119977-wordpress-toctou-rce",
+      "title": "CVE-2026-119977 深度分析：WordPress 升级窗口的 TOCTOU 竞争条件 RCE",
+      "date": "2026-11-21",
+      "tags": [
+        "CVE分析",
+        "Web安全",
+        "漏洞复现"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "一个潜伏了 18 年的漏洞，藏在 WordPress 每次「升级核心」都会走的那条路径里。本文从竞态条件的成因讲到可落地的检测规则与自查脚本——全部是防守方能直接用的东西。",
+      "file": "content/posts/1006-cve-2026-119977-wordpress-toctou-rce.md"
+    },
+    {
+      "id": 1007,
+      "slug": "1007-cve-2026-116366-clickhouse-unauth-rce",
+      "title": "CVE-2026-116366：ClickHouse 未认证 RCE 的资产排查与端口收敛",
+      "date": "2026-11-21",
+      "tags": [
+        "CVE分析",
+        "数据库安全",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "CVSS 9.5、无需认证、无需交互，访问监听端口即可触发。更要命的是 ClickHouse 常作为可观测性/AI 应用的数据底座被内置在第三方产品里——你以为自己没有 ClickHouse，其实 Sentry、PostHog、Langfu…",
+      "file": "content/posts/1007-cve-2026-116366-clickhouse-unauth-rce.md"
+    },
+    {
+      "id": 1008,
+      "slug": "1008-cve-2026-116331-postgresql-type-confusion-rce",
+      "title": "CVE-2026-116331：PostgreSQL 类型混淆 RCE 与「窄授权不等于安全边界」",
+      "date": "2026-11-21",
+      "tags": [
+        "CVE分析",
+        "数据库安全",
+        "权限治理"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "一个只有 TEMPORARY 权限、连一张业务表都读不到的账号，凭什么能在数据库服务器上执行系统命令？Depthfirst 研究员 Zheng Yu 的这组 PoC 把这个看似反直觉的问题摆到了台面上，也顺手推翻了很多团队「SQL 权限收紧…",
+      "file": "content/posts/1008-cve-2026-116331-postgresql-type-confusion-rce.md"
+    },
+    {
+      "id": 1009,
+      "slug": "1009-cve-2026-129289-php-fpm-request-smuggling",
+      "title": "CVE-2026-129289：PHP-FPM 请求走私 RCE 的成因与配置自查",
+      "date": "2026-11-21",
+      "tags": [
+        "CVE分析",
+        "Web安全",
+        "中间件"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "「请求走私」这个词大多出现在 HTTP 代理层，但这次它出现在了 Web 服务器和 PHP-FPM 之间的 FastCGI 通道里。一个未认证的 multipart 请求，配合连接复用，就能伪造后端 FastCGI 请求并控制 SCRIPT…",
+      "file": "content/posts/1009-cve-2026-129289-php-fpm-request-smuggling.md"
+    },
+    {
+      "id": 1010,
+      "slug": "1010-cve-2026-132825-ruby2shell-regexp-memory",
+      "title": "Ruby2Shell 与正则引擎七连漏洞：CVE-2026-132825 的触发条件与排查",
+      "date": "2026-11-21",
+      "tags": [
+        "CVE分析",
+        "应用安全",
+        "代码审计"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-11-18，Ruby 团队一次性修了 7 个字符串/正则相关的内存漏洞，其中 5 个有可证明 RCE 的 PoC。最特殊的那个后来拿到了编号 CVE-2026-132825，江湖人称 Ruby2Shell——它不需要攻击者控制正则…",
+      "file": "content/posts/1010-cve-2026-132825-ruby2shell-regexp-memory.md"
+    },
     {
       "id": 1005,
       "slug": "1005-ctf-sql-injection-waf",

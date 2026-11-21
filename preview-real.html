@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SecLog · 琥珀黑客风 + 大图 banner + 音乐播放器（快照）</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/"><span class="brand-mark">▌</span><span class="brand-name">SecLog</span><span class="brand-suffix">_</span></a>
+      <nav class="nav">
+        <a href="#/" class="active">首页</a>
+        <a href="#/about">关于</a>
+        <a href="https://github.com/coolerhack/seclog" class="ext">GitHub</a>
+        <button class="icon-btn" type="button">🌓</button>
+      </nav>
+    </div>
+    <div class="container search-bar">
+      <span class="search-prompt">grep&gt;</span>
+      <input type="search" placeholder="搜索文章标题 / 标签…" />
+    </div>
+  </header>
+
+  <div class="layout container">
+    <!-- 侧边栏：作者卡 + 打字机 + 音乐播放器 + 标签云 -->
+    <aside class="sidebar" aria-label="站点信息">
+      <div class="author-card">
+        <div class="term-bar">
+          <span class="win-dot"></span><span class="win-dot"></span><span class="win-dot"></span>
+          <span class="term-title">~/seclog — zsh</span>
+        </div>
+        <div class="author-body">
+          <div class="author-avatar">🛡️</div>
+          <div class="author-name">K4</div>
+          <div class="author-handle">@k4</div>
+          <p class="author-bio">一线安全研究员，关注 Web 安全、渗透测试与威胁狩猎。</p>
+          <div class="author-stats">
+            <div class="stat"><span class="num">5</span><span class="label">文章</span></div>
+            <div class="stat"><span class="num">15</span><span class="label">标签</span></div>
+          </div>
+          <div class="author-links">
+            <a href="https://github.com/coolerhack" target="_blank" rel="noopener">▸ GitHub</a>
+            <a href="mailto:k4@seclog.dev">▸ Email</a>
+            <a href="https://github.com/coolerhack/seclog" target="_blank" rel="noopener">▸ 仓库</a>
+          </div>
+          <div class="typewriter">&gt; 系统初始化完成...<span class="tw-cursor">█</span></div>
+        </div>
+      </div>
+
+      <div class="music-player">
+        <div class="music-head">
+          <span class="music-icon">🎵</span>
+          <div class="music-meta">
+            <div class="music-title">Drone Zone</div>
+            <div class="music-sub">SomaFM</div>
+          </div>
+        </div>
+        <div class="music-bar"><div class="music-progress" style="width:32%"></div></div>
+        <div class="music-row">
+          <button class="music-btn" type="button">▶</button>
+          <span class="music-time">LIVE</span>
+        </div>
+      </div>
+
+      <div class="side-block">
+        <div class="side-title">// 标签云</div>
+        <div class="tag-cloud">
+          <a class="tag-pill" href="#">Web安全</a><a class="tag-pill" href="#">渗透测试</a>
+          <a class="tag-pill" href="#">CTF</a><a class="tag-pill" href="#">密码学</a>
+          <a class="tag-pill" href="#">应急响应</a><a class="tag-pill" href="#">工具</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 主内容：黑客大图 banner + 文章列表 -->
+    <main id="app" class="content">
+      <section class="hero hero-banner">
+        <div class="term-line"><span class="prompt">visitor@seclog</span>:<span class="path">~</span>$ ./boot --banner</div>
+        <h1 class="banner-title">SECLOG</h1>
+        <p class="tagline">网络安全个人博客 · 攻防笔记与实战复盘</p>
+        <div class="hero-meta">
+          <span class="tag-pill">5 篇文章</span><span class="tag-pill">15 个标签</span><span class="tag-pill">静态 · 零构建</span>
+        </div>
+      </section>
+
+      <div class="section-title"><h2>## 最新文章</h2><span class="count">5 篇</span></div>
+      <div class="post-list">
+        <a class="post-card" href="#/post/1005">
+          <div class="pc-top"><h3>CTF Web 入门：SQL 注入从零到绕过 WAF</h3><span class="pc-date">2026-10-15</span></div>
+          <p class="pc-excerpt">从最基础的 UNION 注入讲起，逐步覆盖布尔盲注、时间盲注，以及实战中常见的 WAF 绕过姿势与编码技巧。</p>
+          <div class="pc-tags"><span class="tag-pill">CTF</span><span class="tag-pill">Web安全</span><span class="tag-pill">SQL注入</span></div>
+        </a>
+        <a class="post-card" href="#/post/1004">
+          <div class="pc-top"><h3>Burp Suite 实战技巧：提升渗透测试效率的 10 个配置</h3><span class="pc-date">2026-10-08</span></div>
+          <p class="pc-excerpt">整理日常渗透中最常用的 Burp 配置：快捷宏、Intruder 负载、Match/Replace 与被动扫描插件，显著提速。</p>
+          <div class="pc-tags"><span class="tag-pill">渗透测试</span><span class="tag-pill">工具</span></div>
+        </a>
+        <a class="post-card" href="#/post/1003">
+          <div class="pc-top"><h3>一次应急响应实录：Linux 服务器挖矿木马处置全流程</h3><span class="pc-date">2026-09-25</span></div>
+          <p class="pc-excerpt">从告警到溯源：进程排查、持久化定位、横向移动分析到清理与加固，给出可复用的处置清单。</p>
+          <div class="pc-tags"><span class="tag-pill">应急响应</span><span class="tag-pill">Linux</span></div>
+        </a>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 K4 · SecLog</span>
+      <span class="footer-meta">// 静态站点 · 零构建 · 黑客精神</span>
+    </div>
+  </footer>
+</body>
+</html>

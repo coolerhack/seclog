@@ -80,8 +80,14 @@ function check(name, cond) {
 (async function run() {
   await settle(400);
 
+  // 从 manifest 动态读取预期数量，避免文章增减时硬编码断言失效
+  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/posts/manifest.json'), 'utf8'));
+  const expectedPosts = (manifest.posts || []).filter(function (p) {
+    return p.status !== 'hidden' && (!p.status || p.status === 'published');
+  }).length;
+
   check('SB 命名空间已初始化', !!window.SB && !!window.SB.store);
-  check('清单解析出 5 篇已发布文章', window.SB.store.published().length === 5);
+  check('清单解析出 ' + expectedPosts + ' 篇已发布文章', window.SB.store.published().length === expectedPosts);
   check('标签集合非空', window.SB.store.tags().length > 0);
   check('store.filter("CTF") 命中 1 篇', window.SB.store.filter('CTF').length === 1);
 
@@ -89,7 +95,7 @@ function check(name, cond) {
   window.SB.router.go('#/');
   await settle(200);
   const cards = window.document.querySelectorAll('#app .post-card');
-  check('首页渲染 5 张卡片', cards.length === 5);
+  check('首页渲染 ' + expectedPosts + ' 张卡片', cards.length === expectedPosts);
   check('首页含 hero 标题', !!window.document.querySelector('#app .hero h1'));
   check('首页含标签云', window.document.querySelectorAll('#app .tag-cloud .tag-pill').length > 0);
 
