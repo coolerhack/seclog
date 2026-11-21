@@ -91,6 +91,8 @@ window.SB = window.SB || {};
       ui.el('div', { class: 'music-bar' }, [ ui.el('div', { class: 'music-progress', id: 'music-progress' }) ]),
       ui.el('div', { class: 'music-row' }, [
         ui.el('button', { class: 'music-btn', id: 'music-toggle', type: 'button', text: '▶' }),
+        ui.el('button', { class: 'music-skip', id: 'music-prev', type: 'button', text: '⏮', title: '上一首' }),
+        ui.el('button', { class: 'music-skip', id: 'music-next', type: 'button', text: '⏭', title: '下一首' }),
         ui.el('span', { class: 'music-time', id: 'music-time', text: '00:00' })
       ])
     ]);

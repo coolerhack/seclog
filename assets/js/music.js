@@ -1,31 +1,29 @@
 window.SB = window.SB || {};
 
 /**
- * 通用音乐播放器：多 Stream 音源容错 + Web Audio 合成音兜底。
- * 真实站点（app.js 动态渲染侧边栏）与静态快照（preview-real.html）共用。
- * DOM 约定：容器 .music-player 内含 .music-btn / .music-title / .music-sub / .music-time / .music-progress。
+ * 通用音乐播放器：本地离线文件（主）→ 在线 Stream（备）→ Web Audio 合成音（兜底）。
+ * 真实站点（app.js 动态渲染）与静态快照（preview-real.html）共用。
+ * DOM 约定：.music-player 内含 .music-btn / .music-title / .music-sub / .music-time / .music-progress；
+ *   可选 .music-prev / .music-next 按钮。
  */
 (function () {
   'use strict';
 
   var S = {
-    root: null, btn: null, titleEl: null, subEl: null, timeEl: null, progEl: null,
+    root: null, btn: null, prevBtn: null, nextBtn: null,
+    titleEl: null, subEl: null, timeEl: null, progEl: null,
     audio: null, ctx: null, master: null, nodes: [],
-    sources: [], idx: 0,
-    mode: 'idle',           // idle | stream | synth
+    local: [], streams: [], playlist: [], trackIdx: 0,
+    mode: 'idle',           // idle | local | stream | synth
     initialized: false,
     defaultTitle: '', defaultSub: ''
   };
 
-  function builtinSources() {
-    var cfg = (window.SB && SB.config && SB.config.music) || {};
-    var list = [];
-    if (cfg.sources && cfg.sources.length) list = cfg.sources.slice();
-    else if (cfg.src) list.push({ title: cfg.title || 'Drone Zone', artist: cfg.artist || 'SomaFM', src: cfg.src });
-    // 内置备用流（公开电台），主源失败时自动切换
-    var has = list.some(function (s) { return /ice2\.somafm\.com/.test(s.src || ''); });
-    if (!has) list.push({ title: 'Drone Zone', artist: 'SomaFM · 备用线路', src: 'https://ice2.somafm.com/dronezone-128-mp3' });
-    return list;
+  function cfgMusic() { return (window.SB && SB.config && SB.config.music) || {}; }
+
+  function normList(arr) {
+    if (!Array.isArray(arr)) return [];
+    return arr.filter(function (s) { return s && s.src; });
   }
 
   function setUI(title, sub, time) {
@@ -38,6 +36,12 @@ window.SB = window.SB || {};
     if (!S.progEl) return;
     S.progEl.style.width = pct + '%';
     S.progEl.classList.toggle('live', !!live);
+  }
+
+  function fmtTime(sec) {
+    if (!isFinite(sec) || isNaN(sec) || sec < 0) return '00:00';
+    var m = Math.floor(sec / 60), s = Math.floor(sec % 60);
+    return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
   }
 
   function stopAudio() {
@@ -74,7 +78,7 @@ window.SB = window.SB || {};
     setProgress(0, false);
   }
 
-  /** Web Audio 合成环境音：完全离线可用，作为所有 Stream 失败时的最终兜底 */
+  /** Web Audio 合成环境音：所有音源都不可用时的最终兜底，无需文件与网络 */
   function startSynth(reason) {
     var AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) {
@@ -93,7 +97,6 @@ window.SB = window.SB || {};
       master.connect(filter);
       filter.connect(ctx.destination);
 
-      // A 小调氛围和弦 + 缓慢 LFO，听感柔和
       var freqs = [110, 164.81, 220, 261.63];
       freqs.forEach(function (f, i) {
         var osc = ctx.createOscillator();
@@ -127,79 +130,112 @@ window.SB = window.SB || {};
     }
   }
 
-  function tryStream(i) {
-    if (i >= S.sources.length) { startSynth('网络不可用'); return; }
-    var src = S.sources[i];
-    if (!src || !src.src) { tryStream(i + 1); return; }
-
-    setUI(src.title || '连接中…', '正在连接 ' + (src.artist || 'Stream') + '…', '···');
+  /** 播放本地/在线音源。isLocal=true 时支持进度、时长与曲目切换 */
+  function playSource(src, isLocal, onFail) {
+    if (!src || !src.src) { onFail(); return; }
+    setUI(src.title || '加载中…', isLocal ? (src.artist || '本地') + ' · 读取中' : '正在连接 ' + (src.artist || 'Stream') + '…', '···');
     var audio = new Audio();
-    audio.preload = 'none';
+    audio.preload = isLocal ? 'metadata' : 'none';
     S.audio = audio;
     var settled = false;
 
     var onPlaying = function () {
       if (settled) return;
       settled = true;
-      S.mode = 'stream';
+      S.mode = isLocal ? 'local' : 'stream';
       if (S.btn) S.btn.textContent = '⏸';
-      setUI(src.title, (src.artist || 'Stream') + ' · 在线', 'LIVE');
-      setProgress(100, true);
-      audio.addEventListener('timeupdate', function () {
-        if (S.timeEl) S.timeEl.textContent = 'LIVE';
-      });
+      setUI(src.title, (src.artist || (isLocal ? '本地' : 'Stream')) + (isLocal ? ' · 离线' : ' · 在线'), isLocal ? '00:00' : 'LIVE');
+      setProgress(0, !isLocal);
+
+      if (isLocal) {
+        audio.addEventListener('timeupdate', function () {
+          if (S.timeEl) S.timeEl.textContent = fmtTime(audio.currentTime) + ' / ' + (isFinite(audio.duration) ? fmtTime(audio.duration) : '??:??');
+          if (S.progEl && isFinite(audio.duration) && audio.duration) S.progEl.style.width = (audio.currentTime / audio.duration * 100) + '%';
+        });
+        audio.addEventListener('ended', function () {
+          // 统一列表顺序播放、循环
+          S.trackIdx = (S.trackIdx + 1) % S.playlist.length;
+          playTrack(S.trackIdx);
+        });
+      } else {
+        audio.addEventListener('timeupdate', function () { if (S.timeEl) S.timeEl.textContent = 'LIVE'; });
+      }
     };
     var onFail = function () {
       if (settled) return;
       settled = true;
       try { audio.pause(); } catch (e) {}
       if (S.audio === audio) S.audio = null;
-      tryStream(i + 1);
+      onFail();
     };
 
     audio.addEventListener('playing', onPlaying);
     audio.addEventListener('error', onFail);
-    audio.addEventListener('stalled', function () { if (!settled) onFail(); });
+    if (!isLocal) audio.addEventListener('stalled', function () { if (!settled) onFail(); });
     audio.src = src.src;
     var p = audio.play();
     if (p && typeof p.catch === 'function') p.catch(onFail);
-    // 8 秒未开始播放视为失败，切换下一源
-    setTimeout(function () { if (!settled) onFail(); }, 8000);
+    if (!isLocal) setTimeout(function () { if (!settled) onFail(); }, 8000);
+  }
+
+  /** 按统一列表索引播放；失败则顺延下一首，全部失败降级合成音 */
+  function playTrack(i) {
+    if (i >= S.playlist.length) { startSynth('音源均不可用'); return; }
+    var t = S.playlist[i];
+    S.trackIdx = i;
+    playSource(t, !!t._local, function () { playTrack(i + 1); });
   }
 
   function toggle() {
-    if (S.mode === 'stream' || S.mode === 'synth') { stopAll(); return; }
-    S.idx = 0;
-    tryStream(0);
+    if (S.mode !== 'idle') { stopAll(); return; }
+    if (S.playlist.length) playTrack(0);
+    else startSynth();
+  }
+
+  function switchTrack(dir) {
+    if (S.mode === 'synth' || !S.playlist.length) return;
+    stopAudio();
+    var i = (S.trackIdx + dir + S.playlist.length) % S.playlist.length;
+    playTrack(i);
   }
 
   function init(opts) {
     opts = opts || {};
-    var root = opts.root || (document.querySelector('.music-player'));
+    var root = opts.root || document.querySelector('.music-player');
     if (!root) return false;
     var btn = opts.btn || root.querySelector('.music-btn');
     if (!btn) return false;
     if (S.initialized && S.btn === btn) return true;
 
+    var m = cfgMusic();
     S.root = root;
     S.btn = btn;
-    S.titleEl = opts.titleEl || root.querySelector('.music-title');
-    S.subEl = opts.subEl || root.querySelector('.music-sub');
-    S.timeEl = opts.timeEl || root.querySelector('.music-time');
-    S.progEl = opts.progEl || root.querySelector('.music-progress');
+    S.prevBtn = root.querySelector('.music-prev');
+    S.nextBtn = root.querySelector('.music-next');
+    S.titleEl = root.querySelector('.music-title');
+    S.subEl = root.querySelector('.music-sub');
+    S.timeEl = root.querySelector('.music-time');
+    S.progEl = root.querySelector('.music-progress');
     S.defaultTitle = S.titleEl ? S.titleEl.textContent : 'Ambient';
     S.defaultSub = S.subEl ? S.subEl.textContent : 'offline';
-    S.sources = (opts.sources && opts.sources.length) ? opts.sources : builtinSources();
+
+    S.local = normList(opts.local || m.local || (m.src ? [{ title: m.title, artist: m.artist, src: m.src }] : []));
+    S.streams = normList(opts.sources || m.sources || []);
+    S.local.forEach(function (t) { t._local = true; });
+    S.streams.forEach(function (t) { t._local = false; });
+    S.playlist = S.local.concat(S.streams);
     S.initialized = true;
 
     btn.addEventListener('click', toggle);
-    setUI(S.defaultTitle, '点击播放 · ' + S.sources.length + ' 个音源', '00:00');
+    if (S.prevBtn) S.prevBtn.addEventListener('click', function () { switchTrack(-1); });
+    if (S.nextBtn) S.nextBtn.addEventListener('click', function () { switchTrack(1); });
+
+    setUI(S.defaultTitle, S.local.length ? (S.defaultSub + ' · ' + S.local.length + ' 首离线') : ('点击播放 · ' + S.playlist.length + ' 个音源'), '00:00');
     return true;
   }
 
   SB.music = { init: init, stop: stopAll };
 
-  // 静态快照页：DOM 就绪后自动接上播放器
   function autoInit() {
     if (!document.querySelector('.music-player .music-btn')) return;
     init();

@@ -11,9 +11,15 @@ SB.config = {
     email: 'k4@seclog.dev'
   },
   music: {
-    title: 'Drone Zone',
-    artist: 'SomaFM',
-    src: 'https://ice1.somafm.com/dronezone-128-mp3'
+    // 本地离线音源（放 assets/audio/ 下，填相对路径即可）。数组可放多首，顺序播放、循环。
+    local: [
+      { title: 'Ambient Drone', artist: '内置氛围音', src: 'assets/audio/ambient-drone.mp3' }
+    ],
+    // 在线电台音源（本地文件不可用时才轮到，可留空数组 [] 完全禁用网络流）
+    sources: [
+      { title: 'Drone Zone', artist: 'SomaFM', src: 'https://ice1.somafm.com/dronezone-128-mp3' },
+      { title: 'Drone Zone', artist: 'SomaFM · 备用', src: 'https://ice2.somafm.com/dronezone-128-mp3' }
+    ]
   },
   postsPath: 'content/posts',
   aboutPath: 'content/about.md',
