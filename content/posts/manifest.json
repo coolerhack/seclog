@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-24T12:38:59.657Z",
-  "count": 15,
+  "generatedAt": "2026-11-24T12:46:19.411Z",
+  "count": 20,
   "posts": [
     {
       "id": 1011,
@@ -85,6 +85,90 @@
       "cover": "null",
       "excerpt": "不是所有值得修的漏洞都是 9.8 分。PostgreSQL 11 月 12 日发布的 18.7 / 17.12 / 16.16 / 15.20 / 14.25 中，CVE-2026-116327 只有 4.3 分，但它打的是「视图遮挡敏感列…",
       "file": "content/posts/1015-cve-2026-116327-postgresql-security-barrier.md"
+    },
+    {
+      "id": 1016,
+      "slug": "1016-cve-2026-19868-sonicwall-sslvpn-saml-bypass",
+      "title": "CVE-2026-19868：SonicWall SSLVPN SAML 认证绕过的版本核查与登录日志排查",
+      "date": "2026-11-24",
+      "tags": [
+        "CVE分析",
+        "网络设备",
+        "身份认证",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "一个已经进入 CISA 已知被利用漏洞（KEV）目录的认证绕过，往往比一个 9.8 分但无人利用的 RCE 更值得今晚就处理。CVE-2026-19868 正是这一类：它打在 SonicWall SonicOS 的 SSLVPN 登录流程上…",
+      "file": "content/posts/1016-cve-2026-19868-sonicwall-sslvpn-saml-bypass.md"
+    },
+    {
+      "id": 1017,
+      "slug": "1017-cve-2026-118383-mongodb-replication-uaf",
+      "title": "CVE-2026-118383：MongoDB 副本集主节点切换 UAF 的版本盘点与端口收敛",
+      "date": "2026-11-24",
+      "tags": [
+        "CVE分析",
+        "数据库安全",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "9.5 分、无需认证、无需交互，但攻击者自己看不到触发结果——CVE-2026-118383 是那种\"更难被发现、因此更容易被拖延\"的漏洞。MongoDB 于 2026-11-10 发布安全更新，修复了副本集主节点在追平（catch-up）…",
+      "file": "content/posts/1017-cve-2026-118383-mongodb-replication-uaf.md"
+    },
+    {
+      "id": 1018,
+      "slug": "1018-cve-2026-126187-react-server-components-rce",
+      "title": "CVE-2026-126187：React Server Components 未认证 RCE 的依赖盘点与版本收敛",
+      "date": "2026-11-24",
+      "tags": [
+        "CVE分析",
+        "前端安全",
+        "Node.js",
+        "供应链"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "最容易被漏掉的 RCE，是那种\"应用代码一行没改，风险却已经存在\"的漏洞。CVE-2026-126187（GHSA-xqc2-xf4c-x3h3）正是如此：它位于 React Server Components 的三个服务端包中，框架自动暴…",
+      "file": "content/posts/1018-cve-2026-126187-react-server-components-rce.md"
+    },
+    {
+      "id": 1019,
+      "slug": "1019-cve-2026-111760-git-recursive-clone-rce",
+      "title": "CVE-2026-111760：Git 递归克隆竞态 RCE 的版本核对与 CI 运行器加固",
+      "date": "2026-11-24",
+      "tags": [
+        "CVE分析",
+        "DevOps安全",
+        "供应链",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "一个藏在\"克隆\"这个最日常操作里的 RCE，往往比服务器漏洞更难收敛——因为 Git 不只在开发机上，它还在每一台 CI 运行器、每一个构建镜像里。CVE-2026-111760 是 Git 索引处理中的整数截断漏洞：一个极长路径在安全检查…",
+      "file": "content/posts/1019-cve-2026-111760-git-recursive-clone-rce.md"
+    },
+    {
+      "id": 1020,
+      "slug": "1020-cve-2026-111423-krb5-pac-checksum-bypass",
+      "title": "CVE-2026-111423：MIT krb5 PAC 校验绕过的版本核对与授权数据审计",
+      "date": "2026-11-24",
+      "tags": [
+        "CVE分析",
+        "身份认证",
+        "基础设施",
+        "权限治理"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "不是所有严重的认证问题都有 9 分。CVE-2026-111423 只有 CVSS 4.2，但它打在 Kerberos PAC（特权属性证书）的校验逻辑上——而 PAC 正是很多企业把 AD 组映射成应用权限的依据。MIT 于 2026-1…",
+      "file": "content/posts/1020-cve-2026-111423-krb5-pac-checksum-bypass.md"
     },
     {
       "id": 1006,
