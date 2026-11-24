@@ -1,7 +1,91 @@
 {
-  "generatedAt": "2026-11-21T06:07:08.872Z",
-  "count": 10,
+  "generatedAt": "2026-11-24T12:38:59.657Z",
+  "count": 15,
   "posts": [
+    {
+      "id": 1011,
+      "slug": "1011-cve-2026-119618-apache-http2-rce",
+      "title": "CVE-2026-119618：Apache HTTP/2 竞态条件 RCE 的版本盘点与协议收敛",
+      "date": "2026-11-24",
+      "tags": [
+        "CVE分析",
+        "Web安全",
+        "中间件",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 11 日，Apache 发布 HTTP Server 2.4.71，修复了 modhttp2 中一个由并发竞态导致的堆内存破坏漏洞。它的特殊之处在于：触发条件不是畸形协议包，而是「正常 HTTP/2 请求 + 恰好填…",
+      "file": "content/posts/1011-cve-2026-119618-apache-http2-rce.md"
+    },
+    {
+      "id": 1012,
+      "slug": "1012-cve-2026-114938-java4shell-base64-oob",
+      "title": "CVE-2026-114938（Java4Shell）：OpenJDK Base64 解码越界写的排查与缓解",
+      "date": "2026-11-24",
+      "tags": [
+        "CVE分析",
+        "Java安全",
+        "运行时安全",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 17 日，Oracle Critical Patch Update 中修复了 CVE-2026-114938，研究团队把它命名为 Java4Shell。它不在业务代码里，而在 JVM 为性能手写的 Base64 解码…",
+      "file": "content/posts/1012-cve-2026-114938-java4shell-base64-oob.md"
+    },
+    {
+      "id": 1013,
+      "slug": "1013-cve-2026-129316-dokploy-websocket-auth-bypass",
+      "title": "CVE-2026-129316：Dokploy WebSocket 授权绕过从成员到宿主机 root 的自查",
+      "date": "2026-11-24",
+      "tags": [
+        "CVE分析",
+        "云原生",
+        "权限治理",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "自托管 PaaS 的权限边界一旦失守，损失通常不止一个应用。GitHub Advisory 在 11 月披露的 CVE-2026-129316 就是一个典型：一个只拥有「自己某个服务读权限」的普通成员，可以通过 WebSocket 接口触达…",
+      "file": "content/posts/1013-cve-2026-129316-dokploy-websocket-auth-bypass.md"
+    },
+    {
+      "id": 1014,
+      "slug": "1014-cve-2026-126261-fortimanager-fgfm-rce",
+      "title": "CVE-2026-126261：FortiManager FGFM 未授权 RCE 的管理面收敛",
+      "date": "2026-11-24",
+      "tags": [
+        "CVE分析",
+        "网络设备",
+        "应急响应",
+        "权限治理"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "FortiManager 是很多企业网络里「管所有防火墙的那台设备」。2026 年 11 月 10 日 Fortinet PSIRT 批次的 CVE-2026-126261，正好打在它与 FortiGate 通信的 FGFM 协议上：无需认…",
+      "file": "content/posts/1014-cve-2026-126261-fortimanager-fgfm-rce.md"
+    },
+    {
+      "id": 1015,
+      "slug": "1015-cve-2026-116327-postgresql-security-barrier",
+      "title": "CVE-2026-116327：PostgreSQL security_barrier 视图信息泄露的排查与加固",
+      "date": "2026-11-24",
+      "tags": [
+        "CVE分析",
+        "数据库安全",
+        "权限治理"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "不是所有值得修的漏洞都是 9.8 分。PostgreSQL 11 月 12 日发布的 18.7 / 17.12 / 16.16 / 15.20 / 14.25 中，CVE-2026-116327 只有 4.3 分，但它打的是「视图遮挡敏感列…",
+      "file": "content/posts/1015-cve-2026-116327-postgresql-security-barrier.md"
+    },
     {
       "id": 1006,
       "slug": "1006-cve-2026-119977-wordpress-toctou-rce",
