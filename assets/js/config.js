@@ -2,6 +2,7 @@ window.SB = window.SB || {};
 
 SB.config = {
   siteUrl: 'https://coolerhack.github.io/seclog/',
+  pageSize: 10,
   title: 'SecLog',
   tagline: '网络安全个人博客 · 攻防笔记与实战复盘',
   author: 'K4',

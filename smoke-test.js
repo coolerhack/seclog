@@ -96,9 +96,24 @@ function check(name, cond) {
   window.SB.router.go('#/');
   await settle(200);
   const cards = window.document.querySelectorAll('#app .post-card');
-  check('首页渲染 ' + expectedPosts + ' 张卡片', cards.length === expectedPosts);
+  const pageSize = window.SB.config.pageSize || 10;
+  check('首页分页：只渲染第一页 ' + Math.min(pageSize, expectedPosts) + ' 张卡片', cards.length === Math.min(pageSize, expectedPosts));
+  check('首页显示分页导航', !!window.document.querySelector('#app .pagination'));
+  check('页码数为 ' + Math.ceil(expectedPosts / pageSize), window.document.querySelectorAll('#app .page-link').length >= Math.min(5, Math.ceil(expectedPosts / pageSize)));
   check('首页含 hero 标题', !!window.document.querySelector('#app .hero h1'));
   check('全站不再渲染标签云（首页+侧栏均无）', window.document.querySelectorAll('.tag-cloud').length === 0);
+
+  // 分页第二页
+  const firstTitle = cards[0] ? cards[0].querySelector('h3').textContent : '';
+  window.SB.router.go('#/?page=2');
+  await settle(200);
+  const p2cards = window.document.querySelectorAll('#app .post-card');
+  const p2first = p2cards[0] ? p2cards[0].querySelector('h3').textContent : '';
+  check('第二页渲染正确数量', p2cards.length === Math.min(pageSize, expectedPosts - pageSize));
+  check('第二页与第一页文章不同', p2first !== firstTitle);
+  check('第二页页码高亮', !!window.document.querySelector('#app .page-link.active'));
+  window.SB.router.go('#/');
+  await settle(150);
 
   // 文章详情
   window.SB.router.go('#/post/1005-ctf-sql-injection-waf');

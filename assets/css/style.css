@@ -282,6 +282,14 @@ a.tag-pill:hover { border-color: var(--accent); text-decoration: none; box-shado
 .prose th { background: var(--bg-soft); color: var(--accent); font-family: var(--mono); }
 .prose ul, .prose ol { padding-left: 1.4em; }
 
+/* ---------- Pagination ---------- */
+.pagination { display: flex; justify-content: center; align-items: center; gap: 6px; flex-wrap: wrap; margin: 30px 0 10px; }
+.page-link { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0 10px; border: 1px solid var(--border); border-radius: 4px; background: var(--bg-elev); color: var(--text-soft); font-family: var(--mono); font-size: 13px; transition: border-color .2s, color .2s, box-shadow .2s; }
+.page-link:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; box-shadow: 0 0 10px var(--glow); }
+.page-link.active { background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 700; }
+.page-link.disabled { opacity: .35; pointer-events: none; }
+.page-ellipsis { color: var(--text-faint); padding: 0 4px; font-family: var(--mono); font-size: 13px; }
+
 /* ---------- Pager ---------- */
 .pager { display: flex; gap: 12px; margin-top: 30px; }
 .pager a { flex: 1; background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 16px; color: var(--text-soft); font-size: 13px; transition: border-color .2s, box-shadow .2s; }

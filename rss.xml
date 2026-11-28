@@ -124,111 +124,113 @@
       <category>应急响应</category>
     </item>
     <item>
-      <title>CVE-2026-119618：Apache HTTP/2 竞态条件 RCE 的版本盘点与协议收敛</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1011-cve-2026-119618-apache-http2-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1011-cve-2026-119618-apache-http2-rce</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026 年 11 月 11 日，Apache 发布 HTTP Server 2.4.71，修复了 modhttp2 中一个由并发竞态导致的堆内存破坏漏洞。它的特殊之处在于：触发条件不是畸形协议包，而是「正常 HTTP/2 请求 + 恰好填…</description>
+      <title>CVE-2026-138154 分析：POSTAL 2 安全缺陷的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1031-cve-2026-138154-postal-2</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1031-cve-2026-138154-postal-2</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>本文整理 CVE-2026-138154 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 8.6），关联 CWE-749，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>Web安全</category>
-      <category>中间件</category>
-      <category>应急响应</category>
+      <category>POSTAL 2</category>
+      <category>安全缺陷</category>
+      <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-114938（Java4Shell）：OpenJDK Base64 解码越界写的排查与缓解</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1012-cve-2026-114938-java4shell-base64-oob</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1012-cve-2026-114938-java4shell-base64-oob</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026 年 11 月 17 日，Oracle Critical Patch Update 中修复了 CVE-2026-114938，研究团队把它命名为 Java4Shell。它不在业务代码里，而在 JVM 为性能手写的 Base64 解码…</description>
+      <title>CVE-2026-138004 分析：Security 安全缺陷的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1032-cve-2026-138004-security</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1032-cve-2026-138004-security</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>本文整理 CVE-2026-138004 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-77，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>Java安全</category>
-      <category>运行时安全</category>
-      <category>应急响应</category>
+      <category>Security</category>
+      <category>安全缺陷</category>
+      <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-129316：Dokploy WebSocket 授权绕过从成员到宿主机 root 的自查</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1013-cve-2026-129316-dokploy-websocket-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1013-cve-2026-129316-dokploy-websocket-auth-bypass</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>自托管 PaaS 的权限边界一旦失守，损失通常不止一个应用。GitHub Advisory 在 11 月披露的 CVE-2026-129316 就是一个典型：一个只拥有「自己某个服务读权限」的普通成员，可以通过 WebSocket 接口触达…</description>
+      <title>CVE-2026-138003 分析：Weakness 内存破坏的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1033-cve-2026-138003-weakness</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1033-cve-2026-138003-weakness</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>本文整理 CVE-2026-138003 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9），关联 CWE-119，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>云原生</category>
-      <category>权限治理</category>
-      <category>应急响应</category>
+      <category>Weakness</category>
+      <category>内存破坏</category>
+      <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-126261：FortiManager FGFM 未授权 RCE 的管理面收敛</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1014-cve-2026-126261-fortimanager-fgfm-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1014-cve-2026-126261-fortimanager-fgfm-rce</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>FortiManager 是很多企业网络里「管所有防火墙的那台设备」。2026 年 11 月 10 日 Fortinet PSIRT 批次的 CVE-2026-126261，正好打在它与 FortiGate 通信的 FGFM 协议上：无需认…</description>
+      <title>CVE-2026-136113 分析：未标注产品 SQL注入的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1034-cve-2026-136113-component</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1034-cve-2026-136113-component</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>本文整理 CVE-2026-136113 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.3），关联 CWE-89，属于SQL注入类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>网络设备</category>
-      <category>应急响应</category>
-      <category>权限治理</category>
+      <category>未标注产品</category>
+      <category>SQL注入</category>
+      <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-116327：PostgreSQL security_barrier 视图信息泄露的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1015-cve-2026-116327-postgresql-security-barrier</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1015-cve-2026-116327-postgresql-security-barrier</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>不是所有值得修的漏洞都是 9.8 分。PostgreSQL 11 月 12 日发布的 18.7 / 17.12 / 16.16 / 15.20 / 14.25 中，CVE-2026-116327 只有 4.3 分，但它打的是「视图遮挡敏感列…</description>
+      <title>CVE-2026-136115 分析：未标注产品 安全缺陷的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1035-cve-2026-136115-component</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1035-cve-2026-136115-component</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>本文整理 CVE-2026-136115 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-266，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>数据库安全</category>
-      <category>权限治理</category>
+      <category>未标注产品</category>
+      <category>安全缺陷</category>
+      <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-19868：SonicWall SSLVPN SAML 认证绕过的版本核查与登录日志排查</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1016-cve-2026-19868-sonicwall-sslvpn-saml-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1016-cve-2026-19868-sonicwall-sslvpn-saml-bypass</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>一个已经进入 CISA 已知被利用漏洞（KEV）目录的认证绕过，往往比一个 9.8 分但无人利用的 RCE 更值得今晚就处理。CVE-2026-19868 正是这一类：它打在 SonicWall SonicOS 的 SSLVPN 登录流程上…</description>
+      <title>CVE-2026-137964 分析：ToolJet 命令注入的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1036-cve-2026-137964-tooljet</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1036-cve-2026-137964-tooljet</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>本文整理 CVE-2026-137964 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-94，属于命令注入类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>网络设备</category>
-      <category>身份认证</category>
-      <category>应急响应</category>
+      <category>ToolJet</category>
+      <category>命令注入</category>
+      <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-118383：MongoDB 副本集主节点切换 UAF 的版本盘点与端口收敛</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1017-cve-2026-118383-mongodb-replication-uaf</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1017-cve-2026-118383-mongodb-replication-uaf</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>9.5 分、无需认证、无需交互，但攻击者自己看不到触发结果——CVE-2026-118383 是那种&quot;更难被发现、因此更容易被拖延&quot;的漏洞。MongoDB 于 2026-11-10 发布安全更新，修复了副本集主节点在追平（catch-up）…</description>
+      <title>CVE-2026-110739 分析：未标注产品 安全缺陷的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1037-cve-2026-110739-component</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1037-cve-2026-110739-component</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>本文整理 CVE-2026-110739 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-184，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>数据库安全</category>
-      <category>应急响应</category>
+      <category>未标注产品</category>
+      <category>安全缺陷</category>
+      <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-126187：React Server Components 未认证 RCE 的依赖盘点与版本收敛</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1018-cve-2026-126187-react-server-components-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1018-cve-2026-126187-react-server-components-rce</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>最容易被漏掉的 RCE，是那种&quot;应用代码一行没改，风险却已经存在&quot;的漏洞。CVE-2026-126187（GHSA-xqc2-xf4c-x3h3）正是如此：它位于 React Server Components 的三个服务端包中，框架自动暴…</description>
+      <title>CVE-2026-85258 分析：未标注产品 越权访问的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1038-cve-2026-85258-component</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1038-cve-2026-85258-component</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>本文整理 CVE-2026-85258 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-862，属于越权访问类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>前端安全</category>
-      <category>Node.js</category>
-      <category>供应链</category>
+      <category>未标注产品</category>
+      <category>越权访问</category>
+      <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-111760：Git 递归克隆竞态 RCE 的版本核对与 CI 运行器加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1019-cve-2026-111760-git-recursive-clone-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1019-cve-2026-111760-git-recursive-clone-rce</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>一个藏在&quot;克隆&quot;这个最日常操作里的 RCE，往往比服务器漏洞更难收敛——因为 Git 不只在开发机上，它还在每一台 CI 运行器、每一个构建镜像里。CVE-2026-111760 是 Git 索引处理中的整数截断漏洞：一个极长路径在安全检查…</description>
+      <title>CVE-2026-134994 分析：未标注产品 内存破坏的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1039-cve-2026-134994-component</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1039-cve-2026-134994-component</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>本文整理 CVE-2026-134994 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-502，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>DevOps安全</category>
-      <category>供应链</category>
-      <category>应急响应</category>
+      <category>未标注产品</category>
+      <category>内存破坏</category>
+      <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-111423：MIT krb5 PAC 校验绕过的版本核对与授权数据审计</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1020-cve-2026-111423-krb5-pac-checksum-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1020-cve-2026-111423-krb5-pac-checksum-bypass</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>不是所有严重的认证问题都有 9 分。CVE-2026-111423 只有 CVSS 4.2，但它打在 Kerberos PAC（特权属性证书）的校验逻辑上——而 PAC 正是很多企业把 AD 组映射成应用权限的依据。MIT 于 2026-1…</description>
+      <title>CVE-2026-135009 分析：未标注产品 SQL注入的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1040-cve-2026-135009-component</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1040-cve-2026-135009-component</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>本文整理 CVE-2026-135009 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.3），关联 CWE-89，属于SQL注入类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>身份认证</category>
-      <category>基础设施</category>
-      <category>权限治理</category>
+      <category>未标注产品</category>
+      <category>SQL注入</category>
+      <category>2026</category>
     </item>
 </channel></rss>
