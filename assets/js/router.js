@@ -4,6 +4,8 @@ SB.router = (function () {
   var routes = [];
   var notFoundHandler = null;
   var mountEl = null;
+  var historyStack = [];   // 站内导航历史：保存 {path, query}
+  var current = null;
 
   function parse() {
     var hash = location.hash.replace(/^#/, '') || '/';
@@ -28,6 +30,46 @@ SB.router = (function () {
     return null;
   }
 
+  function toHash(ctx) {
+    if (!ctx) return '#/';
+    var parts = [];
+    if (ctx.query) {
+      Object.keys(ctx.query).forEach(function (k) {
+        if (ctx.query[k]) parts.push(encodeURIComponent(k) + '=' + encodeURIComponent(ctx.query[k]));
+      });
+    }
+    return '#' + (ctx.path || '/') + (parts.length ? '?' + parts.join('&') : '');
+  }
+
+  /** 上一个不同的站内路由；无则返回 null */
+  function previous() {
+    for (var i = historyStack.length - 1; i >= 0; i--) {
+      if (toHash(historyStack[i]) !== toHash(current)) return historyStack[i];
+    }
+    return null;
+  }
+
+  /** 智能返回链接：优先来源页，否则 fallback */
+  function backHref(fallback) {
+    var p = previous();
+    return p ? toHash(p) : (fallback || '#/');
+  }
+
+  /** 来源描述，用于「返回 XXX」文案；无来源返回 null */
+  function backLabel() {
+    var p = previous();
+    if (!p) return null;
+    var path = p.path || '';
+    if (path === '/') return '首页';
+    if (path.indexOf('/tags') === 0) return '标签索引';
+    if (path.indexOf('/tag/') === 0) return '标签';
+    if (path.indexOf('/archive') === 0) return '归档';
+    if (path.indexOf('/about') === 0) return '关于';
+    if (path.indexOf('/post/') === 0) return '文章';
+    if (p.query && p.query.q) return '搜索结果';
+    return '上一页';
+  }
+
   function updateNav(path) {
     document.querySelectorAll('.nav a[data-route]').forEach(function (a) {
       var r = a.getAttribute('data-route');
@@ -41,6 +83,11 @@ SB.router = (function () {
 
   async function resolve() {
     var ctx = parse();
+    var nextHash = toHash(ctx);
+    // 记录来源：只有真正切换页面时才入栈
+    if (current && toHash(current) !== nextHash) historyStack.push(current);
+    if (historyStack.length > 20) historyStack.shift();
+    current = ctx;
     var m = match(ctx.path);
     var node;
     try {
@@ -66,5 +113,6 @@ SB.router = (function () {
   }
   function go(path) { location.hash = path; }
 
-  return { add: add, setNotFound: setNotFound, start: start, go: go, parse: parse };
+  return { add: add, setNotFound: setNotFound, start: start, go: go, parse: parse,
+           previous: previous, backHref: backHref, backLabel: backLabel, toHash: toHash };
 })();

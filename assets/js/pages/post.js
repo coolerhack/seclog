@@ -40,7 +40,22 @@ SB.pages.post = async function (ctx) {
   var html = md.render(raw);
 
   var frag = ui.el('div');
-  frag.appendChild(ui.el('a', { class: 'back-link', href: '#/', text: '← 返回首页' }));
+  frag.appendChild(ui.backBar('首页'));
+
+  // 面包屑：若来源是某个标签，把该标签也放进层级
+  var prevCtx = SB.router.previous && SB.router.previous();
+  var crumbs = [];
+  if (prevCtx && prevCtx.path && prevCtx.path.indexOf('/tag/') === 0) {
+    var srcTag = decodeURIComponent(prevCtx.path.slice(5));
+    crumbs.push({ text: '标签', href: '#/tags' });
+    crumbs.push({ text: srcTag, href: SB.router.toHash(prevCtx) });
+  } else if (prevCtx && prevCtx.path && prevCtx.path.indexOf('/tags') === 0) {
+    crumbs.push({ text: '标签索引', href: '#/tags' });
+  } else if (prevCtx && prevCtx.path && prevCtx.path.indexOf('/archive') === 0) {
+    crumbs.push({ text: '归档', href: '#/archive' });
+  }
+  crumbs.push({ text: post.title });
+  frag.appendChild(ui.breadcrumb(crumbs));
 
   var header = ui.el('header', { class: 'post-header' }, [
     ui.el('h1', { text: post.title })

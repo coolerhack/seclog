@@ -7,7 +7,11 @@ SB.pages.tag = async function (ctx) {
   var posts = store.byTag(tag);
   var frag = ui.el('div');
 
-  frag.appendChild(ui.el('a', { class: 'back-link', href: '#/', text: '← 返回首页' }));
+  frag.appendChild(ui.backBar('标签索引'));
+  frag.appendChild(ui.breadcrumb([
+    { text: '标签', href: '#/tags' },
+    { text: tag }
+  ]));
   frag.appendChild(ui.el('div', { class: 'section-title' }, [
     ui.el('h2', { text: '# ' + tag }),
     ui.el('span', { class: 'count', text: posts.length + ' 篇' })

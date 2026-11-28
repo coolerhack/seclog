@@ -6,7 +6,7 @@ SB.pages.archive = async function () {
   var years = store.archive();
   var frag = ui.el('div');
 
-  frag.appendChild(ui.el('a', { class: 'back-link', href: '#/', text: '← 返回首页' }));
+  frag.appendChild(ui.backBar('首页'));
   frag.appendChild(ui.el('div', { class: 'page-head' }, [
     ui.el('h1', { text: '# 归档' }),
     ui.el('p', { class: 'page-sub', text: '按年月回顾全部文章' })

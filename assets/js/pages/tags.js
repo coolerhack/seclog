@@ -7,7 +7,7 @@ SB.pages.tags = async function () {
   var dims = Object.keys(groups);
   var frag = ui.el('div');
 
-  frag.appendChild(ui.el('a', { class: 'back-link', href: '#/', text: '← 返回首页' }));
+  frag.appendChild(ui.backBar('首页'));
   frag.appendChild(ui.el('div', { class: 'page-head' }, [
     ui.el('h1', { text: '# 标签索引' }),
     ui.el('p', { class: 'page-sub', text: '按维度浏览全部标签，点击进入对应文章列表' })

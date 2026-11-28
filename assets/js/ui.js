@@ -55,6 +55,29 @@ SB.ui = (function () {
     setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
   }
 
+  /** 智能返回条：根据来源显示「返回 XXX」；fallbackLabel 用于无来源时 */
+  function backBar(fallbackLabel) {
+    var r = SB.router;
+    var label = (r && r.backLabel) ? r.backLabel() : null;
+    var href = (r && r.backHref) ? r.backHref('#/') : '#/';
+    var wrap = el('div', { class: 'back-bar' });
+    wrap.appendChild(el('a', { class: 'back-link', href: href, text: '← 返回' + (label || fallbackLabel || '首页') }));
+    wrap.appendChild(el('a', { class: 'back-home', href: '#/', text: '首页' }));
+    return wrap;
+  }
+
+  /** 面包屑：items = [{text, href}]，最后一项不带 href */
+  function breadcrumb(items) {
+    var nav = el('nav', { class: 'breadcrumb', 'aria-label': '面包屑' });
+    nav.appendChild(el('a', { href: '#/', text: '首页' }));
+    (items || []).forEach(function (it) {
+      nav.appendChild(el('span', { class: 'crumb-sep', text: '/' }));
+      if (it.href) nav.appendChild(el('a', { href: it.href, text: it.text }));
+      else nav.appendChild(el('span', { class: 'crumb-current', text: it.text }));
+    });
+    return nav;
+  }
+
   function tagPill(tag, href, count) {
     var a = el('a', {
       class: 'tag-pill',
@@ -71,6 +94,8 @@ SB.ui = (function () {
     formatDate: formatDate,
     debounce: debounce,
     downloadText: downloadText,
+    backBar: backBar,
+    breadcrumb: breadcrumb,
     tagPill: tagPill
   };
 })();

@@ -5,7 +5,7 @@ SB.pages.about = async function () {
   var ui = SB.ui, store = SB.store, md = SB.md;
   var raw = await store.about();
   var frag = ui.el('div');
-  frag.appendChild(ui.el('a', { class: 'back-link', href: '#/', text: '← 返回首页' }));
+  frag.appendChild(ui.backBar('首页'));
   var card = ui.el('div', { class: 'about-card prose' });
   card.innerHTML = raw
     ? md.render(raw)

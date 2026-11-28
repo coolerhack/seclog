@@ -122,6 +122,22 @@ function check(name, cond) {
   check('文章详情渲染 prose 容器', !!article);
   check('Markdown 标题已转换(<h2>)', !!window.document.querySelector('#app article.prose h2'));
   check('文章详情含上一篇/下一篇导航', window.document.querySelectorAll('#app .pager a').length === 2);
+  check('文章页有智能返回条', !!window.document.querySelector('#app .back-bar .back-link'));
+  check('文章页有面包屑', !!window.document.querySelector('#app .breadcrumb'));
+
+  // 智能返回链路：标签索引 -> 标签 -> 文章 -> 返回应回标签
+  window.SB.router.go('#/tags');
+  await settle(120);
+  window.SB.router.go('#/tag/CTF');
+  await settle(120);
+  const tagBack = window.document.querySelector('#app .back-link').getAttribute('href');
+  check('标签页返回标签索引', tagBack === '#/tags');
+  check('标签页面包屑含标签层级', /标签/.test(window.document.querySelector('#app .breadcrumb').textContent));
+  window.SB.router.go('#/post/1005-ctf-sql-injection-waf');
+  await settle(150);
+  const postBack = window.document.querySelector('#app .back-link').getAttribute('href');
+  check('从标签进文章后返回该标签', postBack === '#/tag/CTF');
+  check('文章页面包屑含来源标签', /标签/.test(window.document.querySelector('#app .breadcrumb').textContent));
 
   // XSS 净化管线（依赖 DOMPurify.sanitize 被调用）
   const xss = window.SB.md.render('hi <script>alert(1)</script> <img src=x onerror=alert(1)>');
