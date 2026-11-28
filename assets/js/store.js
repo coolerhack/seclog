@@ -37,12 +37,15 @@ SB.store = (function () {
       return p.slug === slugOrId || String(p.id) === String(slugOrId);
     }) || null;
   }
-  function tags() {
+  function tagStats() {
     var map = {};
     (manifest || []).forEach(function (p) {
       (p.tags || []).forEach(function (t) { map[t] = (map[t] || 0) + 1; });
     });
-    return Object.keys(map).sort();
+    return Object.keys(map).sort().map(function (t) { return { tag: t, count: map[t] }; });
+  }
+  function tags() {
+    return tagStats().map(function (x) { return x.tag; });
   }
   function byTag(tag) {
     return published().filter(function (p) {
@@ -55,6 +58,31 @@ SB.store = (function () {
     return published().filter(function (p) {
       var hay = (p.title + ' ' + (p.tags || []).join(' ') + ' ' + (p.excerpt || '')).toLowerCase();
       return hay.indexOf(q) !== -1;
+    });
+  }
+
+  /** 全文搜索：标题/标签/摘要优先命中，再读取正文匹配。正文按 slug 缓存。 */
+  async function search(q) {
+    q = (q || '').trim().toLowerCase();
+    if (!q) return published();
+    var base = published();
+    var metaHits = base.filter(function (p) {
+      var hay = (p.title + ' ' + (p.tags || []).join(' ') + ' ' + (p.excerpt || '')).toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+    var metaSet = {};
+    metaHits.forEach(function (p) { metaSet[p.slug] = true; });
+    var bodyHits = [];
+    for (var i = 0; i < base.length; i++) {
+      var p = base[i];
+      if (metaSet[p.slug]) continue;
+      try {
+        var md = await postMarkdown(p);
+        if (md.toLowerCase().indexOf(q) !== -1) bodyHits.push(p);
+      } catch (e) { /* 单篇读取失败不影响其它结果 */ }
+    }
+    return metaHits.concat(bodyHits).sort(function (a, b) {
+      return (b.date || '').localeCompare(a.date || '');
     });
   }
 
@@ -83,8 +111,10 @@ SB.store = (function () {
     published: published,
     get: get,
     tags: tags,
+    tagStats: tagStats,
     byTag: byTag,
     filter: filter,
+    search: search,
     postMarkdown: postMarkdown,
     about: about,
     stripHtml: stripHtml

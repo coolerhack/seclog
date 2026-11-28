@@ -55,12 +55,14 @@ SB.ui = (function () {
     setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
   }
 
-  function tagPill(tag, href) {
-    return el('a', {
+  function tagPill(tag, href, count) {
+    var a = el('a', {
       class: 'tag-pill',
-      href: href || ('#/tag/' + encodeURIComponent(tag)),
-      text: tag
+      href: href || ('#/tag/' + encodeURIComponent(tag))
     });
+    a.appendChild(document.createTextNode(tag));
+    if (count != null) a.appendChild(el('span', { class: 'tag-count', text: String(count) }));
+    return a;
   }
 
   return {

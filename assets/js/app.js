@@ -97,9 +97,9 @@ window.SB = window.SB || {};
       ])
     ]);
 
-    var sideBlock = ui.el('div', { class: 'side-block' }, [ ui.el('div', { class: 'side-title', text: '// 标签云' }) ]);
+    var sideBlock = ui.el('div', { class: 'side-block' }, [ ui.el('div', { class: 'side-title', text: '// 标签' }) ]);
     var cloud = ui.el('div', { class: 'tag-cloud' });
-    store.tags().forEach(function (t) { cloud.appendChild(ui.tagPill(t)); });
+    store.tagStats().forEach(function (x) { cloud.appendChild(ui.tagPill(x.tag, null, x.count)); });
     sideBlock.appendChild(cloud);
 
     var frag = ui.el('div', {}, [ card, music, sideBlock ]);

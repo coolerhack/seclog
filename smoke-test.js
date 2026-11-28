@@ -21,7 +21,7 @@ catch (e) {
 const ROOT = __dirname;
 const SHELL = `<!DOCTYPE html><html><head></head><body>
 <header><input id="search"/><button id="theme-toggle"></button></header>
-<main id="app" tabindex="-1"></main>
+<div class="layout"><aside id="sidebar"></aside><main id="app" tabindex="-1"></main></div>
 <footer><span id="footer-copy"></span></footer>
 </body></html>`;
 
@@ -97,7 +97,8 @@ function check(name, cond) {
   const cards = window.document.querySelectorAll('#app .post-card');
   check('首页渲染 ' + expectedPosts + ' 张卡片', cards.length === expectedPosts);
   check('首页含 hero 标题', !!window.document.querySelector('#app .hero h1'));
-  check('首页含标签云', window.document.querySelectorAll('#app .tag-cloud .tag-pill').length > 0);
+  check('首页不重复渲染标签云（只在侧栏）', window.document.querySelectorAll('#app .tag-cloud').length === 0);
+  check('侧栏标签带篇数', window.document.querySelectorAll('#sidebar .tag-cloud .tag-count').length > 0);
 
   // 文章详情
   window.SB.router.go('#/post/1005-ctf-sql-injection-waf');

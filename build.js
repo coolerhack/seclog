@@ -13,6 +13,15 @@ const path = require('path');
 const ROOT = __dirname;
 const POSTS_DIR = path.join(ROOT, 'content', 'posts');
 const MANIFEST = path.join(POSTS_DIR, 'manifest.json');
+const SITE_URL = 'https://coolerhack.github.io/seclog/';
+const SITE_TITLE = 'SecLog';
+const SITE_DESC = '网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘';
+
+function xmlEscape(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&apos;');
+}
 
 function parseFrontmatter(raw) {
   const m = raw.match(/^---\s*\n([\s\S]*?)\n---\s*\n?/);
@@ -82,6 +91,11 @@ function main() {
     const date = meta.date || stat.mtime.toISOString().slice(0, 10);
     const tags = Array.isArray(meta.tags) ? meta.tags : (meta.tags ? [meta.tags] : []);
     const excerpt = meta.excerpt || makeExcerpt(body);
+    // 字数：中文按字符计，英文按单词计；阅读速度 300 字/分钟
+    const cnChars = (body.match(/[\u4e00-\u9fa5]/g) || []).length;
+    const enWords = (body.replace(/[\u4e00-\u9fa5]/g, ' ').match(/[A-Za-z0-9]+/g) || []).length;
+    const words = cnChars + enWords;
+    const readingMinutes = Math.max(1, Math.round(words / 300));
     return {
       id,
       slug,
@@ -92,6 +106,8 @@ function main() {
       author: meta.author || null,
       cover: meta.cover || null,
       excerpt,
+      words,
+      readingMinutes,
       file: 'content/posts/' + file
     };
   });
@@ -105,7 +121,34 @@ function main() {
   };
 
   fs.writeFileSync(MANIFEST, JSON.stringify(out, null, 2) + '\n', 'utf8');
-  console.log('✓ 已生成 manifest.json，共 ' + posts.length + ' 篇文章：');
+
+  const published = posts.filter(p => !p.status || p.status === 'published');
+  const base = SITE_URL.replace(/\/$/, '');
+
+  // sitemap.xml
+  const today = new Date().toISOString().slice(0, 10);
+  const sitemapUrls = ['', 'about'].map(p => {
+    const loc = p ? base + '/#/' + p : base + '/';
+    return '  <url>\n    <loc>' + xmlEscape(loc) + '</loc>\n    <lastmod>' + today + '</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>' + (p ? '0.5' : '1.0') + '</priority>\n  </url>';
+  });
+  published.forEach(p => {
+    sitemapUrls.push('  <url>\n    <loc>' + xmlEscape(base + '/#/post/' + encodeURIComponent(p.slug)) + '</loc>\n    <lastmod>' + xmlEscape(p.date) + '</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>');
+  });
+  fs.writeFileSync(path.join(ROOT, 'sitemap.xml'),
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + sitemapUrls.join('\n') + '\n</urlset>\n', 'utf8');
+
+  // rss.xml
+  const rssItems = published.slice(0, 20).map(p => {
+    const link = base + '/#/post/' + encodeURIComponent(p.slug);
+    return '    <item>\n      <title>' + xmlEscape(p.title) + '</title>\n      <link>' + xmlEscape(link) + '</link>\n      <guid isPermaLink="true">' + xmlEscape(link) + '</guid>\n      <pubDate>' + xmlEscape(new Date(p.date).toUTCString()) + '</pubDate>\n      <description>' + xmlEscape(p.excerpt || '') + '</description>\n' +
+      (p.tags || []).map(t => '      <category>' + xmlEscape(t) + '</category>').join('\n') + '\n    </item>';
+  });
+  fs.writeFileSync(path.join(ROOT, 'rss.xml'),
+    '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>\n' +
+    '    <title>' + xmlEscape(SITE_TITLE) + '</title>\n    <link>' + xmlEscape(base + '/') + '</link>\n    <description>' + xmlEscape(SITE_DESC) + '</description>\n    <language>zh-CN</language>\n' +
+    rssItems.join('\n') + '\n</channel></rss>\n', 'utf8');
+
+  console.log('✓ 已生成 manifest.json / sitemap.xml / rss.xml，共 ' + posts.length + ' 篇文章：');
   posts.forEach(p => console.log('  - [' + p.date + '] ' + p.title + '  (' + p.slug + ')'));
 }
 

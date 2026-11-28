@@ -4,7 +4,7 @@ SB.pages = SB.pages || {};
 SB.pages.home = async function (ctx) {
   var ui = SB.ui, store = SB.store;
   var q = ctx.query.q || '';
-  var posts = store.filter(q);
+  var posts = q ? await store.search(q) : store.published();
   var tags = store.tags();
   var frag = ui.el('div');
 
@@ -27,16 +27,6 @@ SB.pages.home = async function (ctx) {
     frag.appendChild(ui.el('div', { class: 'notice', text: '搜索「' + q + '」找到 ' + posts.length + ' 篇' }));
   }
 
-  if (tags.length) {
-    var tc = ui.el('div', { class: 'tag-cloud' });
-    tags.forEach(function (t) { tc.appendChild(ui.tagPill(t)); });
-    frag.appendChild(ui.el('div', { class: 'section-title' }, [
-      ui.el('h2', { text: '# 标签' }),
-      ui.el('span', { class: 'count', text: String(tags.length) })
-    ]));
-    frag.appendChild(tc);
-  }
-
   frag.appendChild(ui.el('div', { class: 'section-title' }, [
     ui.el('h2', { text: q ? '## 搜索结果' : '## 最新文章' }),
     ui.el('span', { class: 'count', text: posts.length + ' 篇' })
@@ -53,9 +43,13 @@ SB.pages.home = async function (ctx) {
   var list = ui.el('div', { class: 'post-list' });
   posts.forEach(function (p) {
     var card = ui.el('a', { class: 'post-card', href: '#/post/' + encodeURIComponent(p.slug) });
+    var metaWrap = ui.el('div', { class: 'pc-meta' }, [
+      ui.el('span', { class: 'pc-date', text: ui.formatDate(p.date) })
+    ]);
+    if (p.readingMinutes) metaWrap.appendChild(ui.el('span', { class: 'pc-reading', text: '⏱ ' + p.readingMinutes + ' 分钟' }));
     card.appendChild(ui.el('div', { class: 'pc-top' }, [
       ui.el('h3', { text: p.title }),
-      ui.el('span', { class: 'pc-date', text: ui.formatDate(p.date) })
+      metaWrap
     ]));
     if (p.excerpt) card.appendChild(ui.el('p', { class: 'pc-excerpt', text: p.excerpt }));
     var tagWrap = ui.el('div', { class: 'pc-tags' });

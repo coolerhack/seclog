@@ -46,6 +46,8 @@ SB.pages.post = async function (ctx) {
     ui.el('h1', { text: post.title })
   ]);
   var meta = ui.el('div', { class: 'post-meta' }, [ ui.el('span', { text: ui.formatDate(post.date) }) ]);
+  if (post.readingMinutes) meta.appendChild(ui.el('span', { text: '⏱ 约 ' + post.readingMinutes + ' 分钟' }));
+  if (post.words) meta.appendChild(ui.el('span', { text: post.words + ' 字' }));
   if (post.author) meta.appendChild(ui.el('span', { text: '作者：' + post.author }));
   header.appendChild(meta);
   var tagWrap = ui.el('div', { class: 'pc-tags', style: 'margin-top:8px' });
