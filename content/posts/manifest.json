@@ -1,11 +1,661 @@
 {
-  "generatedAt": "2026-11-28T10:18:22.368Z",
+  "generatedAt": "2026-11-28T10:28:16.838Z",
   "count": 300,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
         "count": 270
+      }
+    ],
+    "其它": [
+      {
+        "tag": "未标注产品",
+        "count": 35
+      },
+      {
+        "tag": "Vm2",
+        "count": 27
+      },
+      {
+        "tag": "Dell Secure Connect Gateway",
+        "count": 9
+      },
+      {
+        "tag": "PowerDNS",
+        "count": 5
+      },
+      {
+        "tag": "Gammu",
+        "count": 4
+      },
+      {
+        "tag": "Payload",
+        "count": 4
+      },
+      {
+        "tag": "ToolJet",
+        "count": 4
+      },
+      {
+        "tag": "路径遍历组件",
+        "count": 3
+      },
+      {
+        "tag": "Flowise",
+        "count": 3
+      },
+      {
+        "tag": "HPE Networking",
+        "count": 3
+      },
+      {
+        "tag": "Mitel OpenScape 4000",
+        "count": 3
+      },
+      {
+        "tag": "Next",
+        "count": 3
+      },
+      {
+        "tag": "Security",
+        "count": 3
+      },
+      {
+        "tag": "Tenda RX3",
+        "count": 3
+      },
+      {
+        "tag": "ABB Relion REX610",
+        "count": 2
+      },
+      {
+        "tag": "Adobe Experience Manager",
+        "count": 2
+      },
+      {
+        "tag": "Ahmad WP Job Portal",
+        "count": 2
+      },
+      {
+        "tag": "Bagel (bagel-mcp)",
+        "count": 2
+      },
+      {
+        "tag": "Elo",
+        "count": 2
+      },
+      {
+        "tag": "Handlebars",
+        "count": 2
+      },
+      {
+        "tag": "Nmap",
+        "count": 2
+      },
+      {
+        "tag": "Obsidian Tc",
+        "count": 2
+      },
+      {
+        "tag": "Pydantic Deep 0 2",
+        "count": 2
+      },
+      {
+        "tag": "SEPPmail Secure Email Gateway",
+        "count": 2
+      },
+      {
+        "tag": "Smart Slider 3",
+        "count": 2
+      },
+      {
+        "tag": "Tastyigniter",
+        "count": 2
+      },
+      {
+        "tag": "Tinypool",
+        "count": 2
+      },
+      {
+        "tag": "自定义首页资源端点",
+        "count": 1
+      },
+      {
+        "tag": "Adobe Campaign Classic",
+        "count": 1
+      },
+      {
+        "tag": "Android",
+        "count": 1
+      },
+      {
+        "tag": "Apache Jena Fuseki",
+        "count": 1
+      },
+      {
+        "tag": "Argv Parser",
+        "count": 1
+      },
+      {
+        "tag": "ASSA ABLOY Seawing SC-1000",
+        "count": 1
+      },
+      {
+        "tag": "Better Auth",
+        "count": 1
+      },
+      {
+        "tag": "Bigcommerce-Api-Mcp",
+        "count": 1
+      },
+      {
+        "tag": "Bitcoinjs Lib",
+        "count": 1
+      },
+      {
+        "tag": "Budibase",
+        "count": 1
+      },
+      {
+        "tag": "Budibase From 3 39",
+        "count": 1
+      },
+      {
+        "tag": "Budibase From 3 41",
+        "count": 1
+      },
+      {
+        "tag": "Bytebase DBHub MCP",
+        "count": 1
+      },
+      {
+        "tag": "Camunda 8 8 0",
+        "count": 1
+      },
+      {
+        "tag": "ChronoForms",
+        "count": 1
+      },
+      {
+        "tag": "Client",
+        "count": 1
+      },
+      {
+        "tag": "Coder",
+        "count": 1
+      },
+      {
+        "tag": "Copeland XWEB Pro",
+        "count": 1
+      },
+      {
+        "tag": "D-Link R32",
+        "count": 1
+      },
+      {
+        "tag": "Database for Contact Form 7",
+        "count": 1
+      },
+      {
+        "tag": "Dbhub",
+        "count": 1
+      },
+      {
+        "tag": "Decompress",
+        "count": 1
+      },
+      {
+        "tag": "Detoxify 0 5 3",
+        "count": 1
+      },
+      {
+        "tag": "DIGIT Platform",
+        "count": 1
+      },
+      {
+        "tag": "Dreamweaver Desktop",
+        "count": 1
+      },
+      {
+        "tag": "Edbrowse",
+        "count": 1
+      },
+      {
+        "tag": "Ep Etherpad Lite",
+        "count": 1
+      },
+      {
+        "tag": "ESX",
+        "count": 1
+      },
+      {
+        "tag": "Everest Forms Everest Forms",
+        "count": 1
+      },
+      {
+        "tag": "Expander C",
+        "count": 1
+      },
+      {
+        "tag": "Fast Jwt",
+        "count": 1
+      },
+      {
+        "tag": "FFmpeg 3 0",
+        "count": 1
+      },
+      {
+        "tag": "FOG Project",
+        "count": 1
+      },
+      {
+        "tag": "Frappe Framework",
+        "count": 1
+      },
+      {
+        "tag": "Free5GC",
+        "count": 1
+      },
+      {
+        "tag": "FunnelKit Automations",
+        "count": 1
+      },
+      {
+        "tag": "Genetec Security Center",
+        "count": 1
+      },
+      {
+        "tag": "GIMP",
+        "count": 1
+      },
+      {
+        "tag": "Git Diff",
+        "count": 1
+      },
+      {
+        "tag": "GitLab",
+        "count": 1
+      },
+      {
+        "tag": "Google Cloud Apigee Edge",
+        "count": 1
+      },
+      {
+        "tag": "Google Cloud Eventbus",
+        "count": 1
+      },
+      {
+        "tag": "Google Cloud GKE Fleet",
+        "count": 1
+      },
+      {
+        "tag": "Google Cloud Vertex AI",
+        "count": 1
+      },
+      {
+        "tag": "HCIPy",
+        "count": 1
+      },
+      {
+        "tag": "Heym",
+        "count": 1
+      },
+      {
+        "tag": "HKUDS Nanobot From 0",
+        "count": 1
+      },
+      {
+        "tag": "HyperSpy From 1 2",
+        "count": 1
+      },
+      {
+        "tag": "HyperSpy From 1 4",
+        "count": 1
+      },
+      {
+        "tag": "Jenkins Script Security Plugin",
+        "count": 1
+      },
+      {
+        "tag": "Joomla Core",
+        "count": 1
+      },
+      {
+        "tag": "Joomla Extension - Nextendweb",
+        "count": 1
+      },
+      {
+        "tag": "JSONSchema2PoPo2",
+        "count": 1
+      },
+      {
+        "tag": "Kestra",
+        "count": 1
+      },
+      {
+        "tag": "Kestra 1 3 24",
+        "count": 1
+      },
+      {
+        "tag": "LaraDashboard",
+        "count": 1
+      },
+      {
+        "tag": "Leo",
+        "count": 1
+      },
+      {
+        "tag": "Libexpat",
+        "count": 1
+      },
+      {
+        "tag": "Libgphoto2",
+        "count": 1
+      },
+      {
+        "tag": "Linux PAM",
+        "count": 1
+      },
+      {
+        "tag": "LiteSpeed Cache for PrestaShop",
+        "count": 1
+      },
+      {
+        "tag": "Llama Cpp B11450",
+        "count": 1
+      },
+      {
+        "tag": "Login Flow Of Apache",
+        "count": 1
+      },
+      {
+        "tag": "Mcp-Video-Analyzer 0 2 0",
+        "count": 1
+      },
+      {
+        "tag": "MediaWiki Echo Extension",
+        "count": 1
+      },
+      {
+        "tag": "MediaWiki EditAccount Extension",
+        "count": 1
+      },
+      {
+        "tag": "MediaWiki EmailAuth Extension",
+        "count": 1
+      },
+      {
+        "tag": "MediaWiki OATHAuth Extension",
+        "count": 1
+      },
+      {
+        "tag": "MemberPress Discord Addon",
+        "count": 1
+      },
+      {
+        "tag": "Mendix OIDC Provider",
+        "count": 1
+      },
+      {
+        "tag": "Microsoft Office Visio",
+        "count": 1
+      },
+      {
+        "tag": "MONEO ERP",
+        "count": 1
+      },
+      {
+        "tag": "Mongoose",
+        "count": 1
+      },
+      {
+        "tag": "Netis WF2409E",
+        "count": 1
+      },
+      {
+        "tag": "Nextjs",
+        "count": 1
+      },
+      {
+        "tag": "Nitramix Revertix",
+        "count": 1
+      },
+      {
+        "tag": "Node Opcua",
+        "count": 1
+      },
+      {
+        "tag": "Nodejs Whisper",
+        "count": 1
+      },
+      {
+        "tag": "Ntop N2n Supernode 3",
+        "count": 1
+      },
+      {
+        "tag": "OpenIMIS",
+        "count": 1
+      },
+      {
+        "tag": "OpenResty Stream-Lua-Nginx-Module",
+        "count": 1
+      },
+      {
+        "tag": "Panabit Smart Application Gateway",
+        "count": 1
+      },
+      {
+        "tag": "Parse 3 10 0",
+        "count": 1
+      },
+      {
+        "tag": "PDF Invoice for WooCommerce",
+        "count": 1
+      },
+      {
+        "tag": "Piscina",
+        "count": 1
+      },
+      {
+        "tag": "Plugin Form Builder",
+        "count": 1
+      },
+      {
+        "tag": "Plugin Import Export",
+        "count": 1
+      },
+      {
+        "tag": "Plugin Scaffolder Backend",
+        "count": 1
+      },
+      {
+        "tag": "POSTAL 2",
+        "count": 1
+      },
+      {
+        "tag": "PrestaShop phsuperpack",
+        "count": 1
+      },
+      {
+        "tag": "Product Input Fields for WooCommerce",
+        "count": 1
+      },
+      {
+        "tag": "Proxy Addr",
+        "count": 1
+      },
+      {
+        "tag": "Quasar",
+        "count": 1
+      },
+      {
+        "tag": "RCDevs OpenOTP",
+        "count": 1
+      },
+      {
+        "tag": "RealVNC",
+        "count": 1
+      },
+      {
+        "tag": "SEPPMAIL Secure E-Mail Gateway",
+        "count": 1
+      },
+      {
+        "tag": "Seraphinite Accelerator",
+        "count": 1
+      },
+      {
+        "tag": "Seroval",
+        "count": 1
+      },
+      {
+        "tag": "Shell Quote",
+        "count": 1
+      },
+      {
+        "tag": "Signalk Server",
+        "count": 1
+      },
+      {
+        "tag": "Simple Git",
+        "count": 1
+      },
+      {
+        "tag": "Simple Membership",
+        "count": 1
+      },
+      {
+        "tag": "SiYuan",
+        "count": 1
+      },
+      {
+        "tag": "Smart Portal Developed By",
+        "count": 1
+      },
+      {
+        "tag": "Sneeit Framework",
+        "count": 1
+      },
+      {
+        "tag": "Sparkle",
+        "count": 1
+      },
+      {
+        "tag": "Sparkle 2 2 0",
+        "count": 1
+      },
+      {
+        "tag": "Start Server Core",
+        "count": 1
+      },
+      {
+        "tag": "Storybook",
+        "count": 1
+      },
+      {
+        "tag": "Suneditor",
+        "count": 1
+      },
+      {
+        "tag": "Super Magic PHPSandbox",
+        "count": 1
+      },
+      {
+        "tag": "Svglib",
+        "count": 1
+      },
+      {
+        "tag": "Teracom TCW122B-CM Firmware",
+        "count": 1
+      },
+      {
+        "tag": "Tftpd",
+        "count": 1
+      },
+      {
+        "tag": "theMarketer",
+        "count": 1
+      },
+      {
+        "tag": "Thymeleaf",
+        "count": 1
+      },
+      {
+        "tag": "Tinacms",
+        "count": 1
+      },
+      {
+        "tag": "TMS Amelia Ameliabooking",
+        "count": 1
+      },
+      {
+        "tag": "Tobias WebinarIgnition Webinar-Ignition",
+        "count": 1
+      },
+      {
+        "tag": "Todoist Mcp",
+        "count": 1
+      },
+      {
+        "tag": "Trigger.Dev",
+        "count": 1
+      },
+      {
+        "tag": "Twenty",
+        "count": 1
+      },
+      {
+        "tag": "Typebot From 2 14",
+        "count": 1
+      },
+      {
+        "tag": "Ultimate Member",
+        "count": 1
+      },
+      {
+        "tag": "VirtueMart",
+        "count": 1
+      },
+      {
+        "tag": "VMware ESXi",
+        "count": 1
+      },
+      {
+        "tag": "Volans NGFW",
+        "count": 1
+      },
+      {
+        "tag": "Weakness",
+        "count": 1
+      },
+      {
+        "tag": "Web Core",
+        "count": 1
+      },
+      {
+        "tag": "Webdeclic",
+        "count": 1
+      },
+      {
+        "tag": "Webmin",
+        "count": 1
+      },
+      {
+        "tag": "WeDevs WP ERP Erp",
+        "count": 1
+      },
+      {
+        "tag": "WordPress File Upload",
+        "count": 1
+      },
+      {
+        "tag": "WP Job Portal",
+        "count": 1
+      },
+      {
+        "tag": "Xo Server",
+        "count": 1
       }
     ],
     "厂商/产品": [
@@ -83,424 +733,6 @@
       },
       {
         "tag": "Ruby",
-        "count": 1
-      }
-    ],
-    "其它": [
-      {
-        "tag": "未标注产品",
-        "count": 117
-      },
-      {
-        "tag": "Vm2",
-        "count": 27
-      },
-      {
-        "tag": "Gammu",
-        "count": 4
-      },
-      {
-        "tag": "Payload",
-        "count": 4
-      },
-      {
-        "tag": "ToolJet",
-        "count": 4
-      },
-      {
-        "tag": "Flowise",
-        "count": 3
-      },
-      {
-        "tag": "Next",
-        "count": 3
-      },
-      {
-        "tag": "Security",
-        "count": 3
-      },
-      {
-        "tag": "Ahmad WP Job Portal",
-        "count": 2
-      },
-      {
-        "tag": "Elo",
-        "count": 2
-      },
-      {
-        "tag": "Handlebars",
-        "count": 2
-      },
-      {
-        "tag": "Nmap",
-        "count": 2
-      },
-      {
-        "tag": "Obsidian Tc",
-        "count": 2
-      },
-      {
-        "tag": "Pydantic Deep 0 2",
-        "count": 2
-      },
-      {
-        "tag": "SEPPmail Secure Email Gateway",
-        "count": 2
-      },
-      {
-        "tag": "Tastyigniter",
-        "count": 2
-      },
-      {
-        "tag": "Tinypool",
-        "count": 2
-      },
-      {
-        "tag": "Android",
-        "count": 1
-      },
-      {
-        "tag": "Argv Parser",
-        "count": 1
-      },
-      {
-        "tag": "Better Auth",
-        "count": 1
-      },
-      {
-        "tag": "Bigcommerce-Api-Mcp",
-        "count": 1
-      },
-      {
-        "tag": "Bitcoinjs Lib",
-        "count": 1
-      },
-      {
-        "tag": "Budibase",
-        "count": 1
-      },
-      {
-        "tag": "Budibase From 3 39",
-        "count": 1
-      },
-      {
-        "tag": "Budibase From 3 41",
-        "count": 1
-      },
-      {
-        "tag": "Camunda 8 8 0",
-        "count": 1
-      },
-      {
-        "tag": "Client",
-        "count": 1
-      },
-      {
-        "tag": "Coder",
-        "count": 1
-      },
-      {
-        "tag": "Copeland XWEB Pro",
-        "count": 1
-      },
-      {
-        "tag": "Dbhub",
-        "count": 1
-      },
-      {
-        "tag": "Decompress",
-        "count": 1
-      },
-      {
-        "tag": "Detoxify 0 5 3",
-        "count": 1
-      },
-      {
-        "tag": "DIGIT Platform",
-        "count": 1
-      },
-      {
-        "tag": "Edbrowse",
-        "count": 1
-      },
-      {
-        "tag": "Ep Etherpad Lite",
-        "count": 1
-      },
-      {
-        "tag": "ESX",
-        "count": 1
-      },
-      {
-        "tag": "Everest Forms Everest Forms",
-        "count": 1
-      },
-      {
-        "tag": "Expander C",
-        "count": 1
-      },
-      {
-        "tag": "Fast Jwt",
-        "count": 1
-      },
-      {
-        "tag": "FFmpeg 3 0",
-        "count": 1
-      },
-      {
-        "tag": "FOG Project",
-        "count": 1
-      },
-      {
-        "tag": "Frappe Framework",
-        "count": 1
-      },
-      {
-        "tag": "Git Diff",
-        "count": 1
-      },
-      {
-        "tag": "HCIPy",
-        "count": 1
-      },
-      {
-        "tag": "Heym",
-        "count": 1
-      },
-      {
-        "tag": "HKUDS Nanobot From 0",
-        "count": 1
-      },
-      {
-        "tag": "HyperSpy From 1 2",
-        "count": 1
-      },
-      {
-        "tag": "HyperSpy From 1 4",
-        "count": 1
-      },
-      {
-        "tag": "Joomla Extension - Nextendweb",
-        "count": 1
-      },
-      {
-        "tag": "JSONSchema2PoPo2",
-        "count": 1
-      },
-      {
-        "tag": "Kestra",
-        "count": 1
-      },
-      {
-        "tag": "Kestra 1 3 24",
-        "count": 1
-      },
-      {
-        "tag": "LaraDashboard",
-        "count": 1
-      },
-      {
-        "tag": "Leo",
-        "count": 1
-      },
-      {
-        "tag": "Libexpat",
-        "count": 1
-      },
-      {
-        "tag": "Libgphoto2",
-        "count": 1
-      },
-      {
-        "tag": "Llama Cpp B11450",
-        "count": 1
-      },
-      {
-        "tag": "Login Flow Of Apache",
-        "count": 1
-      },
-      {
-        "tag": "Mcp-Video-Analyzer 0 2 0",
-        "count": 1
-      },
-      {
-        "tag": "Microsoft Office Visio",
-        "count": 1
-      },
-      {
-        "tag": "Mongoose",
-        "count": 1
-      },
-      {
-        "tag": "Nextjs",
-        "count": 1
-      },
-      {
-        "tag": "Node Opcua",
-        "count": 1
-      },
-      {
-        "tag": "Nodejs Whisper",
-        "count": 1
-      },
-      {
-        "tag": "Ntop N2n Supernode 3",
-        "count": 1
-      },
-      {
-        "tag": "OpenIMIS",
-        "count": 1
-      },
-      {
-        "tag": "OpenResty Stream-Lua-Nginx-Module",
-        "count": 1
-      },
-      {
-        "tag": "Parse 3 10 0",
-        "count": 1
-      },
-      {
-        "tag": "Piscina",
-        "count": 1
-      },
-      {
-        "tag": "Plugin Form Builder",
-        "count": 1
-      },
-      {
-        "tag": "Plugin Import Export",
-        "count": 1
-      },
-      {
-        "tag": "Plugin Scaffolder Backend",
-        "count": 1
-      },
-      {
-        "tag": "POSTAL 2",
-        "count": 1
-      },
-      {
-        "tag": "Proxy Addr",
-        "count": 1
-      },
-      {
-        "tag": "Quasar",
-        "count": 1
-      },
-      {
-        "tag": "RealVNC",
-        "count": 1
-      },
-      {
-        "tag": "SEPPMAIL Secure E-Mail Gateway",
-        "count": 1
-      },
-      {
-        "tag": "Seroval",
-        "count": 1
-      },
-      {
-        "tag": "Shell Quote",
-        "count": 1
-      },
-      {
-        "tag": "Signalk Server",
-        "count": 1
-      },
-      {
-        "tag": "Simple Git",
-        "count": 1
-      },
-      {
-        "tag": "SiYuan",
-        "count": 1
-      },
-      {
-        "tag": "Smart Portal Developed By",
-        "count": 1
-      },
-      {
-        "tag": "Sparkle",
-        "count": 1
-      },
-      {
-        "tag": "Sparkle 2 2 0",
-        "count": 1
-      },
-      {
-        "tag": "Start Server Core",
-        "count": 1
-      },
-      {
-        "tag": "Storybook",
-        "count": 1
-      },
-      {
-        "tag": "Suneditor",
-        "count": 1
-      },
-      {
-        "tag": "Svglib",
-        "count": 1
-      },
-      {
-        "tag": "Teracom TCW122B-CM Firmware",
-        "count": 1
-      },
-      {
-        "tag": "Tftpd",
-        "count": 1
-      },
-      {
-        "tag": "Thymeleaf",
-        "count": 1
-      },
-      {
-        "tag": "Tinacms",
-        "count": 1
-      },
-      {
-        "tag": "TMS Amelia Ameliabooking",
-        "count": 1
-      },
-      {
-        "tag": "Tobias WebinarIgnition Webinar-Ignition",
-        "count": 1
-      },
-      {
-        "tag": "Todoist Mcp",
-        "count": 1
-      },
-      {
-        "tag": "Trigger.Dev",
-        "count": 1
-      },
-      {
-        "tag": "Twenty",
-        "count": 1
-      },
-      {
-        "tag": "Typebot From 2 14",
-        "count": 1
-      },
-      {
-        "tag": "Weakness",
-        "count": 1
-      },
-      {
-        "tag": "Web Core",
-        "count": 1
-      },
-      {
-        "tag": "Webmin",
-        "count": 1
-      },
-      {
-        "tag": "WeDevs WP ERP Erp",
-        "count": 1
-      },
-      {
-        "tag": "Xo Server",
         "count": 1
       }
     ],
@@ -908,7 +1140,7 @@
     },
     {
       "id": 1034,
-      "slug": "1034-cve-2026-136113-component",
+      "slug": "1034-component",
       "title": "CVE-2026-136113 分析：未标注产品 SQL注入的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -923,16 +1155,16 @@
       "excerpt": "本文整理 CVE-2026-136113 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.3），关联 CWE-89，属于SQL注入类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 509,
       "readingMinutes": 2,
-      "file": "content/posts/1034-cve-2026-136113-component.md"
+      "file": "content/posts/1034-component.md"
     },
     {
       "id": 1035,
-      "slug": "1035-cve-2026-136115-component",
-      "title": "CVE-2026-136115 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1035-memberpress-discord-addon",
+      "title": "CVE-2026-136115 分析：MemberPress Discord Addon 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "MemberPress Discord Addon",
         "安全缺陷",
         "2026"
       ],
@@ -942,7 +1174,7 @@
       "excerpt": "本文整理 CVE-2026-136115 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-266，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 500,
       "readingMinutes": 2,
-      "file": "content/posts/1035-cve-2026-136115-component.md"
+      "file": "content/posts/1035-memberpress-discord-addon.md"
     },
     {
       "id": 1036,
@@ -965,12 +1197,12 @@
     },
     {
       "id": 1037,
-      "slug": "1037-cve-2026-110739-component",
-      "title": "CVE-2026-110739 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1037-google-cloud-gke-fleet",
+      "title": "CVE-2026-110739 分析：Google Cloud GKE Fleet 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Google Cloud GKE Fleet",
         "安全缺陷",
         "2026"
       ],
@@ -980,16 +1212,16 @@
       "excerpt": "本文整理 CVE-2026-110739 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-184，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 508,
       "readingMinutes": 2,
-      "file": "content/posts/1037-cve-2026-110739-component.md"
+      "file": "content/posts/1037-google-cloud-gke-fleet.md"
     },
     {
       "id": 1038,
-      "slug": "1038-cve-2026-85258-component",
-      "title": "CVE-2026-85258 分析：未标注产品 越权访问的核对与加固",
+      "slug": "1038-google-cloud-vertex-ai",
+      "title": "CVE-2026-85258 分析：Google Cloud Vertex AI 越权访问的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Google Cloud Vertex AI",
         "越权访问",
         "2026"
       ],
@@ -999,16 +1231,16 @@
       "excerpt": "本文整理 CVE-2026-85258 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-862，属于越权访问类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 530,
       "readingMinutes": 2,
-      "file": "content/posts/1038-cve-2026-85258-component.md"
+      "file": "content/posts/1038-google-cloud-vertex-ai.md"
     },
     {
       "id": 1039,
-      "slug": "1039-cve-2026-134994-component",
-      "title": "CVE-2026-134994 分析：未标注产品 内存破坏的核对与加固",
+      "slug": "1039-nitramix-revertix",
+      "title": "CVE-2026-134994 分析：Nitramix Revertix 内存破坏的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Nitramix Revertix",
         "内存破坏",
         "2026"
       ],
@@ -1018,11 +1250,11 @@
       "excerpt": "本文整理 CVE-2026-134994 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-502，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 515,
       "readingMinutes": 2,
-      "file": "content/posts/1039-cve-2026-134994-component.md"
+      "file": "content/posts/1039-nitramix-revertix.md"
     },
     {
       "id": 1040,
-      "slug": "1040-cve-2026-135009-component",
+      "slug": "1040-component",
       "title": "CVE-2026-135009 分析：未标注产品 SQL注入的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -1037,16 +1269,16 @@
       "excerpt": "本文整理 CVE-2026-135009 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.3），关联 CWE-89，属于SQL注入类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 509,
       "readingMinutes": 2,
-      "file": "content/posts/1040-cve-2026-135009-component.md"
+      "file": "content/posts/1040-component.md"
     },
     {
       "id": 1041,
-      "slug": "1041-cve-2026-124981-component",
-      "title": "CVE-2026-124981 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1041-mendix-oidc-provider",
+      "title": "CVE-2026-124981 分析：Mendix OIDC Provider 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Mendix OIDC Provider",
         "安全缺陷",
         "2026"
       ],
@@ -1056,7 +1288,7 @@
       "excerpt": "本文整理 CVE-2026-124981 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 8.7），关联 CWE-347，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 510,
       "readingMinutes": 2,
-      "file": "content/posts/1041-cve-2026-124981-component.md"
+      "file": "content/posts/1041-mendix-oidc-provider.md"
     },
     {
       "id": 1042,
@@ -1079,12 +1311,12 @@
     },
     {
       "id": 1043,
-      "slug": "1043-cve-2026-134963-component",
-      "title": "CVE-2026-134963 分析：未标注产品 RCE的核对与加固",
+      "slug": "1043-webdeclic",
+      "title": "CVE-2026-134963 分析：Webdeclic RCE的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Webdeclic",
         "RCE",
         "2026"
       ],
@@ -1094,7 +1326,7 @@
       "excerpt": "本文整理 CVE-2026-134963 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.9），关联 CWE-94，属于RCE类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 504,
       "readingMinutes": 2,
-      "file": "content/posts/1043-cve-2026-134963-component.md"
+      "file": "content/posts/1043-webdeclic.md"
     },
     {
       "id": 1044,
@@ -1117,12 +1349,12 @@
     },
     {
       "id": 1045,
-      "slug": "1045-cve-2026-106169-component",
-      "title": "CVE-2026-106169 分析：未标注产品 内存破坏的核对与加固",
+      "slug": "1045-google-cloud-eventbus",
+      "title": "CVE-2026-106169 分析：Google Cloud Eventbus 内存破坏的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Google Cloud Eventbus",
         "内存破坏",
         "2026"
       ],
@@ -1132,16 +1364,16 @@
       "excerpt": "本文整理 CVE-2026-106169 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-502，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 513,
       "readingMinutes": 2,
-      "file": "content/posts/1045-cve-2026-106169-component.md"
+      "file": "content/posts/1045-google-cloud-eventbus.md"
     },
     {
       "id": 1046,
-      "slug": "1046-cve-2026-59103-component",
-      "title": "CVE-2026-59103 分析：未标注产品 认证绕过的核对与加固",
+      "slug": "1046-moneo-erp",
+      "title": "CVE-2026-59103 分析：MONEO ERP 认证绕过的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "MONEO ERP",
         "认证绕过",
         "2026"
       ],
@@ -1151,7 +1383,7 @@
       "excerpt": "本文整理 CVE-2026-59103 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-288，属于认证绕过类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 527,
       "readingMinutes": 2,
-      "file": "content/posts/1046-cve-2026-59103-component.md"
+      "file": "content/posts/1046-moneo-erp.md"
     },
     {
       "id": 1047,
@@ -1174,12 +1406,12 @@
     },
     {
       "id": 1048,
-      "slug": "1048-cve-2026-137724-component",
-      "title": "CVE-2026-137724 分析：未标注产品 认证绕过的核对与加固",
+      "slug": "1048-mitel-openscape-4000",
+      "title": "CVE-2026-137724 分析：Mitel OpenScape 4000 认证绕过的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Mitel OpenScape 4000",
         "认证绕过",
         "2026"
       ],
@@ -1189,16 +1421,16 @@
       "excerpt": "本文整理 CVE-2026-137724 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-306，属于认证绕过类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 521,
       "readingMinutes": 2,
-      "file": "content/posts/1048-cve-2026-137724-component.md"
+      "file": "content/posts/1048-mitel-openscape-4000.md"
     },
     {
       "id": 1049,
-      "slug": "1049-cve-2026-137721-component",
-      "title": "CVE-2026-137721 分析：未标注产品 命令注入的核对与加固",
+      "slug": "1049-mitel-openscape-4000",
+      "title": "CVE-2026-137721 分析：Mitel OpenScape 4000 命令注入的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Mitel OpenScape 4000",
         "命令注入",
         "2026"
       ],
@@ -1208,16 +1440,16 @@
       "excerpt": "本文整理 CVE-2026-137721 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-78，属于命令注入类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 515,
       "readingMinutes": 2,
-      "file": "content/posts/1049-cve-2026-137721-component.md"
+      "file": "content/posts/1049-mitel-openscape-4000.md"
     },
     {
       "id": 1050,
-      "slug": "1050-cve-2026-137723-component",
-      "title": "CVE-2026-137723 分析：未标注产品 命令注入的核对与加固",
+      "slug": "1050-mitel-openscape-4000",
+      "title": "CVE-2026-137723 分析：Mitel OpenScape 4000 命令注入的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Mitel OpenScape 4000",
         "命令注入",
         "2026"
       ],
@@ -1227,7 +1459,7 @@
       "excerpt": "本文整理 CVE-2026-137723 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.6），关联 CWE-78，属于命令注入类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 517,
       "readingMinutes": 2,
-      "file": "content/posts/1050-cve-2026-137723-component.md"
+      "file": "content/posts/1050-mitel-openscape-4000.md"
     },
     {
       "id": 1051,
@@ -1250,12 +1482,12 @@
     },
     {
       "id": 1052,
-      "slug": "1052-cve-2026-115867-component",
-      "title": "CVE-2026-115867 分析：未标注产品 文件上传的核对与加固",
+      "slug": "1052-database-for-contact-form-7",
+      "title": "CVE-2026-115867 分析：Database for Contact Form 7 文件上传的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Database for Contact Form 7",
         "文件上传",
         "2026"
       ],
@@ -1265,16 +1497,16 @@
       "excerpt": "本文整理 CVE-2026-115867 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-434，属于文件上传类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 525,
       "readingMinutes": 2,
-      "file": "content/posts/1052-cve-2026-115867-component.md"
+      "file": "content/posts/1052-database-for-contact-form-7.md"
     },
     {
       "id": 1053,
-      "slug": "1053-cve-2026-106125-component",
-      "title": "CVE-2026-106125 分析：未标注产品 RCE的核对与加固",
+      "slug": "1053-sneeit-framework",
+      "title": "CVE-2026-106125 分析：Sneeit Framework RCE的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Sneeit Framework",
         "RCE",
         "2026"
       ],
@@ -1284,7 +1516,7 @@
       "excerpt": "本文整理 CVE-2026-106125 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-94，属于RCE类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 512,
       "readingMinutes": 2,
-      "file": "content/posts/1053-cve-2026-106125-component.md"
+      "file": "content/posts/1053-sneeit-framework.md"
     },
     {
       "id": 1054,
@@ -1459,12 +1691,12 @@
     },
     {
       "id": 1063,
-      "slug": "1063-cve-2026-126984-component",
-      "title": "CVE-2026-126984 分析：未标注产品 SSRF的核对与加固",
+      "slug": "1063-gitlab",
+      "title": "CVE-2026-126984 分析：GitLab SSRF的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "GitLab",
         "SSRF",
         "2026"
       ],
@@ -1474,16 +1706,16 @@
       "excerpt": "本文整理 CVE-2026-126984 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-918，属于SSRF类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 518,
       "readingMinutes": 2,
-      "file": "content/posts/1063-cve-2026-126984-component.md"
+      "file": "content/posts/1063-gitlab.md"
     },
     {
       "id": 1064,
-      "slug": "1064-cve-2026-136240-component",
-      "title": "CVE-2026-136240 分析：未标注产品 内存破坏的核对与加固",
+      "slug": "1064-pdf-invoice-for-woocommerce",
+      "title": "CVE-2026-136240 分析：PDF Invoice for WooCommerce 内存破坏的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "PDF Invoice for WooCommerce",
         "内存破坏",
         "2026"
       ],
@@ -1493,16 +1725,16 @@
       "excerpt": "本文整理 CVE-2026-136240 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.1），关联 CWE-502，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 521,
       "readingMinutes": 2,
-      "file": "content/posts/1064-cve-2026-136240-component.md"
+      "file": "content/posts/1064-pdf-invoice-for-woocommerce.md"
     },
     {
       "id": 1065,
-      "slug": "1065-cve-2026-135641-component",
-      "title": "CVE-2026-135641 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1065-wp-job-portal",
+      "title": "CVE-2026-135641 分析：WP Job Portal 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "WP Job Portal",
         "安全缺陷",
         "2026"
       ],
@@ -1512,16 +1744,16 @@
       "excerpt": "本文整理 CVE-2026-135641 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.1），关联 CWE-269，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 514,
       "readingMinutes": 2,
-      "file": "content/posts/1065-cve-2026-135641-component.md"
+      "file": "content/posts/1065-wp-job-portal.md"
     },
     {
       "id": 1066,
-      "slug": "1066-cve-2026-133951-component",
-      "title": "CVE-2026-133951 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1066-simple-membership",
+      "title": "CVE-2026-133951 分析：Simple Membership 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Simple Membership",
         "安全缺陷",
         "2026"
       ],
@@ -1531,16 +1763,16 @@
       "excerpt": "本文整理 CVE-2026-133951 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.1），关联 CWE-269，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 510,
       "readingMinutes": 2,
-      "file": "content/posts/1066-cve-2026-133951-component.md"
+      "file": "content/posts/1066-simple-membership.md"
     },
     {
       "id": 1067,
-      "slug": "1067-cve-2026-134173-component",
-      "title": "CVE-2026-134173 分析：未标注产品 文件上传的核对与加固",
+      "slug": "1067-wordpress-file-upload",
+      "title": "CVE-2026-134173 分析：WordPress File Upload 文件上传的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "WordPress File Upload",
         "文件上传",
         "2026"
       ],
@@ -1550,16 +1782,16 @@
       "excerpt": "本文整理 CVE-2026-134173 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.1），关联 CWE-22，属于文件上传类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 523,
       "readingMinutes": 2,
-      "file": "content/posts/1067-cve-2026-134173-component.md"
+      "file": "content/posts/1067-wordpress-file-upload.md"
     },
     {
       "id": 1068,
-      "slug": "1068-cve-2026-104998-component",
-      "title": "CVE-2026-104998 分析：未标注产品 文件上传的核对与加固",
+      "slug": "1068-product-input-fields-for-woocommerc",
+      "title": "CVE-2026-104998 分析：Product Input Fields for WooCommerce 文件上传的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Product Input Fields for WooCommerce",
         "文件上传",
         "2026"
       ],
@@ -1569,7 +1801,7 @@
       "excerpt": "本文整理 CVE-2026-104998 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-434，属于文件上传类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 523,
       "readingMinutes": 2,
-      "file": "content/posts/1068-cve-2026-104998-component.md"
+      "file": "content/posts/1068-product-input-fields-for-woocommerc.md"
     },
     {
       "id": 1069,
@@ -1630,12 +1862,12 @@
     },
     {
       "id": 1072,
-      "slug": "1072-cve-2026-134481-component",
-      "title": "CVE-2026-134481 分析：未标注产品 内存破坏的核对与加固",
+      "slug": "1072-ultimate-member",
+      "title": "CVE-2026-134481 分析：Ultimate Member 内存破坏的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Ultimate Member",
         "内存破坏",
         "2026"
       ],
@@ -1645,16 +1877,16 @@
       "excerpt": "本文整理 CVE-2026-134481 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-502，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 515,
       "readingMinutes": 2,
-      "file": "content/posts/1072-cve-2026-134481-component.md"
+      "file": "content/posts/1072-ultimate-member.md"
     },
     {
       "id": 1073,
-      "slug": "1073-cve-2026-131767-component",
-      "title": "CVE-2026-131767 分析：未标注产品 内存破坏的核对与加固",
+      "slug": "1073-funnelkit-automations",
+      "title": "CVE-2026-131767 分析：FunnelKit Automations 内存破坏的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "FunnelKit Automations",
         "内存破坏",
         "2026"
       ],
@@ -1664,7 +1896,7 @@
       "excerpt": "本文整理 CVE-2026-131767 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-502，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 515,
       "readingMinutes": 2,
-      "file": "content/posts/1073-cve-2026-131767-component.md"
+      "file": "content/posts/1073-funnelkit-automations.md"
     },
     {
       "id": 1074,
@@ -1706,12 +1938,12 @@
     },
     {
       "id": 1076,
-      "slug": "1076-cve-2026-123912-component",
-      "title": "CVE-2026-123912 分析：未标注产品 内存破坏的核对与加固",
+      "slug": "1076-vmware-esxi",
+      "title": "CVE-2026-123912 分析：VMware ESXi 内存破坏的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "VMware ESXi",
         "内存破坏",
         "2026"
       ],
@@ -1721,7 +1953,7 @@
       "excerpt": "本文整理 CVE-2026-123912 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.3），关联 CWE-787，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 525,
       "readingMinutes": 2,
-      "file": "content/posts/1076-cve-2026-123912-component.md"
+      "file": "content/posts/1076-vmware-esxi.md"
     },
     {
       "id": 1077,
@@ -1744,12 +1976,12 @@
     },
     {
       "id": 1078,
-      "slug": "1078-cve-2026-133336-component",
-      "title": "CVE-2026-133336 分析：未标注产品 文件上传的核对与加固",
+      "slug": "1078-chronoforms",
+      "title": "CVE-2026-133336 分析：ChronoForms 文件上传的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "ChronoForms",
         "文件上传",
         "2026"
       ],
@@ -1759,7 +1991,7 @@
       "excerpt": "本文整理 CVE-2026-133336 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-434，属于文件上传类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 509,
       "readingMinutes": 2,
-      "file": "content/posts/1078-cve-2026-133336-component.md"
+      "file": "content/posts/1078-chronoforms.md"
     },
     {
       "id": 1079,
@@ -1782,12 +2014,12 @@
     },
     {
       "id": 1080,
-      "slug": "1080-cve-2026-133971-component",
-      "title": "CVE-2026-133971 分析：未标注产品 认证绕过的核对与加固",
+      "slug": "1080-hpe-networking",
+      "title": "CVE-2026-133971 分析：HPE Networking 认证绕过的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "HPE Networking",
         "认证绕过",
         "2026"
       ],
@@ -1797,16 +2029,16 @@
       "excerpt": "本文整理 CVE-2026-133971 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 未标注 CWE，属于认证绕过类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 523,
       "readingMinutes": 2,
-      "file": "content/posts/1080-cve-2026-133971-component.md"
+      "file": "content/posts/1080-hpe-networking.md"
     },
     {
       "id": 1081,
-      "slug": "1081-cve-2026-133973-component",
-      "title": "CVE-2026-133973 分析：未标注产品 命令注入的核对与加固",
+      "slug": "1081-hpe-networking",
+      "title": "CVE-2026-133973 分析：HPE Networking 命令注入的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "HPE Networking",
         "命令注入",
         "2026"
       ],
@@ -1816,16 +2048,16 @@
       "excerpt": "本文整理 CVE-2026-133973 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 未标注 CWE，属于命令注入类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 519,
       "readingMinutes": 2,
-      "file": "content/posts/1081-cve-2026-133973-component.md"
+      "file": "content/posts/1081-hpe-networking.md"
     },
     {
       "id": 1082,
-      "slug": "1082-cve-2026-133972-component",
-      "title": "CVE-2026-133972 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1082-hpe-networking",
+      "title": "CVE-2026-133972 分析：HPE Networking 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "HPE Networking",
         "安全缺陷",
         "2026"
       ],
@@ -1835,16 +2067,16 @@
       "excerpt": "本文整理 CVE-2026-133972 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 未标注 CWE，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 512,
       "readingMinutes": 2,
-      "file": "content/posts/1082-cve-2026-133972-component.md"
+      "file": "content/posts/1082-hpe-networking.md"
     },
     {
       "id": 1083,
-      "slug": "1083-cve-2026-136823-component",
-      "title": "CVE-2026-136823 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1083-d-link-r32",
+      "title": "CVE-2026-136823 分析：D-Link R32 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "D-Link R32",
         "安全缺陷",
         "2026"
       ],
@@ -1854,7 +2086,7 @@
       "excerpt": "本文整理 CVE-2026-136823 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-77，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 516,
       "readingMinutes": 2,
-      "file": "content/posts/1083-cve-2026-136823-component.md"
+      "file": "content/posts/1083-d-link-r32.md"
     },
     {
       "id": 1084,
@@ -1934,12 +2166,12 @@
     },
     {
       "id": 1088,
-      "slug": "1088-cve-2026-136835-component",
-      "title": "CVE-2026-136835 分析：未标注产品 RCE的核对与加固",
+      "slug": "1088-jenkins-script-security-plugin",
+      "title": "CVE-2026-136835 分析：Jenkins Script Security Plugin RCE的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Jenkins Script Security Plugin",
         "RCE",
         "2026"
       ],
@@ -1949,7 +2181,7 @@
       "excerpt": "本文整理 CVE-2026-136835 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.9），关联 CWE-94，属于RCE类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 506,
       "readingMinutes": 2,
-      "file": "content/posts/1088-cve-2026-136835-component.md"
+      "file": "content/posts/1088-jenkins-script-security-plugin.md"
     },
     {
       "id": 1089,
@@ -1972,12 +2204,12 @@
     },
     {
       "id": 1090,
-      "slug": "1090-cve-2026-114346-component",
-      "title": "CVE-2026-114346 分析：未标注产品 越权访问的核对与加固",
+      "slug": "1090-prestashop-phsuperpack",
+      "title": "CVE-2026-114346 分析：PrestaShop phsuperpack 越权访问的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "PrestaShop phsuperpack",
         "越权访问",
         "2026"
       ],
@@ -1987,16 +2219,16 @@
       "excerpt": "本文整理 CVE-2026-114346 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-862，属于越权访问类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 528,
       "readingMinutes": 2,
-      "file": "content/posts/1090-cve-2026-114346-component.md"
+      "file": "content/posts/1090-prestashop-phsuperpack.md"
     },
     {
       "id": 1091,
-      "slug": "1091-cve-2026-97180-component",
-      "title": "CVE-2026-97180 分析：未标注产品 命令注入的核对与加固",
+      "slug": "1091-assa-abloy-seawing-sc-1000",
+      "title": "CVE-2026-97180 分析：ASSA ABLOY Seawing SC-1000 命令注入的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "ASSA ABLOY Seawing SC-1000",
         "命令注入",
         "2026"
       ],
@@ -2006,16 +2238,16 @@
       "excerpt": "本文整理 CVE-2026-97180 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-78，属于命令注入类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 513,
       "readingMinutes": 2,
-      "file": "content/posts/1091-cve-2026-97180-component.md"
+      "file": "content/posts/1091-assa-abloy-seawing-sc-1000.md"
     },
     {
       "id": 1092,
-      "slug": "1092-cve-2026-129968-component",
-      "title": "CVE-2026-129968 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1092-litespeed-cache-for-prestashop",
+      "title": "CVE-2026-129968 分析：LiteSpeed Cache for PrestaShop 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "LiteSpeed Cache for PrestaShop",
         "安全缺陷",
         "2026"
       ],
@@ -2025,16 +2257,16 @@
       "excerpt": "本文整理 CVE-2026-129968 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-1336，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 506,
       "readingMinutes": 2,
-      "file": "content/posts/1092-cve-2026-129968-component.md"
+      "file": "content/posts/1092-litespeed-cache-for-prestashop.md"
     },
     {
       "id": 1093,
-      "slug": "1093-cve-2026-135888-component",
-      "title": "CVE-2026-135888 分析：未标注产品 路径穿越的核对与加固",
+      "slug": "1093-component",
+      "title": "CVE-2026-135888 分析：自定义首页资源端点 路径穿越的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "自定义首页资源端点",
         "路径穿越",
         "2026"
       ],
@@ -2044,16 +2276,16 @@
       "excerpt": "本文整理 CVE-2026-135888 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-22，属于路径穿越类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 509,
       "readingMinutes": 2,
-      "file": "content/posts/1093-cve-2026-135888-component.md"
+      "file": "content/posts/1093-component.md"
     },
     {
       "id": 1094,
-      "slug": "1094-cve-2026-125812-component",
-      "title": "CVE-2026-125812 分析：未标注产品 路径穿越的核对与加固",
+      "slug": "1094-component",
+      "title": "CVE-2026-125812 分析：路径遍历组件 路径穿越的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "路径遍历组件",
         "路径穿越",
         "2026"
       ],
@@ -2063,7 +2295,7 @@
       "excerpt": "本文整理 CVE-2026-125812 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-22，属于路径穿越类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 517,
       "readingMinutes": 2,
-      "file": "content/posts/1094-cve-2026-125812-component.md"
+      "file": "content/posts/1094-component.md"
     },
     {
       "id": 1095,
@@ -2105,12 +2337,12 @@
     },
     {
       "id": 1097,
-      "slug": "1097-cve-2026-133335-component",
-      "title": "CVE-2026-133335 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1097-virtuemart",
+      "title": "CVE-2026-133335 分析：VirtueMart 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "VirtueMart",
         "安全缺陷",
         "2026"
       ],
@@ -2120,7 +2352,7 @@
       "excerpt": "本文整理 CVE-2026-133335 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-98，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 500,
       "readingMinutes": 2,
-      "file": "content/posts/1097-cve-2026-133335-component.md"
+      "file": "content/posts/1097-virtuemart.md"
     },
     {
       "id": 1098,
@@ -2143,12 +2375,12 @@
     },
     {
       "id": 1099,
-      "slug": "1099-cve-2026-136553-component",
-      "title": "CVE-2026-136553 分析：未标注产品 认证绕过的核对与加固",
+      "slug": "1099-tenda-rx3",
+      "title": "CVE-2026-136553 分析：Tenda RX3 认证绕过的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Tenda RX3",
         "认证绕过",
         "2026"
       ],
@@ -2158,7 +2390,7 @@
       "excerpt": "本文整理 CVE-2026-136553 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-287，属于认证绕过类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 529,
       "readingMinutes": 2,
-      "file": "content/posts/1099-cve-2026-136553-component.md"
+      "file": "content/posts/1099-tenda-rx3.md"
     },
     {
       "id": 1100,
@@ -2181,12 +2413,12 @@
     },
     {
       "id": 1101,
-      "slug": "1101-cve-2026-136548-component",
-      "title": "CVE-2026-136548 分析：未标注产品 内存破坏的核对与加固",
+      "slug": "1101-tenda-rx3",
+      "title": "CVE-2026-136548 分析：Tenda RX3 内存破坏的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Tenda RX3",
         "内存破坏",
         "2026"
       ],
@@ -2196,16 +2428,16 @@
       "excerpt": "本文整理 CVE-2026-136548 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-119，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 525,
       "readingMinutes": 2,
-      "file": "content/posts/1101-cve-2026-136548-component.md"
+      "file": "content/posts/1101-tenda-rx3.md"
     },
     {
       "id": 1102,
-      "slug": "1102-cve-2026-136547-component",
-      "title": "CVE-2026-136547 分析：未标注产品 认证绕过的核对与加固",
+      "slug": "1102-tenda-rx3",
+      "title": "CVE-2026-136547 分析：Tenda RX3 认证绕过的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Tenda RX3",
         "认证绕过",
         "2026"
       ],
@@ -2215,7 +2447,7 @@
       "excerpt": "本文整理 CVE-2026-136547 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-287，属于认证绕过类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 525,
       "readingMinutes": 2,
-      "file": "content/posts/1102-cve-2026-136547-component.md"
+      "file": "content/posts/1102-tenda-rx3.md"
     },
     {
       "id": 1103,
@@ -2238,12 +2470,12 @@
     },
     {
       "id": 1104,
-      "slug": "1104-cve-2026-136136-component",
-      "title": "CVE-2026-136136 分析：未标注产品 认证绕过的核对与加固",
+      "slug": "1104-netis-wf2409e",
+      "title": "CVE-2026-136136 分析：Netis WF2409E 认证绕过的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Netis WF2409E",
         "认证绕过",
         "2026"
       ],
@@ -2253,16 +2485,16 @@
       "excerpt": "本文整理 CVE-2026-136136 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-287，属于认证绕过类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 525,
       "readingMinutes": 2,
-      "file": "content/posts/1104-cve-2026-136136-component.md"
+      "file": "content/posts/1104-netis-wf2409e.md"
     },
     {
       "id": 1105,
-      "slug": "1105-cve-2026-132726-component",
-      "title": "CVE-2026-132726 分析：未标注产品 内存破坏的核对与加固",
+      "slug": "1105-mediawiki-echo-extension",
+      "title": "CVE-2026-132726 分析：MediaWiki Echo Extension 内存破坏的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "MediaWiki Echo Extension",
         "内存破坏",
         "2026"
       ],
@@ -2272,16 +2504,16 @@
       "excerpt": "本文整理 CVE-2026-132726 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-502，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 507,
       "readingMinutes": 2,
-      "file": "content/posts/1105-cve-2026-132726-component.md"
+      "file": "content/posts/1105-mediawiki-echo-extension.md"
     },
     {
       "id": 1106,
-      "slug": "1106-cve-2026-132694-component",
-      "title": "CVE-2026-132694 分析：未标注产品 越权访问的核对与加固",
+      "slug": "1106-mediawiki-oathauth-extension",
+      "title": "CVE-2026-132694 分析：MediaWiki OATHAuth Extension 越权访问的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "MediaWiki OATHAuth Extension",
         "越权访问",
         "2026"
       ],
@@ -2291,16 +2523,16 @@
       "excerpt": "本文整理 CVE-2026-132694 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-863，属于越权访问类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 522,
       "readingMinutes": 2,
-      "file": "content/posts/1106-cve-2026-132694-component.md"
+      "file": "content/posts/1106-mediawiki-oathauth-extension.md"
     },
     {
       "id": 1107,
-      "slug": "1107-cve-2026-132697-component",
-      "title": "CVE-2026-132697 分析：未标注产品 越权访问的核对与加固",
+      "slug": "1107-mediawiki-emailauth-extension",
+      "title": "CVE-2026-132697 分析：MediaWiki EmailAuth Extension 越权访问的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "MediaWiki EmailAuth Extension",
         "越权访问",
         "2026"
       ],
@@ -2310,16 +2542,16 @@
       "excerpt": "本文整理 CVE-2026-132697 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-862，属于越权访问类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 522,
       "readingMinutes": 2,
-      "file": "content/posts/1107-cve-2026-132697-component.md"
+      "file": "content/posts/1107-mediawiki-emailauth-extension.md"
     },
     {
       "id": 1108,
-      "slug": "1108-cve-2026-132669-component",
-      "title": "CVE-2026-132669 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1108-mediawiki-editaccount-extension",
+      "title": "CVE-2026-132669 分析：MediaWiki EditAccount Extension 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "MediaWiki EditAccount Extension",
         "安全缺陷",
         "2026"
       ],
@@ -2329,16 +2561,16 @@
       "excerpt": "本文整理 CVE-2026-132669 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-284，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 496,
       "readingMinutes": 2,
-      "file": "content/posts/1108-cve-2026-132669-component.md"
+      "file": "content/posts/1108-mediawiki-editaccount-extension.md"
     },
     {
       "id": 1109,
-      "slug": "1109-cve-2026-124284-component",
-      "title": "CVE-2026-124284 分析：未标注产品 认证绕过的核对与加固",
+      "slug": "1109-genetec-security-center",
+      "title": "CVE-2026-124284 分析：Genetec Security Center 认证绕过的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Genetec Security Center",
         "认证绕过",
         "2026"
       ],
@@ -2348,16 +2580,16 @@
       "excerpt": "本文整理 CVE-2026-124284 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-522，属于认证绕过类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 517,
       "readingMinutes": 2,
-      "file": "content/posts/1109-cve-2026-124284-component.md"
+      "file": "content/posts/1109-genetec-security-center.md"
     },
     {
       "id": 1110,
-      "slug": "1110-cve-2026-86155-component",
-      "title": "CVE-2026-86155 分析：未标注产品 SSRF的核对与加固",
+      "slug": "1110-apache-jena-fuseki",
+      "title": "CVE-2026-86155 分析：Apache Jena Fuseki SSRF的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Apache Jena Fuseki",
         "SSRF",
         "2026"
       ],
@@ -2367,7 +2599,7 @@
       "excerpt": "本文整理 CVE-2026-86155 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-918，属于SSRF类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 510,
       "readingMinutes": 2,
-      "file": "content/posts/1110-cve-2026-86155-component.md"
+      "file": "content/posts/1110-apache-jena-fuseki.md"
     },
     {
       "id": 1111,
@@ -2409,12 +2641,12 @@
     },
     {
       "id": 1113,
-      "slug": "1113-cve-2026-136441-component",
-      "title": "CVE-2026-136441 分析：未标注产品 认证绕过的核对与加固",
+      "slug": "1113-bytebase-dbhub-mcp",
+      "title": "CVE-2026-136441 分析：Bytebase DBHub MCP 认证绕过的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Bytebase DBHub MCP",
         "认证绕过",
         "2026"
       ],
@@ -2424,16 +2656,16 @@
       "excerpt": "本文整理 CVE-2026-136441 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-863，属于认证绕过类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 513,
       "readingMinutes": 2,
-      "file": "content/posts/1113-cve-2026-136441-component.md"
+      "file": "content/posts/1113-bytebase-dbhub-mcp.md"
     },
     {
       "id": 1114,
-      "slug": "1114-cve-2026-136434-component",
-      "title": "CVE-2026-136434 分析：未标注产品 命令注入的核对与加固",
+      "slug": "1114-super-magic-phpsandbox",
+      "title": "CVE-2026-136434 分析：Super Magic PHPSandbox 命令注入的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Super Magic PHPSandbox",
         "命令注入",
         "2026"
       ],
@@ -2443,7 +2675,7 @@
       "excerpt": "本文整理 CVE-2026-136434 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-94，属于命令注入类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 511,
       "readingMinutes": 2,
-      "file": "content/posts/1114-cve-2026-136434-component.md"
+      "file": "content/posts/1114-super-magic-phpsandbox.md"
     },
     {
       "id": 1115,
@@ -2523,12 +2755,12 @@
     },
     {
       "id": 1119,
-      "slug": "1119-cve-2026-135797-component",
-      "title": "CVE-2026-135797 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1119-volans-ngfw",
+      "title": "CVE-2026-135797 分析：Volans NGFW 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Volans NGFW",
         "安全缺陷",
         "2026"
       ],
@@ -2538,16 +2770,16 @@
       "excerpt": "本文整理 CVE-2026-135797 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-77，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 510,
       "readingMinutes": 2,
-      "file": "content/posts/1119-cve-2026-135797-component.md"
+      "file": "content/posts/1119-volans-ngfw.md"
     },
     {
       "id": 1120,
-      "slug": "1120-cve-2026-132877-component",
-      "title": "CVE-2026-132877 分析：未标注产品 RCE的核对与加固",
+      "slug": "1120-adobe-experience-manager",
+      "title": "CVE-2026-132877 分析：Adobe Experience Manager RCE的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Adobe Experience Manager",
         "RCE",
         "2026"
       ],
@@ -2557,16 +2789,16 @@
       "excerpt": "本文整理 CVE-2026-132877 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.9），关联 CWE-94，属于RCE类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 510,
       "readingMinutes": 2,
-      "file": "content/posts/1120-cve-2026-132877-component.md"
+      "file": "content/posts/1120-adobe-experience-manager.md"
     },
     {
       "id": 1121,
-      "slug": "1121-cve-2026-123266-component",
-      "title": "CVE-2026-123266 分析：未标注产品 RCE的核对与加固",
+      "slug": "1121-adobe-experience-manager",
+      "title": "CVE-2026-123266 分析：Adobe Experience Manager RCE的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Adobe Experience Manager",
         "RCE",
         "2026"
       ],
@@ -2576,16 +2808,16 @@
       "excerpt": "本文整理 CVE-2026-123266 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.9），关联 CWE-94，属于RCE类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 510,
       "readingMinutes": 2,
-      "file": "content/posts/1121-cve-2026-123266-component.md"
+      "file": "content/posts/1121-adobe-experience-manager.md"
     },
     {
       "id": 1122,
-      "slug": "1122-cve-2026-135792-component",
-      "title": "CVE-2026-135792 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1122-panabit-smart-application-gateway",
+      "title": "CVE-2026-135792 分析：Panabit Smart Application Gateway 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Panabit Smart Application Gateway",
         "安全缺陷",
         "2026"
       ],
@@ -2595,16 +2827,16 @@
       "excerpt": "本文整理 CVE-2026-135792 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-77，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 508,
       "readingMinutes": 2,
-      "file": "content/posts/1122-cve-2026-135792-component.md"
+      "file": "content/posts/1122-panabit-smart-application-gateway.md"
     },
     {
       "id": 1123,
-      "slug": "1123-cve-2026-129393-component",
-      "title": "CVE-2026-129393 分析：未标注产品 XXE的核对与加固",
+      "slug": "1123-joomla-core",
+      "title": "CVE-2026-129393 分析：Joomla Core XXE的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Joomla Core",
         "XXE",
         "2026"
       ],
@@ -2614,16 +2846,16 @@
       "excerpt": "本文整理 CVE-2026-129393 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-91，属于XXE类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 486,
       "readingMinutes": 2,
-      "file": "content/posts/1123-cve-2026-129393-component.md"
+      "file": "content/posts/1123-joomla-core.md"
     },
     {
       "id": 1124,
-      "slug": "1124-cve-2026-125676-component",
-      "title": "CVE-2026-125676 分析：未标注产品 RCE的核对与加固",
+      "slug": "1124-adobe-campaign-classic",
+      "title": "CVE-2026-125676 分析：Adobe Campaign Classic RCE的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Adobe Campaign Classic",
         "RCE",
         "2026"
       ],
@@ -2633,7 +2865,7 @@
       "excerpt": "本文整理 CVE-2026-125676 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.9），关联 CWE-94，属于RCE类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 512,
       "readingMinutes": 2,
-      "file": "content/posts/1124-cve-2026-125676-component.md"
+      "file": "content/posts/1124-adobe-campaign-classic.md"
     },
     {
       "id": 1125,
@@ -2846,12 +3078,12 @@
     },
     {
       "id": 1136,
-      "slug": "1136-cve-2026-137941-component",
-      "title": "CVE-2026-137941 分析：未标注产品 内存破坏的核对与加固",
+      "slug": "1136-gimp",
+      "title": "CVE-2026-137941 分析：GIMP 内存破坏的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "GIMP",
         "内存破坏",
         "2026"
       ],
@@ -2861,7 +3093,7 @@
       "excerpt": "本文整理 CVE-2026-137941 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.8），关联 CWE-125，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 525,
       "readingMinutes": 2,
-      "file": "content/posts/1136-cve-2026-137941-component.md"
+      "file": "content/posts/1136-gimp.md"
     },
     {
       "id": 1137,
@@ -2903,7 +3135,7 @@
     },
     {
       "id": 1139,
-      "slug": "1139-cve-2026-136112-component",
+      "slug": "1139-component",
       "title": "CVE-2026-136112 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -2918,11 +3150,11 @@
       "excerpt": "本文整理 CVE-2026-136112 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1139-cve-2026-136112-component.md"
+      "file": "content/posts/1139-component.md"
     },
     {
       "id": 1140,
-      "slug": "1140-cve-2026-136116-component",
+      "slug": "1140-component",
       "title": "CVE-2026-136116 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -2937,11 +3169,11 @@
       "excerpt": "本文整理 CVE-2026-136116 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1140-cve-2026-136116-component.md"
+      "file": "content/posts/1140-component.md"
     },
     {
       "id": 1141,
-      "slug": "1141-cve-2026-136114-component",
+      "slug": "1141-component",
       "title": "CVE-2026-136114 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -2956,7 +3188,7 @@
       "excerpt": "本文整理 CVE-2026-136114 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1141-cve-2026-136114-component.md"
+      "file": "content/posts/1141-component.md"
     },
     {
       "id": 1142,
@@ -2979,12 +3211,12 @@
     },
     {
       "id": 1143,
-      "slug": "1143-cve-2026-138028-component",
-      "title": "CVE-2026-138028 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1143-bagel-bagel-mcp",
+      "title": "CVE-2026-138028 分析：Bagel (bagel-mcp) 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Bagel (bagel-mcp)",
         "安全缺陷",
         "2026"
       ],
@@ -2994,16 +3226,16 @@
       "excerpt": "本文整理 CVE-2026-138028 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.5），关联 CWE-88，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 508,
       "readingMinutes": 2,
-      "file": "content/posts/1143-cve-2026-138028-component.md"
+      "file": "content/posts/1143-bagel-bagel-mcp.md"
     },
     {
       "id": 1144,
-      "slug": "1144-cve-2026-138027-component",
-      "title": "CVE-2026-138027 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1144-bagel-bagel-mcp",
+      "title": "CVE-2026-138027 分析：Bagel (bagel-mcp) 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Bagel (bagel-mcp)",
         "安全缺陷",
         "2026"
       ],
@@ -3013,16 +3245,16 @@
       "excerpt": "本文整理 CVE-2026-138027 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.5），关联 CWE-749，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 514,
       "readingMinutes": 2,
-      "file": "content/posts/1144-cve-2026-138027-component.md"
+      "file": "content/posts/1144-bagel-bagel-mcp.md"
     },
     {
       "id": 1145,
-      "slug": "1145-cve-2026-137898-component",
-      "title": "CVE-2026-137898 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1145-linux-pam",
+      "title": "CVE-2026-137898 分析：Linux PAM 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Linux PAM",
         "安全缺陷",
         "2026"
       ],
@@ -3032,11 +3264,11 @@
       "excerpt": "本文整理 CVE-2026-137898 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.3），关联 CWE-427，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 514,
       "readingMinutes": 2,
-      "file": "content/posts/1145-cve-2026-137898-component.md"
+      "file": "content/posts/1145-linux-pam.md"
     },
     {
       "id": 1146,
-      "slug": "1146-cve-2026-131776-component",
+      "slug": "1146-component",
       "title": "CVE-2026-131776 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3051,11 +3283,11 @@
       "excerpt": "本文整理 CVE-2026-131776 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1146-cve-2026-131776-component.md"
+      "file": "content/posts/1146-component.md"
     },
     {
       "id": 1147,
-      "slug": "1147-cve-2026-136117-component",
+      "slug": "1147-component",
       "title": "CVE-2026-136117 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3070,16 +3302,16 @@
       "excerpt": "本文整理 CVE-2026-136117 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1147-cve-2026-136117-component.md"
+      "file": "content/posts/1147-component.md"
     },
     {
       "id": 1148,
-      "slug": "1148-cve-2026-132876-component",
-      "title": "CVE-2026-132876 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1148-dreamweaver-desktop",
+      "title": "CVE-2026-132876 分析：Dreamweaver Desktop 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Dreamweaver Desktop",
         "安全缺陷",
         "2026"
       ],
@@ -3089,7 +3321,7 @@
       "excerpt": "本文整理 CVE-2026-132876 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.7），关联 未标注 CWE，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 510,
       "readingMinutes": 2,
-      "file": "content/posts/1148-cve-2026-132876-component.md"
+      "file": "content/posts/1148-dreamweaver-desktop.md"
     },
     {
       "id": 1149,
@@ -3131,12 +3363,12 @@
     },
     {
       "id": 1151,
-      "slug": "1151-cve-2026-81041-component",
-      "title": "CVE-2026-81041 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1151-dell-secure-connect-gateway",
+      "title": "CVE-2026-81041 分析：Dell Secure Connect Gateway 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Dell Secure Connect Gateway",
         "安全缺陷",
         "2026"
       ],
@@ -3146,7 +3378,7 @@
       "excerpt": "本文整理 CVE-2026-81041 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-295，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 514,
       "readingMinutes": 2,
-      "file": "content/posts/1151-cve-2026-81041-component.md"
+      "file": "content/posts/1151-dell-secure-connect-gateway.md"
     },
     {
       "id": 1152,
@@ -3226,12 +3458,12 @@
     },
     {
       "id": 1156,
-      "slug": "1156-cve-2026-80510-component",
-      "title": "CVE-2026-80510 分析：未标注产品 越权访问的核对与加固",
+      "slug": "1156-dell-secure-connect-gateway",
+      "title": "CVE-2026-80510 分析：Dell Secure Connect Gateway 越权访问的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Dell Secure Connect Gateway",
         "越权访问",
         "2026"
       ],
@@ -3241,7 +3473,7 @@
       "excerpt": "本文整理 CVE-2026-80510 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.7），关联 CWE-639，属于越权访问类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 538,
       "readingMinutes": 2,
-      "file": "content/posts/1156-cve-2026-80510-component.md"
+      "file": "content/posts/1156-dell-secure-connect-gateway.md"
     },
     {
       "id": 1157,
@@ -3397,7 +3629,7 @@
     },
     {
       "id": 1165,
-      "slug": "1165-cve-2026-135983-component",
+      "slug": "1165-component",
       "title": "CVE-2026-135983 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3412,11 +3644,11 @@
       "excerpt": "本文整理 CVE-2026-135983 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1165-cve-2026-135983-component.md"
+      "file": "content/posts/1165-component.md"
     },
     {
       "id": 1166,
-      "slug": "1166-cve-2026-136119-component",
+      "slug": "1166-component",
       "title": "CVE-2026-136119 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3431,11 +3663,11 @@
       "excerpt": "本文整理 CVE-2026-136119 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1166-cve-2026-136119-component.md"
+      "file": "content/posts/1166-component.md"
     },
     {
       "id": 1167,
-      "slug": "1167-cve-2026-135974-component",
+      "slug": "1167-component",
       "title": "CVE-2026-135974 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3450,7 +3682,7 @@
       "excerpt": "本文整理 CVE-2026-135974 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1167-cve-2026-135974-component.md"
+      "file": "content/posts/1167-component.md"
     },
     {
       "id": 1168,
@@ -3473,7 +3705,7 @@
     },
     {
       "id": 1169,
-      "slug": "1169-cve-2026-135979-component",
+      "slug": "1169-component",
       "title": "CVE-2026-135979 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3488,11 +3720,11 @@
       "excerpt": "本文整理 CVE-2026-135979 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1169-cve-2026-135979-component.md"
+      "file": "content/posts/1169-component.md"
     },
     {
       "id": 1170,
-      "slug": "1170-cve-2026-136118-component",
+      "slug": "1170-component",
       "title": "CVE-2026-136118 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3507,16 +3739,16 @@
       "excerpt": "本文整理 CVE-2026-136118 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1170-cve-2026-136118-component.md"
+      "file": "content/posts/1170-component.md"
     },
     {
       "id": 1171,
-      "slug": "1171-cve-2026-135968-component",
-      "title": "CVE-2026-135968 分析：未标注产品 文件上传的核对与加固",
+      "slug": "1171-themarketer",
+      "title": "CVE-2026-135968 分析：theMarketer 文件上传的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "theMarketer",
         "文件上传",
         "2026"
       ],
@@ -3526,11 +3758,11 @@
       "excerpt": "本文整理 CVE-2026-135968 的关键信息与防御要点。该问题评级 HIGH（CVSS 8.6），关联 CWE-434，属于文件上传类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 517,
       "readingMinutes": 2,
-      "file": "content/posts/1171-cve-2026-135968-component.md"
+      "file": "content/posts/1171-themarketer.md"
     },
     {
       "id": 1172,
-      "slug": "1172-cve-2026-134992-component",
+      "slug": "1172-component",
       "title": "CVE-2026-134992 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3545,7 +3777,7 @@
       "excerpt": "本文整理 CVE-2026-134992 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1172-cve-2026-134992-component.md"
+      "file": "content/posts/1172-component.md"
     },
     {
       "id": 1173,
@@ -3568,7 +3800,7 @@
     },
     {
       "id": 1174,
-      "slug": "1174-cve-2026-135939-component",
+      "slug": "1174-component",
       "title": "CVE-2026-135939 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3583,11 +3815,11 @@
       "excerpt": "本文整理 CVE-2026-135939 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1174-cve-2026-135939-component.md"
+      "file": "content/posts/1174-component.md"
     },
     {
       "id": 1175,
-      "slug": "1175-cve-2026-134483-component",
+      "slug": "1175-component",
       "title": "CVE-2026-134483 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3602,16 +3834,16 @@
       "excerpt": "本文整理 CVE-2026-134483 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1175-cve-2026-134483-component.md"
+      "file": "content/posts/1175-component.md"
     },
     {
       "id": 1176,
-      "slug": "1176-cve-2026-133396-component",
-      "title": "CVE-2026-133396 分析：未标注产品 XSS的核对与加固",
+      "slug": "1176-smart-slider-3",
+      "title": "CVE-2026-133396 分析：Smart Slider 3 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Smart Slider 3",
         "XSS",
         "2026"
       ],
@@ -3621,16 +3853,16 @@
       "excerpt": "本文整理 CVE-2026-133396 的关键信息与防御要点。该问题评级 HIGH，关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1176-cve-2026-133396-component.md"
+      "file": "content/posts/1176-smart-slider-3.md"
     },
     {
       "id": 1177,
-      "slug": "1177-cve-2026-133364-component",
-      "title": "CVE-2026-133364 分析：未标注产品 XSS的核对与加固",
+      "slug": "1177-smart-slider-3",
+      "title": "CVE-2026-133364 分析：Smart Slider 3 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Smart Slider 3",
         "XSS",
         "2026"
       ],
@@ -3640,7 +3872,7 @@
       "excerpt": "本文整理 CVE-2026-133364 的关键信息与防御要点。该问题评级 HIGH，关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1177-cve-2026-133364-component.md"
+      "file": "content/posts/1177-smart-slider-3.md"
     },
     {
       "id": 1178,
@@ -3663,7 +3895,7 @@
     },
     {
       "id": 1179,
-      "slug": "1179-cve-2026-135957-component",
+      "slug": "1179-component",
       "title": "CVE-2026-135957 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3678,11 +3910,11 @@
       "excerpt": "本文整理 CVE-2026-135957 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1179-cve-2026-135957-component.md"
+      "file": "content/posts/1179-component.md"
     },
     {
       "id": 1180,
-      "slug": "1180-cve-2026-135945-component",
+      "slug": "1180-component",
       "title": "CVE-2026-135945 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3697,11 +3929,11 @@
       "excerpt": "本文整理 CVE-2026-135945 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1180-cve-2026-135945-component.md"
+      "file": "content/posts/1180-component.md"
     },
     {
       "id": 1181,
-      "slug": "1181-cve-2026-135962-component",
+      "slug": "1181-component",
       "title": "CVE-2026-135962 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3716,7 +3948,7 @@
       "excerpt": "本文整理 CVE-2026-135962 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1181-cve-2026-135962-component.md"
+      "file": "content/posts/1181-component.md"
     },
     {
       "id": 1182,
@@ -3739,7 +3971,7 @@
     },
     {
       "id": 1183,
-      "slug": "1183-cve-2026-135926-component",
+      "slug": "1183-component",
       "title": "CVE-2026-135926 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -3754,16 +3986,16 @@
       "excerpt": "本文整理 CVE-2026-135926 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1183-cve-2026-135926-component.md"
+      "file": "content/posts/1183-component.md"
     },
     {
       "id": 1184,
-      "slug": "1184-cve-2026-80507-component",
-      "title": "CVE-2026-80507 分析：未标注产品 内存破坏的核对与加固",
+      "slug": "1184-dell-secure-connect-gateway",
+      "title": "CVE-2026-80507 分析：Dell Secure Connect Gateway 内存破坏的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Dell Secure Connect Gateway",
         "内存破坏",
         "2026"
       ],
@@ -3773,16 +4005,16 @@
       "excerpt": "本文整理 CVE-2026-80507 的关键信息与防御要点。该问题评级 HIGH（CVSS 8.4），关联 CWE-122，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 525,
       "readingMinutes": 2,
-      "file": "content/posts/1184-cve-2026-80507-component.md"
+      "file": "content/posts/1184-dell-secure-connect-gateway.md"
     },
     {
       "id": 1185,
-      "slug": "1185-cve-2026-85252-component",
-      "title": "CVE-2026-85252 分析：未标注产品 SQL注入的核对与加固",
+      "slug": "1185-google-cloud-apigee-edge",
+      "title": "CVE-2026-85252 分析：Google Cloud Apigee Edge SQL注入的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Google Cloud Apigee Edge",
         "SQL注入",
         "2026"
       ],
@@ -3792,16 +4024,16 @@
       "excerpt": "本文整理 CVE-2026-85252 的关键信息与防御要点。该问题评级 HIGH，关联 CWE-89，属于SQL注入类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 509,
       "readingMinutes": 2,
-      "file": "content/posts/1185-cve-2026-85252-component.md"
+      "file": "content/posts/1185-google-cloud-apigee-edge.md"
     },
     {
       "id": 1186,
-      "slug": "1186-cve-2026-80505-component",
-      "title": "CVE-2026-80505 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1186-dell-secure-connect-gateway",
+      "title": "CVE-2026-80505 分析：Dell Secure Connect Gateway 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Dell Secure Connect Gateway",
         "安全缺陷",
         "2026"
       ],
@@ -3811,16 +4043,16 @@
       "excerpt": "本文整理 CVE-2026-80505 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.3），关联 CWE-284，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 514,
       "readingMinutes": 2,
-      "file": "content/posts/1186-cve-2026-80505-component.md"
+      "file": "content/posts/1186-dell-secure-connect-gateway.md"
     },
     {
       "id": 1187,
-      "slug": "1187-cve-2026-4641-component",
-      "title": "CVE-2026-4641 分析：未标注产品 越权访问的核对与加固",
+      "slug": "1187-abb-relion-rex610",
+      "title": "CVE-2026-4641 分析：ABB Relion REX610 越权访问的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "ABB Relion REX610",
         "越权访问",
         "2026"
       ],
@@ -3830,16 +4062,16 @@
       "excerpt": "本文整理 CVE-2026-4641 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.4），关联 CWE-863，属于越权访问类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 530,
       "readingMinutes": 2,
-      "file": "content/posts/1187-cve-2026-4641-component.md"
+      "file": "content/posts/1187-abb-relion-rex610.md"
     },
     {
       "id": 1188,
-      "slug": "1188-cve-2026-4642-component",
-      "title": "CVE-2026-4642 分析：未标注产品 越权访问的核对与加固",
+      "slug": "1188-abb-relion-rex610",
+      "title": "CVE-2026-4642 分析：ABB Relion REX610 越权访问的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "ABB Relion REX610",
         "越权访问",
         "2026"
       ],
@@ -3849,16 +4081,16 @@
       "excerpt": "本文整理 CVE-2026-4642 的关键信息与防御要点。该问题评级 HIGH（CVSS 6.6），关联 CWE-863，属于越权访问类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 530,
       "readingMinutes": 2,
-      "file": "content/posts/1188-cve-2026-4642-component.md"
+      "file": "content/posts/1188-abb-relion-rex610.md"
     },
     {
       "id": 1189,
-      "slug": "1189-cve-2026-80483-component",
-      "title": "CVE-2026-80483 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1189-dell-secure-connect-gateway",
+      "title": "CVE-2026-80483 分析：Dell Secure Connect Gateway 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Dell Secure Connect Gateway",
         "安全缺陷",
         "2026"
       ],
@@ -3868,16 +4100,16 @@
       "excerpt": "本文整理 CVE-2026-80483 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.3），关联 CWE-193，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 516,
       "readingMinutes": 2,
-      "file": "content/posts/1189-cve-2026-80483-component.md"
+      "file": "content/posts/1189-dell-secure-connect-gateway.md"
     },
     {
       "id": 1190,
-      "slug": "1190-cve-2026-80485-component",
-      "title": "CVE-2026-80485 分析：未标注产品 命令注入的核对与加固",
+      "slug": "1190-dell-secure-connect-gateway",
+      "title": "CVE-2026-80485 分析：Dell Secure Connect Gateway 命令注入的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Dell Secure Connect Gateway",
         "命令注入",
         "2026"
       ],
@@ -3887,16 +4119,16 @@
       "excerpt": "本文整理 CVE-2026-80485 的关键信息与防御要点。该问题评级 HIGH（CVSS 8.4），关联 CWE-78，属于命令注入类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 521,
       "readingMinutes": 2,
-      "file": "content/posts/1190-cve-2026-80485-component.md"
+      "file": "content/posts/1190-dell-secure-connect-gateway.md"
     },
     {
       "id": 1191,
-      "slug": "1191-cve-2026-80500-component",
-      "title": "CVE-2026-80500 分析：未标注产品 认证绕过的核对与加固",
+      "slug": "1191-dell-secure-connect-gateway",
+      "title": "CVE-2026-80500 分析：Dell Secure Connect Gateway 认证绕过的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Dell Secure Connect Gateway",
         "认证绕过",
         "2026"
       ],
@@ -3906,16 +4138,16 @@
       "excerpt": "本文整理 CVE-2026-80500 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.7），关联 CWE-287，属于认证绕过类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 527,
       "readingMinutes": 2,
-      "file": "content/posts/1191-cve-2026-80500-component.md"
+      "file": "content/posts/1191-dell-secure-connect-gateway.md"
     },
     {
       "id": 1192,
-      "slug": "1192-cve-2026-80501-component",
-      "title": "CVE-2026-80501 分析：未标注产品 RCE的核对与加固",
+      "slug": "1192-dell-secure-connect-gateway",
+      "title": "CVE-2026-80501 分析：Dell Secure Connect Gateway RCE的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Dell Secure Connect Gateway",
         "RCE",
         "2026"
       ],
@@ -3925,16 +4157,16 @@
       "excerpt": "本文整理 CVE-2026-80501 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.8），关联 CWE-732，属于RCE类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 512,
       "readingMinutes": 2,
-      "file": "content/posts/1192-cve-2026-80501-component.md"
+      "file": "content/posts/1192-dell-secure-connect-gateway.md"
     },
     {
       "id": 1193,
-      "slug": "1193-cve-2026-80498-component",
-      "title": "CVE-2026-80498 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1193-dell-secure-connect-gateway",
+      "title": "CVE-2026-80498 分析：Dell Secure Connect Gateway 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Dell Secure Connect Gateway",
         "安全缺陷",
         "2026"
       ],
@@ -3944,7 +4176,7 @@
       "excerpt": "本文整理 CVE-2026-80498 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.8），关联 CWE-321，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 516,
       "readingMinutes": 2,
-      "file": "content/posts/1193-cve-2026-80498-component.md"
+      "file": "content/posts/1193-dell-secure-connect-gateway.md"
     },
     {
       "id": 1194,
@@ -3986,7 +4218,7 @@
     },
     {
       "id": 1196,
-      "slug": "1196-cve-2026-134982-component",
+      "slug": "1196-component",
       "title": "CVE-2026-134982 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4001,16 +4233,16 @@
       "excerpt": "本文整理 CVE-2026-134982 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1196-cve-2026-134982-component.md"
+      "file": "content/posts/1196-component.md"
     },
     {
       "id": 1197,
-      "slug": "1197-cve-2026-134708-component",
-      "title": "CVE-2026-134708 分析：未标注产品 路径穿越的核对与加固",
+      "slug": "1197-component",
+      "title": "CVE-2026-134708 分析：路径遍历组件 路径穿越的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "路径遍历组件",
         "路径穿越",
         "2026"
       ],
@@ -4020,11 +4252,11 @@
       "excerpt": "本文整理 CVE-2026-134708 的关键信息与防御要点。该问题评级 HIGH（CVSS 8.6），关联 CWE-22，属于路径穿越类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 517,
       "readingMinutes": 2,
-      "file": "content/posts/1197-cve-2026-134708-component.md"
+      "file": "content/posts/1197-component.md"
     },
     {
       "id": 1198,
-      "slug": "1198-cve-2026-134983-component",
+      "slug": "1198-component",
       "title": "CVE-2026-134983 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4039,16 +4271,16 @@
       "excerpt": "本文整理 CVE-2026-134983 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1198-cve-2026-134983-component.md"
+      "file": "content/posts/1198-component.md"
     },
     {
       "id": 1199,
-      "slug": "1199-cve-2026-134987-component",
-      "title": "CVE-2026-134987 分析：未标注产品 路径穿越的核对与加固",
+      "slug": "1199-component",
+      "title": "CVE-2026-134987 分析：路径遍历组件 路径穿越的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "路径遍历组件",
         "路径穿越",
         "2026"
       ],
@@ -4058,11 +4290,11 @@
       "excerpt": "本文整理 CVE-2026-134987 的关键信息与防御要点。该问题评级 HIGH（CVSS 8.6），关联 CWE-22，属于路径穿越类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 517,
       "readingMinutes": 2,
-      "file": "content/posts/1199-cve-2026-134987-component.md"
+      "file": "content/posts/1199-component.md"
     },
     {
       "id": 1200,
-      "slug": "1200-cve-2026-135953-component",
+      "slug": "1200-component",
       "title": "CVE-2026-135953 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4077,7 +4309,7 @@
       "excerpt": "本文整理 CVE-2026-135953 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1200-cve-2026-135953-component.md"
+      "file": "content/posts/1200-component.md"
     },
     {
       "id": 1201,
@@ -4119,12 +4351,12 @@
     },
     {
       "id": 1203,
-      "slug": "1203-cve-2026-123762-component",
-      "title": "CVE-2026-123762 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1203-powerdns",
+      "title": "CVE-2026-123762 分析：PowerDNS 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "PowerDNS",
         "安全缺陷",
         "2026"
       ],
@@ -4134,16 +4366,16 @@
       "excerpt": "本文整理 CVE-2026-123762 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.6），关联 CWE-284，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 514,
       "readingMinutes": 2,
-      "file": "content/posts/1203-cve-2026-123762-component.md"
+      "file": "content/posts/1203-powerdns.md"
     },
     {
       "id": 1204,
-      "slug": "1204-cve-2026-134993-component",
-      "title": "CVE-2026-134993 分析：未标注产品 路径穿越的核对与加固",
+      "slug": "1204-seraphinite-accelerator",
+      "title": "CVE-2026-134993 分析：Seraphinite Accelerator 路径穿越的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Seraphinite Accelerator",
         "路径穿越",
         "2026"
       ],
@@ -4153,16 +4385,16 @@
       "excerpt": "本文整理 CVE-2026-134993 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.5），关联 CWE-35，属于路径穿越类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 507,
       "readingMinutes": 2,
-      "file": "content/posts/1204-cve-2026-134993-component.md"
+      "file": "content/posts/1204-seraphinite-accelerator.md"
     },
     {
       "id": 1205,
-      "slug": "1205-cve-2026-123764-component",
-      "title": "CVE-2026-123764 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1205-powerdns",
+      "title": "CVE-2026-123764 分析：PowerDNS 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "PowerDNS",
         "安全缺陷",
         "2026"
       ],
@@ -4172,16 +4404,16 @@
       "excerpt": "本文整理 CVE-2026-123764 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.5），关联 CWE-93，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 512,
       "readingMinutes": 2,
-      "file": "content/posts/1205-cve-2026-123764-component.md"
+      "file": "content/posts/1205-powerdns.md"
     },
     {
       "id": 1206,
-      "slug": "1206-cve-2026-124728-component",
-      "title": "CVE-2026-124728 分析：未标注产品 RCE的核对与加固",
+      "slug": "1206-powerdns",
+      "title": "CVE-2026-124728 分析：PowerDNS RCE的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "PowerDNS",
         "RCE",
         "2026"
       ],
@@ -4191,11 +4423,11 @@
       "excerpt": "本文整理 CVE-2026-124728 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.5），关联 CWE-400，属于RCE类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 512,
       "readingMinutes": 2,
-      "file": "content/posts/1206-cve-2026-124728-component.md"
+      "file": "content/posts/1206-powerdns.md"
     },
     {
       "id": 1207,
-      "slug": "1207-cve-2026-135923-component",
+      "slug": "1207-component",
       "title": "CVE-2026-135923 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4210,16 +4442,16 @@
       "excerpt": "本文整理 CVE-2026-135923 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1207-cve-2026-135923-component.md"
+      "file": "content/posts/1207-component.md"
     },
     {
       "id": 1208,
-      "slug": "1208-cve-2026-123757-component",
-      "title": "CVE-2026-123757 分析：未标注产品 RCE的核对与加固",
+      "slug": "1208-powerdns",
+      "title": "CVE-2026-123757 分析：PowerDNS RCE的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "PowerDNS",
         "RCE",
         "2026"
       ],
@@ -4229,16 +4461,16 @@
       "excerpt": "本文整理 CVE-2026-123757 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.4），关联 CWE-94，属于RCE类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 520,
       "readingMinutes": 2,
-      "file": "content/posts/1208-cve-2026-123757-component.md"
+      "file": "content/posts/1208-powerdns.md"
     },
     {
       "id": 1209,
-      "slug": "1209-cve-2026-123761-component",
-      "title": "CVE-2026-123761 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1209-powerdns",
+      "title": "CVE-2026-123761 分析：PowerDNS 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "PowerDNS",
         "安全缺陷",
         "2026"
       ],
@@ -4248,7 +4480,7 @@
       "excerpt": "本文整理 CVE-2026-123761 的关键信息与防御要点。该问题评级 HIGH（CVSS 8.2），关联 CWE-349，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 510,
       "readingMinutes": 2,
-      "file": "content/posts/1209-cve-2026-123761-component.md"
+      "file": "content/posts/1209-powerdns.md"
     },
     {
       "id": 1210,
@@ -4271,12 +4503,12 @@
     },
     {
       "id": 1211,
-      "slug": "1211-cve-2026-137746-component",
-      "title": "CVE-2026-137746 分析：未标注产品 RCE的核对与加固",
+      "slug": "1211-free5gc",
+      "title": "CVE-2026-137746 分析：Free5GC RCE的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "Free5GC",
         "RCE",
         "2026"
       ],
@@ -4286,11 +4518,11 @@
       "excerpt": "本文整理 CVE-2026-137746 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.5），关联 CWE-400，属于RCE类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 518,
       "readingMinutes": 2,
-      "file": "content/posts/1211-cve-2026-137746-component.md"
+      "file": "content/posts/1211-free5gc.md"
     },
     {
       "id": 1212,
-      "slug": "1212-cve-2026-135948-component",
+      "slug": "1212-component",
       "title": "CVE-2026-135948 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4305,11 +4537,11 @@
       "excerpt": "本文整理 CVE-2026-135948 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1212-cve-2026-135948-component.md"
+      "file": "content/posts/1212-component.md"
     },
     {
       "id": 1213,
-      "slug": "1213-cve-2026-135950-component",
+      "slug": "1213-component",
       "title": "CVE-2026-135950 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4324,11 +4556,11 @@
       "excerpt": "本文整理 CVE-2026-135950 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1213-cve-2026-135950-component.md"
+      "file": "content/posts/1213-component.md"
     },
     {
       "id": 1214,
-      "slug": "1214-cve-2026-135911-component",
+      "slug": "1214-component",
       "title": "CVE-2026-135911 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4343,11 +4575,11 @@
       "excerpt": "本文整理 CVE-2026-135911 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1214-cve-2026-135911-component.md"
+      "file": "content/posts/1214-component.md"
     },
     {
       "id": 1215,
-      "slug": "1215-cve-2026-133720-component",
+      "slug": "1215-component",
       "title": "CVE-2026-133720 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4362,11 +4594,11 @@
       "excerpt": "本文整理 CVE-2026-133720 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1215-cve-2026-133720-component.md"
+      "file": "content/posts/1215-component.md"
     },
     {
       "id": 1216,
-      "slug": "1216-cve-2026-134957-component",
+      "slug": "1216-component",
       "title": "CVE-2026-134957 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4381,11 +4613,11 @@
       "excerpt": "本文整理 CVE-2026-134957 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1216-cve-2026-134957-component.md"
+      "file": "content/posts/1216-component.md"
     },
     {
       "id": 1217,
-      "slug": "1217-cve-2026-134939-component",
+      "slug": "1217-component",
       "title": "CVE-2026-134939 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4400,11 +4632,11 @@
       "excerpt": "本文整理 CVE-2026-134939 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1217-cve-2026-134939-component.md"
+      "file": "content/posts/1217-component.md"
     },
     {
       "id": 1218,
-      "slug": "1218-cve-2026-134717-component",
+      "slug": "1218-component",
       "title": "CVE-2026-134717 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4419,11 +4651,11 @@
       "excerpt": "本文整理 CVE-2026-134717 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1218-cve-2026-134717-component.md"
+      "file": "content/posts/1218-component.md"
     },
     {
       "id": 1219,
-      "slug": "1219-cve-2026-135961-component",
+      "slug": "1219-component",
       "title": "CVE-2026-135961 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4438,16 +4670,16 @@
       "excerpt": "本文整理 CVE-2026-135961 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1219-cve-2026-135961-component.md"
+      "file": "content/posts/1219-component.md"
     },
     {
       "id": 1220,
-      "slug": "1220-cve-2026-127118-component",
-      "title": "CVE-2026-127118 分析：未标注产品 安全缺陷的核对与加固",
+      "slug": "1220-rcdevs-openotp",
+      "title": "CVE-2026-127118 分析：RCDevs OpenOTP 安全缺陷的核对与加固",
       "date": "2026-11-28",
       "tags": [
         "CVE分析",
-        "未标注产品",
+        "RCDevs OpenOTP",
         "安全缺陷",
         "2026"
       ],
@@ -4457,11 +4689,11 @@
       "excerpt": "本文整理 CVE-2026-127118 的关键信息与防御要点。该问题评级 HIGH，关联 CWE-295，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 504,
       "readingMinutes": 2,
-      "file": "content/posts/1220-cve-2026-127118-component.md"
+      "file": "content/posts/1220-rcdevs-openotp.md"
     },
     {
       "id": 1221,
-      "slug": "1221-cve-2026-129052-component",
+      "slug": "1221-component",
       "title": "CVE-2026-129052 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4476,11 +4708,11 @@
       "excerpt": "本文整理 CVE-2026-129052 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1221-cve-2026-129052-component.md"
+      "file": "content/posts/1221-component.md"
     },
     {
       "id": 1222,
-      "slug": "1222-cve-2026-135941-component",
+      "slug": "1222-component",
       "title": "CVE-2026-135941 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4495,11 +4727,11 @@
       "excerpt": "本文整理 CVE-2026-135941 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1222-cve-2026-135941-component.md"
+      "file": "content/posts/1222-component.md"
     },
     {
       "id": 1223,
-      "slug": "1223-cve-2026-135942-component",
+      "slug": "1223-component",
       "title": "CVE-2026-135942 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4514,11 +4746,11 @@
       "excerpt": "本文整理 CVE-2026-135942 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1223-cve-2026-135942-component.md"
+      "file": "content/posts/1223-component.md"
     },
     {
       "id": 1224,
-      "slug": "1224-cve-2026-135958-component",
+      "slug": "1224-component",
       "title": "CVE-2026-135958 分析：未标注产品 XSS的核对与加固",
       "date": "2026-11-28",
       "tags": [
@@ -4533,7 +4765,7 @@
       "excerpt": "本文整理 CVE-2026-135958 的关键信息与防御要点。该问题评级 HIGH（CVSS 7.1），关联 CWE-79，属于XSS类问题。内容为教学/防御导向，仅用于授权环境。",
       "words": 499,
       "readingMinutes": 2,
-      "file": "content/posts/1224-cve-2026-135958-component.md"
+      "file": "content/posts/1224-component.md"
     },
     {
       "id": 1225,

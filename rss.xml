@@ -158,8 +158,8 @@
     </item>
     <item>
       <title>CVE-2026-136113 分析：未标注产品 SQL注入的核对与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1034-cve-2026-136113-component</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1034-cve-2026-136113-component</guid>
+      <link>https://coolerhack.github.io/seclog/#/post/1034-component</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1034-component</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>本文整理 CVE-2026-136113 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.3），关联 CWE-89，属于SQL注入类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
@@ -168,13 +168,13 @@
       <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-136115 分析：未标注产品 安全缺陷的核对与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1035-cve-2026-136115-component</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1035-cve-2026-136115-component</guid>
+      <title>CVE-2026-136115 分析：MemberPress Discord Addon 安全缺陷的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1035-memberpress-discord-addon</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1035-memberpress-discord-addon</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>本文整理 CVE-2026-136115 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-266，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>未标注产品</category>
+      <category>MemberPress Discord Addon</category>
       <category>安全缺陷</category>
       <category>2026</category>
     </item>
@@ -190,42 +190,42 @@
       <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-110739 分析：未标注产品 安全缺陷的核对与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1037-cve-2026-110739-component</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1037-cve-2026-110739-component</guid>
+      <title>CVE-2026-110739 分析：Google Cloud GKE Fleet 安全缺陷的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1037-google-cloud-gke-fleet</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1037-google-cloud-gke-fleet</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>本文整理 CVE-2026-110739 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-184，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>未标注产品</category>
+      <category>Google Cloud GKE Fleet</category>
       <category>安全缺陷</category>
       <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-85258 分析：未标注产品 越权访问的核对与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1038-cve-2026-85258-component</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1038-cve-2026-85258-component</guid>
+      <title>CVE-2026-85258 分析：Google Cloud Vertex AI 越权访问的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1038-google-cloud-vertex-ai</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1038-google-cloud-vertex-ai</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>本文整理 CVE-2026-85258 的关键信息与防御要点。该问题评级 CRITICAL，关联 CWE-862，属于越权访问类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>未标注产品</category>
+      <category>Google Cloud Vertex AI</category>
       <category>越权访问</category>
       <category>2026</category>
     </item>
     <item>
-      <title>CVE-2026-134994 分析：未标注产品 内存破坏的核对与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1039-cve-2026-134994-component</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1039-cve-2026-134994-component</guid>
+      <title>CVE-2026-134994 分析：Nitramix Revertix 内存破坏的核对与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1039-nitramix-revertix</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1039-nitramix-revertix</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>本文整理 CVE-2026-134994 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-502，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
-      <category>未标注产品</category>
+      <category>Nitramix Revertix</category>
       <category>内存破坏</category>
       <category>2026</category>
     </item>
     <item>
       <title>CVE-2026-135009 分析：未标注产品 SQL注入的核对与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1040-cve-2026-135009-component</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1040-cve-2026-135009-component</guid>
+      <link>https://coolerhack.github.io/seclog/#/post/1040-component</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1040-component</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>本文整理 CVE-2026-135009 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.3），关联 CWE-89，属于SQL注入类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
