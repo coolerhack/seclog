@@ -14,3 +14,19 @@
 - 构建后 manifest 共 20 篇；冒烟测试 14 通过 / 0 失败。
 - 已提交并推送 GitHub 与 Gitee 双远程。
 - 去重台账已更新，下次从 id 1021 开始。
+
+## 2026-11-28
+- 检索并交叉验证了 5 个近期披露的真实 CVE，覆盖云基础设施/虚拟化、Web/GIS 中间件、数据库、Node.js 供应链、Windows 桌面终端五个技术栈；均与历史台账无重复。
+- 新增文章 id 1021–1025，全部为防御/教学导向，含自查命令、检测规则与修复建议；未包含可直接武器化的完整利用代码。
+- 情报来源含 GitHub Advisory（GHSA-vcq7-f2fm-h6hj、GHSA-rv5g-g2r9-58rj、GHSA-97h7-j68g-w3r2、GHSA-fh37-789x-x2mg）、Broadcom VMSA-2026-0011、GeoServer 官方通告、NVD、CNVD/CNCERT、VulnCheck，并核对了 GitHub 公开 PoC 仓库（Crypto-Cat/geoserver-unauth-rce-poc）。
+- 构建后 manifest 共 25 篇（新增 5 篇）；冒烟测试 14 通过 / 0 失败。
+- 已提交 137ebb9 并推送 GitHub 与 Gitee 双远程；工作区干净。
+- 去重台账已更新，下次从 id 1026 开始。
+
+## 2026-11-28（第二次运行）
+- 检索并交叉验证了 5 个近期披露的真实 CVE，覆盖 Web/CMS、目录服务/身份认证、Ruby 模板运行时、AI 基础设施/Node.js、NAS/网络设备五个技术栈；均与历史台账无重复。
+- 新增文章 id 1026–1030，全部为防御/教学导向，含自查命令、检测规则与修复建议；未包含可直接武器化的完整利用代码。
+- 情报来源含 GitHub Advisory（GHSA-c4hm-4h84-2cf3、GHSA-5hrj-7fc3-cmx9、GHSA-fg44-xw4v-rvqr、GHSA-2rhh-vvcc-5p3j）、Drupal SA-CORE-2026-017/019、ASUSTOR AS-2026-029、Microsoft MSRC、NVD/CVE.org，并核对了公开 PoC 仓库存在性。
+- 构建后 manifest 共 30 篇（新增 5 篇）；冒烟测试 14 通过 / 0 失败。
+- 已提交并推送 GitHub 与 Gitee 双远程；工作区干净。
+- 去重台账已更新，下次从 id 1031 开始。

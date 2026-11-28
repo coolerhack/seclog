@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T09:32:35.121Z",
-  "count": 25,
+  "generatedAt": "2026-11-28T09:37:09.591Z",
+  "count": 30,
   "posts": [
     {
       "id": 1021,
@@ -90,6 +90,96 @@
       "cover": "null",
       "excerpt": "2026 年 11 月 22–23 日，VulnCheck 与 GitHub Advisory 收录 CVE-2026-134793：Windows 版 Electerm 在 5.9.0 之前，通过文件名或文件夹名中的 Unicode 引号…",
       "file": "content/posts/1025-cve-2026-134793-electerm-unicode-quote-command-injection.md"
+    },
+    {
+      "id": 1026,
+      "slug": "1026-cve-2026-132165-drupal-installer-rce",
+      "title": "CVE-2026-132165：Drupal 安装器重装接管（Fail2Install）的版本核对与入口收敛",
+      "date": "2026-11-28",
+      "tags": [
+        "CVE分析",
+        "Web安全",
+        "CMS",
+        "Drupal",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 18 日，Drupal 安全团队发布 SA-CORE-2026-017，修复 CVE-2026-132165：在特定条件下，未认证攻击者可以调用仍然留在站点上的 core/install.php，对已上线站点发起「重…",
+      "file": "content/posts/1026-cve-2026-132165-drupal-installer-rce.md"
+    },
+    {
+      "id": 1027,
+      "slug": "1027-cve-2026-119958-windows-ldap-oob-write",
+      "title": "CVE-2026-119958：Windows LDAP 越界写入 RCE 的补丁基线与域控暴露面收敛",
+      "date": "2026-11-28",
+      "tags": [
+        "CVE分析",
+        "Windows",
+        "目录服务",
+        "身份认证",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 10 日，微软在月度安全更新中披露 CVE-2026-119958：Windows LDAP 组件在处理特定长度编码字段时存在越界写入，未认证攻击者通过网络向监听中的 LDAP 服务发送特制调用，可在 LDAP 服务…",
+      "file": "content/posts/1027-cve-2026-119958-windows-ldap-oob-write.md"
+    },
+    {
+      "id": 1028,
+      "slug": "1028-cve-2026-130001-ruby-mustache-template-rce",
+      "title": "CVE-2026-130001：Ruby Mustache 模板方法链 RCE 的依赖盘点与渲染隔离",
+      "date": "2026-11-28",
+      "tags": [
+        "CVE分析",
+        "Ruby",
+        "模板引擎",
+        "供应链",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 18 日，GitHub Advisory Database 收录 CVE-2026-130001（GHSA-5hrj-7fc3-cmx9）：Ruby 版 Mustache 模板引擎在 1.1.2 及以前版本未正确限制…",
+      "file": "content/posts/1028-cve-2026-130001-ruby-mustache-template-rce.md"
+    },
+    {
+      "id": 1029,
+      "slug": "1029-cve-2026-59726-ruflo-mcp-bridge-rce",
+      "title": "CVE-2026-59726：ruflo MCP 桥未授权 RCE 的暴露面核对与密钥轮换",
+      "date": "2026-11-28",
+      "tags": [
+        "CVE分析",
+        "AI基础设施",
+        "Node.js",
+        "供应链",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 24 日，GitHub Advisory 收录 CVE-2026-59726（GHSA-c4hm-4h84-2cf3）：npm 包 ruflo 默认 docker-compose 配置中的 MCP 桥把 POST /…",
+      "file": "content/posts/1029-cve-2026-59726-ruflo-mcp-bridge-rce.md"
+    },
+    {
+      "id": 1030,
+      "slug": "1030-cve-2026-134896-asustor-adm-openvpn-command-injection",
+      "title": "CVE-2026-134896：华硕 NAS ADM OpenVPN 配置导入命令注入的版本核对与管理面收敛",
+      "date": "2026-11-28",
+      "tags": [
+        "CVE分析",
+        "网络设备",
+        "NAS",
+        "命令注入",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 23–25 日，ASUSTOR 发布 AS-2026-029，修复 ADM 中一组命令注入漏洞，其中 CVE-2026-134896（CVSS 4.0 评分 8.4）位于 OpenVPN 客户端配置导入功能：具有管理…",
+      "file": "content/posts/1030-cve-2026-134896-asustor-adm-openvpn-command-injection.md"
     },
     {
       "id": 1011,
