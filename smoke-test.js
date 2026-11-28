@@ -61,7 +61,8 @@ window.fetch = async function (url) {
 // ---- 按 index.html 顺序加载前端脚本 ----
 const files = [
   'config.js', 'markdown.js', 'store.js', 'ui.js', 'router.js',
-  'pages/home.js', 'pages/post.js', 'pages/tag.js', 'pages/about.js', 'pages/notfound.js', 'app.js'
+  'pages/home.js', 'pages/post.js', 'pages/tag.js', 'pages/tags.js',
+  'pages/archive.js', 'pages/about.js', 'pages/notfound.js', 'app.js'
 ];
 for (const f of files) {
   const code = fs.readFileSync(path.join(ROOT, 'assets/js', f), 'utf8');
@@ -116,6 +117,18 @@ function check(name, cond) {
   window.SB.router.go('#/tag/CTF');
   await settle(200);
   check('标签页按标签过滤（1 篇）', window.document.querySelectorAll('#app .post-card').length === 1);
+
+  // 标签索引页
+  window.SB.router.go('#/tags');
+  await settle(200);
+  check('标签索引页按维度分组', window.document.querySelectorAll('#app .tag-group').length >= 3);
+  check('标签索引页标签带篇数', window.document.querySelectorAll('#app .tag-group .tag-count').length > 0);
+
+  // 归档页
+  window.SB.router.go('#/archive');
+  await settle(200);
+  check('归档页按年分组', window.document.querySelectorAll('#app .archive-year').length > 0);
+  check('归档页有文章条目', window.document.querySelectorAll('#app .archive-list li').length > 0);
 
   // 404
   window.SB.router.go('#/no-such-page');

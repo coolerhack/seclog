@@ -149,6 +149,8 @@ window.SB = window.SB || {};
 
     SB.router.add(/^\/$/, SB.pages.home);
     SB.router.add(/^\/post\/(.+)$/, SB.pages.post);
+    SB.router.add(/^\/tags$/, SB.pages.tags);
+    SB.router.add(/^\/archive$/, SB.pages.archive);
     SB.router.add(/^\/tag\/(.+)$/, SB.pages.tag);
     SB.router.add(/^\/about$/, SB.pages.about);
     SB.router.setNotFound(SB.pages.notfound);

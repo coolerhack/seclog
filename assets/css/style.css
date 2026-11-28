@@ -222,6 +222,23 @@ a.tag-pill:hover { border-color: var(--accent); text-decoration: none; box-shado
 .tag-count { display: inline-block; margin-left: 6px; padding: 0 5px; border-radius: 999px; background: var(--accent); color: var(--bg); font-size: 10px; font-weight: 700; line-height: 16px; vertical-align: 1px; }
 .tag-cloud .tag-pill { display: inline-flex; align-items: center; }
 
+/* ---------- Index pages (tags / archive) ---------- */
+.page-head { margin: 6px 0 18px; }
+.page-head h1 { font-family: var(--mono); font-size: 24px; color: var(--accent); margin: 0 0 6px; text-shadow: 0 0 10px var(--glow); }
+.page-sub { color: var(--text-soft); font-size: 13px; font-family: var(--mono); margin: 0; }
+.tag-group { margin: 24px 0; }
+.tag-group-title { font-family: var(--mono); font-size: 15px; color: var(--cyan); border-bottom: 1px dashed var(--border); padding-bottom: 6px; margin: 0 0 12px; }
+.archive-year { margin: 26px 0; }
+.archive-year-title { font-family: var(--mono); font-size: 22px; color: var(--accent); margin: 0 0 14px; text-shadow: 0 0 8px var(--glow); }
+.archive-month { margin: 14px 0; }
+.archive-month-label { font-family: var(--mono); font-size: 13px; color: var(--cyan); margin-bottom: 6px; }
+.archive-list { list-style: none; margin: 0; padding: 0; }
+.archive-list li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 10px; border-left: 2px solid var(--border); transition: border-color .2s, background .2s; }
+.archive-list li:hover { border-left-color: var(--accent); background: var(--bg-soft); }
+.archive-list a { color: var(--text); font-size: 13.5px; }
+.archive-list a:hover { color: var(--accent); text-decoration: none; }
+.archive-date { color: var(--text-faint); font-size: 12px; font-family: var(--mono); white-space: nowrap; }
+
 /* ---------- Notice / empty ---------- */
 .notice { background: var(--accent-soft); border: 1px solid var(--accent); color: var(--accent); padding: 10px 14px; border-radius: var(--radius); font-size: 13px; font-family: var(--mono); margin-bottom: 16px; }
 .empty { text-align: center; color: var(--text-faint); padding: 50px 0; font-size: 14px; font-family: var(--mono); }

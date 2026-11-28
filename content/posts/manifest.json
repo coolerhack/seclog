@@ -1,6 +1,178 @@
 {
-  "generatedAt": "2026-11-28T09:46:30.119Z",
+  "generatedAt": "2026-11-28T10:01:21.079Z",
   "count": 30,
+  "tagGroups": {
+    "厂商/产品": [
+      {
+        "tag": "网络设备",
+        "count": 3
+      },
+      {
+        "tag": "中间件",
+        "count": 3
+      },
+      {
+        "tag": "Node.js",
+        "count": 3
+      },
+      {
+        "tag": "DevOps安全",
+        "count": 2
+      },
+      {
+        "tag": "Windows",
+        "count": 2
+      },
+      {
+        "tag": "地理信息",
+        "count": 1
+      },
+      {
+        "tag": "目录服务",
+        "count": 1
+      },
+      {
+        "tag": "虚拟化",
+        "count": 1
+      },
+      {
+        "tag": "云基础设施",
+        "count": 1
+      },
+      {
+        "tag": "云原生",
+        "count": 1
+      },
+      {
+        "tag": "终端安全",
+        "count": 1
+      },
+      {
+        "tag": "桌面应用",
+        "count": 1
+      },
+      {
+        "tag": "AI基础设施",
+        "count": 1
+      },
+      {
+        "tag": "CMS",
+        "count": 1
+      },
+      {
+        "tag": "Drupal",
+        "count": 1
+      },
+      {
+        "tag": "Java安全",
+        "count": 1
+      },
+      {
+        "tag": "Linux",
+        "count": 1
+      },
+      {
+        "tag": "NAS",
+        "count": 1
+      },
+      {
+        "tag": "Ruby",
+        "count": 1
+      }
+    ],
+    "内容类型": [
+      {
+        "tag": "CVE分析",
+        "count": 25
+      },
+      {
+        "tag": "应急响应",
+        "count": 18
+      },
+      {
+        "tag": "渗透测试",
+        "count": 2
+      },
+      {
+        "tag": "安全运维",
+        "count": 1
+      },
+      {
+        "tag": "笔记",
+        "count": 1
+      },
+      {
+        "tag": "代码审计",
+        "count": 1
+      },
+      {
+        "tag": "工具",
+        "count": 1
+      },
+      {
+        "tag": "漏洞复现",
+        "count": 1
+      },
+      {
+        "tag": "应用安全",
+        "count": 1
+      },
+      {
+        "tag": "CTF",
+        "count": 1
+      }
+    ],
+    "漏洞/机制": [
+      {
+        "tag": "权限治理",
+        "count": 7
+      },
+      {
+        "tag": "Web安全",
+        "count": 7
+      },
+      {
+        "tag": "供应链",
+        "count": 5
+      },
+      {
+        "tag": "数据库安全",
+        "count": 5
+      },
+      {
+        "tag": "身份认证",
+        "count": 4
+      },
+      {
+        "tag": "基础设施",
+        "count": 1
+      },
+      {
+        "tag": "密码学",
+        "count": 1
+      },
+      {
+        "tag": "命令注入",
+        "count": 1
+      },
+      {
+        "tag": "模板引擎",
+        "count": 1
+      },
+      {
+        "tag": "前端安全",
+        "count": 1
+      },
+      {
+        "tag": "运行时安全",
+        "count": 1
+      },
+      {
+        "tag": "OWASP",
+        "count": 1
+      }
+    ]
+  },
   "posts": [
     {
       "id": 1021,

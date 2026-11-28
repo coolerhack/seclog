@@ -2,6 +2,7 @@ window.SB = window.SB || {};
 
 SB.store = (function () {
   var manifest = null;
+  var manifestMeta = null;
   var aboutCache = null;
   var postCache = {};
 
@@ -21,6 +22,33 @@ SB.store = (function () {
     if (!res.ok) throw new Error('清单加载失败：HTTP ' + res.status);
     var data = await res.json();
     manifest = (data.posts || []).filter(function (p) { return p.status !== 'hidden'; });
+    manifestMeta = { tagGroups: data.tagGroups || {} };
+  }
+
+  function tagGroups() {
+    return manifestMeta ? manifestMeta.tagGroups : {};
+  }
+
+  /** 按年-月聚合文章，返回 [{year, months:[{month, posts}]}] */
+  function archive() {
+    var map = {};
+    published().forEach(function (p) {
+      var d = String(p.date || '');
+      var m = d.match(/^(\d{4})-(\d{2})/);
+      if (!m) return;
+      var y = m[1], mo = m[2];
+      if (!map[y]) map[y] = {};
+      if (!map[y][mo]) map[y][mo] = [];
+      map[y][mo].push(p);
+    });
+    return Object.keys(map).sort().reverse().map(function (y) {
+      return {
+        year: y,
+        months: Object.keys(map[y]).sort().reverse().map(function (mo) {
+          return { month: mo, posts: map[y][mo] };
+        })
+      };
+    });
   }
 
   function all() {
@@ -112,6 +140,8 @@ SB.store = (function () {
     get: get,
     tags: tags,
     tagStats: tagStats,
+    tagGroups: tagGroups,
+    archive: archive,
     byTag: byTag,
     filter: filter,
     search: search,

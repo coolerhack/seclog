@@ -23,6 +23,23 @@ function xmlEscape(s) {
     .replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 }
 
+// 标签维度映射：把散乱的标签归入 4 个稳定维度，未命中的归入「其它」。
+// 新文章的规范标签见 README / 自动化 prompt：[CVE分析, 产品/厂商, 漏洞类型, 年份]。
+const TAG_DIMENSIONS = {
+  '内容类型': ['CVE分析', '应急响应', '漏洞复现', '代码审计', '渗透测试', 'CTF', '笔记', '安全运维', '应用安全', '工具'],
+  '厂商/产品': ['WordPress', 'Drupal', 'ClickHouse', 'PostgreSQL', 'MongoDB', 'Windows', 'Linux', 'Node.js', 'Ruby', 'Java安全', 'CMS', 'NAS', '网络设备', '虚拟化', '云基础设施', '云原生', 'AI基础设施', '桌面应用', '中间件', '目录服务', '地理信息', '终端安全', 'DevOps安全'],
+  '漏洞/机制': ['Web安全', '数据库安全', '前端安全', '密码学', '身份认证', '权限治理', '供应链', '运行时安全', '模板引擎', '命令注入', 'OWASP', '基础设施'],
+  '年份': []
+};
+function tagDimension(tag) {
+  for (const dim of Object.keys(TAG_DIMENSIONS)) {
+    if (TAG_DIMENSIONS[dim].indexOf(tag) !== -1) return dim;
+  }
+  if (/^20\d{2}$/.test(tag)) return '年份';
+  if (/^CVE-\d{4}-\d+/.test(tag)) return 'CVE编号';
+  return '其它';
+}
+
 function parseFrontmatter(raw) {
   const m = raw.match(/^---\s*\n([\s\S]*?)\n---\s*\n?/);
   if (!m) return { meta: {}, body: raw };
@@ -114,9 +131,21 @@ function main() {
 
   posts.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
 
+  // 按维度聚合标签（含篇数），供标签索引页使用
+  const tagCount = {};
+  posts.forEach(p => (p.tags || []).forEach(t => { tagCount[t] = (tagCount[t] || 0) + 1; }));
+  const tagGroups = {};
+  Object.keys(tagCount).sort().forEach(t => {
+    const dim = tagDimension(t);
+    if (!tagGroups[dim]) tagGroups[dim] = [];
+    tagGroups[dim].push({ tag: t, count: tagCount[t] });
+  });
+  Object.keys(tagGroups).forEach(d => tagGroups[d].sort((a, b) => b.count - a.count || a.tag.localeCompare(b.tag)));
+
   const out = {
     generatedAt: new Date().toISOString(),
     count: posts.length,
+    tagGroups,
     posts
   };
 
@@ -127,7 +156,7 @@ function main() {
 
   // sitemap.xml
   const today = new Date().toISOString().slice(0, 10);
-  const sitemapUrls = ['', 'about'].map(p => {
+  const sitemapUrls = ['', 'tags', 'archive', 'about'].map(p => {
     const loc = p ? base + '/#/' + p : base + '/';
     return '  <url>\n    <loc>' + xmlEscape(loc) + '</loc>\n    <lastmod>' + today + '</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>' + (p ? '0.5' : '1.0') + '</priority>\n  </url>';
   });

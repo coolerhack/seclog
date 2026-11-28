@@ -32,6 +32,8 @@ SB.router = (function () {
     document.querySelectorAll('.nav a[data-route]').forEach(function (a) {
       var r = a.getAttribute('data-route');
       var active = (r === 'home' && (path === '/' || path === '')) ||
+                   (r === 'tags' && (path.indexOf('/tags') === 0 || path.indexOf('/tag/') === 0)) ||
+                   (r === 'archive' && path.indexOf('/archive') === 0) ||
                    (r === 'about' && path.indexOf('/about') === 0);
       a.classList.toggle('active', active);
     });
