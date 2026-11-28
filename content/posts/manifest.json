@@ -1,7 +1,96 @@
 {
-  "generatedAt": "2026-11-24T12:46:19.411Z",
-  "count": 20,
+  "generatedAt": "2026-11-28T09:32:35.121Z",
+  "count": 25,
   "posts": [
+    {
+      "id": 1021,
+      "slug": "1021-cve-2026-123903-vcenter-vmdir-auth-bypass",
+      "title": "CVE-2026-123903：vCenter 目录服务认证绕过的版本核对与管理面收敛",
+      "date": "2026-11-28",
+      "tags": [
+        "CVE分析",
+        "云基础设施",
+        "虚拟化",
+        "身份认证",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 24 日，Broadcom 发布 VMSA-2026-0011，修复了 vCenter Server 中一个 CVSS 9.8 的认证绕过漏洞 CVE-2026-123903。它位于 VMware Directory…",
+      "file": "content/posts/1021-cve-2026-123903-vcenter-vmdir-auth-bypass.md"
+    },
+    {
+      "id": 1022,
+      "slug": "1022-cve-2026-129243-geoserver-service-acl-bypass",
+      "title": "CVE-2026-129243：GeoServer 服务名前缀绕过 ACL 的版本核对与配置自查",
+      "date": "2026-11-28",
+      "tags": [
+        "CVE分析",
+        "Web安全",
+        "中间件",
+        "地理信息",
+        "权限治理"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 23 日，GeoServer 官方发布五个安全通告，修复一条由匿名 WFS 请求通向远程代码执行的漏洞链。CVE-2026-129243 是其中承上启下的一环：它让匿名用户绕过服务级安全规则，创建本应只有管理员能创建…",
+      "file": "content/posts/1022-cve-2026-129243-geoserver-service-acl-bypass.md"
+    },
+    {
+      "id": 1023,
+      "slug": "1023-cve-2026-134339-arcadedb-batch-acl-bypass",
+      "title": "CVE-2026-134339：ArcadeDB 批量接口 ACL 绕过的版本核对与权限审计",
+      "date": "2026-11-28",
+      "tags": [
+        "CVE分析",
+        "数据库安全",
+        "权限治理",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 21 日，VulnCheck 与 NVD 收录 CVE-2026-134339：ArcadeDB 在 26.11.1-SNAPSHOT 至 26.11.1 之前的版本中，按需打开数据库（on-demand open）…",
+      "file": "content/posts/1023-cve-2026-134339-arcadedb-batch-acl-bypass.md"
+    },
+    {
+      "id": 1024,
+      "slug": "1024-cve-2026-137090-build-git-clone-command-injection",
+      "title": "CVE-2026-137090：build-git-clone 命令注入的依赖盘点与 CI 加固",
+      "date": "2026-11-28",
+      "tags": [
+        "CVE分析",
+        "Node.js",
+        "供应链",
+        "DevOps安全",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 25–26 日，VulnCheck 披露并经 NVD 收录 CVE-2026-137090：Node.js 包 build-git-clone 在 1.0.4 之前，clone() 函数把仓库 URL 直接拼进 sh…",
+      "file": "content/posts/1024-cve-2026-137090-build-git-clone-command-injection.md"
+    },
+    {
+      "id": 1025,
+      "slug": "1025-cve-2026-134793-electerm-unicode-quote-command-injection",
+      "title": "CVE-2026-134793：Electerm 文件名 Unicode 引号命令注入的版本核对与终端加固",
+      "date": "2026-11-28",
+      "tags": [
+        "CVE分析",
+        "桌面应用",
+        "Windows",
+        "终端安全",
+        "应急响应"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 22–23 日，VulnCheck 与 GitHub Advisory 收录 CVE-2026-134793：Windows 版 Electerm 在 5.9.0 之前，通过文件名或文件夹名中的 Unicode 引号…",
+      "file": "content/posts/1025-cve-2026-134793-electerm-unicode-quote-command-injection.md"
+    },
     {
       "id": 1011,
       "slug": "1011-cve-2026-119618-apache-http2-rce",
