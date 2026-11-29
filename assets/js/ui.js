@@ -78,6 +78,53 @@ SB.ui = (function () {
     return nav;
   }
 
+  /**
+   * 通用分页器：计算页码、切片、渲染页码导航。
+   * @param total 总条数
+   * @param pageParam 当前页（字符串或数字）
+   * @param hashFn 接收页码返回 href 的函数
+   * @returns {page, totalPages, start, end, slice(arr), node}
+   */
+  function paginate(total, pageParam, hashFn) {
+    var pageSize = (window.SB && SB.config && SB.config.pageSize) || 10;
+    var totalPages = Math.max(1, Math.ceil(total / pageSize));
+    var page = parseInt(pageParam, 10) || 1;
+    if (page < 1) page = 1;
+    if (page > totalPages) page = totalPages;
+    var start = (page - 1) * pageSize;
+    var end = page * pageSize;
+
+    function slice(arr) { return arr.slice(start, end); }
+
+    function node() {
+      if (totalPages <= 1) return null;
+      var nav = el('nav', { class: 'pagination', 'aria-label': '分页导航' });
+      nav.appendChild(el('a', {
+        class: 'page-link' + (page === 1 ? ' disabled' : ''),
+        href: hashFn(page - 1), text: '« 上一页'
+      }));
+      var nums = [];
+      for (var i = 1; i <= totalPages; i++) {
+        if (i === 1 || i === totalPages || Math.abs(i - page) <= 1) nums.push(i);
+        else if (nums[nums.length - 1] !== '…') nums.push('…');
+      }
+      nums.forEach(function (n) {
+        if (n === '…') { nav.appendChild(el('span', { class: 'page-ellipsis', text: '…' })); return; }
+        nav.appendChild(el('a', {
+          class: 'page-link' + (n === page ? ' active' : ''),
+          href: hashFn(n), text: String(n)
+        }));
+      });
+      nav.appendChild(el('a', {
+        class: 'page-link' + (page === totalPages ? ' disabled' : ''),
+        href: hashFn(page + 1), text: '下一页 »'
+      }));
+      return nav;
+    }
+
+    return { page: page, totalPages: totalPages, start: start, end: end, slice: slice, node: node };
+  }
+
   function tagPill(tag, href, count) {
     var a = el('a', {
       class: 'tag-pill',
@@ -96,6 +143,7 @@ SB.ui = (function () {
     downloadText: downloadText,
     backBar: backBar,
     breadcrumb: breadcrumb,
+    paginate: paginate,
     tagPill: tagPill
   };
 })();

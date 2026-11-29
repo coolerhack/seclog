@@ -151,6 +151,21 @@ function check(name, cond) {
   await settle(200);
   check('标签页按标签过滤（1 篇）', window.document.querySelectorAll('#app .post-card').length === 1);
 
+  // 标签页分页：CVE分析有 300 篇，第一页只显示 10 篇
+  window.SB.router.go('#/tag/CVE分析');
+  await settle(250);
+  const tagCards = window.document.querySelectorAll('#app .post-card');
+  check('标签页分页：第一页只渲染 10 篇', tagCards.length === 10);
+  check('标签页显示分页导航', !!window.document.querySelector('#app .pagination'));
+  check('标签页计数含分页信息', /\/.*页/.test(window.document.querySelector('#app .section-title .count').textContent));
+  window.SB.router.go('#/tag/CVE分析?page=2');
+  await settle(250);
+  const tagP2 = window.document.querySelectorAll('#app .post-card');
+  const p2FirstTitle = tagP2[0] ? tagP2[0].querySelector('h3').textContent : '';
+  const p1FirstTitle = tagCards[0] ? tagCards[0].querySelector('h3').textContent : '';
+  check('标签页第二页渲染 10 篇', tagP2.length === 10);
+  check('标签页第二页与第一页不同', p2FirstTitle !== p1FirstTitle);
+
   // 标签索引页
   window.SB.router.go('#/tags');
   await settle(200);

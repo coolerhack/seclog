@@ -4,8 +4,14 @@ SB.pages = SB.pages || {};
 SB.pages.tag = async function (ctx) {
   var ui = SB.ui, store = SB.store;
   var tag = decodeURIComponent(ctx.params[0]);
-  var posts = store.byTag(tag);
+  var allPosts = store.byTag(tag);
   var frag = ui.el('div');
+
+  // 分页：URL #/tag/<tag>?page=N
+  var pager = ui.paginate(allPosts.length, ctx.query.page, function (n) {
+    return '#/tag/' + encodeURIComponent(tag) + (n > 1 ? '?page=' + n : '');
+  });
+  var posts = pager.slice(allPosts);
 
   frag.appendChild(ui.backBar('标签索引'));
   frag.appendChild(ui.breadcrumb([
@@ -14,7 +20,7 @@ SB.pages.tag = async function (ctx) {
   ]));
   frag.appendChild(ui.el('div', { class: 'section-title' }, [
     ui.el('h2', { text: '# ' + tag }),
-    ui.el('span', { class: 'count', text: posts.length + ' 篇' })
+    ui.el('span', { class: 'count', text: '第 ' + pager.page + '/' + pager.totalPages + ' 页 · 共 ' + allPosts.length + ' 篇' })
   ]));
 
   if (!posts.length) {
@@ -34,5 +40,8 @@ SB.pages.tag = async function (ctx) {
     list.appendChild(card);
   });
   frag.appendChild(list);
+
+  var nav = pager.node();
+  if (nav) frag.appendChild(nav);
   return frag;
 };
