@@ -8,6 +8,11 @@ author: K4
 cover: null
 ---
 
+
+> ![云安全责任共担模型](assets/images/cloud-security.png)
+>
+> *图：云安全责任共担模型*
+
 ### 🛡️ 三大云平台核心安全服务速览
 
 以下是AWS、Azure和GCP在关键安全领域的核心服务对照，它们是构建安全防线的基础：

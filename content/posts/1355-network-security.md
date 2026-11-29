@@ -8,6 +8,11 @@ author: K4
 cover: null
 ---
 
+
+> ![防火墙技术演进](assets/images/network-security.png)
+>
+> *图：防火墙技术演进*
+
 ### 🔒 一、网络协议安全（TCP/IP协议栈攻击面）
 
 网络安全始于对协议栈的理解与防护。根据OSI参考模型，各层协议均面临不同威胁。

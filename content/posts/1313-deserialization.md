@@ -25,6 +25,11 @@ __isset()在不可访问的属性上调用isset()或empty()触发
 __unset()在不可访问的属性上使用unset()时触发
 ```
 
+
+> ![PHP 序列化结果在线验证](assets/images/deserialization.png)
+>
+> *图：PHP 序列化结果在线验证*
+
 ## 语法一
 
 ```

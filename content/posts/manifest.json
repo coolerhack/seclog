@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:13:17.723Z",
+  "generatedAt": "2026-11-29T08:27:06.457Z",
   "count": 356,
   "tagGroups": {
     "年份": [
@@ -7160,7 +7160,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "超文本传输协议（英语：HyperText Transfer Protocol，缩写：HTTP）是一种用于分布式、协作式和超媒体信息系统的应用层HTTP是万维网的数据通信的基础。",
-      "words": 10533,
+      "words": 10551,
       "readingMinutes": 35,
       "file": "content/posts/1356-http-https.md"
     },
@@ -7178,8 +7178,8 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "攻击者插入恶意的sql语句，使得程序原本的sql语句产生歧义，从而使攻击者可以达到操纵数据库的目的。",
-      "words": 10923,
-      "readingMinutes": 36,
+      "words": 10951,
+      "readingMinutes": 37,
       "file": "content/posts/1309-sql-injection.md"
     },
     {
@@ -7196,7 +7196,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "SSRF（Server-Side Request Forgery:服务器端请求伪造）是一种由攻击者构造特殊形成的请求，并且由指定服务器端发起恶意请求的一个安全漏洞。 由于业务运行的服务器处于内外网边界，并且可通过利用当前的这台服务器，根据所…",
-      "words": 6507,
+      "words": 6536,
       "readingMinutes": 22,
       "file": "content/posts/1311-ssrf.md"
     },
@@ -7214,7 +7214,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "准备工作：",
-      "words": 4738,
+      "words": 4755,
       "readingMinutes": 16,
       "file": "content/posts/1312-xxe.md"
     },
@@ -7232,7 +7232,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "（反）序列化给我们传递对象提供了一种简单的方法。serialize()将一个对象转换成一个字符串，",
-      "words": 2631,
+      "words": 2656,
       "readingMinutes": 9,
       "file": "content/posts/1313-deserialization.md"
     },
@@ -7268,7 +7268,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "一般对于上传漏洞的概念定义如下：由于程序员在对用户文件上传功能实现代码没有严格限制用户上传的文件后缀以及文件类型或者处理缺陷，而导致的用户可以越过其本身权限向服务器上上传可执行的动态脚本文件。打个比方来说，如果你使用 windows 服务器…",
-      "words": 2669,
+      "words": 2693,
       "readingMinutes": 9,
       "file": "content/posts/1315-file-upload.md"
     },
@@ -7286,7 +7286,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "CSRF ，全称 Cross-site request forgery ，翻译过来就是跨站请求伪造（客户端），是指利用受害者尚未失效的身份认证信息（cookie 、会话等），诱骗其点击恶意链接或者访问包含攻击代码的页面，在受害人不知情的情况…",
-      "words": 1738,
+      "words": 1755,
       "readingMinutes": 6,
       "file": "content/posts/1316-csrf.md"
     },
@@ -7304,7 +7304,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "在用户注册或登录后，我们想记录用户的登录状态，或者为用户创建身份认证的凭证。我们不再使用Session认证机制，而使用Json Web Token认证机制。",
-      "words": 2379,
+      "words": 2398,
       "readingMinutes": 8,
       "file": "content/posts/1317-jwt.md"
     },
@@ -7322,7 +7322,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "OAuth是一个关于授权（authorization）的开放网络标准，在全世界得到广泛应用，目前的版本是2.0版。",
-      "words": 5983,
+      "words": 6002,
       "readingMinutes": 20,
       "file": "content/posts/1318-oauth.md"
     },
@@ -7340,7 +7340,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "应用有时需要调用一些执行系统命令的函数，如PHP中的system、exec、shellexec、",
-      "words": 1829,
+      "words": 1849,
       "readingMinutes": 6,
       "file": "content/posts/1319-command-injection.md"
     },
@@ -7376,7 +7376,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "同源策略是指在Web浏览器中，允许某个网页脚本访问另一个网页的数据，但前提是这两个网页必须有相同的URI、主机名和端口号，一旦两个网站满足上述条件，这两个网站就被认定为具有相同来源。此策略可防止某个网页上的恶意脚本通过该页面的文档对象模型访…",
-      "words": 3526,
+      "words": 3547,
       "readingMinutes": 12,
       "file": "content/posts/1321-same-origin-policy.md"
     },
@@ -7502,7 +7502,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "以下是AWS、Azure和GCP在关键安全领域的核心服务对照，它们是构建安全防线的基础：",
-      "words": 1075,
+      "words": 1099,
       "readingMinutes": 4,
       "file": "content/posts/1347-cloud-security.md"
     },
@@ -7520,7 +7520,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "为了使你更清晰地了解每个阶段该做什么，下表汇总了各阶段的关键目标和常用工具：",
-      "words": 798,
+      "words": 821,
       "readingMinutes": 3,
       "file": "content/posts/1325-web-pentest-workflow.md"
     },
@@ -7538,7 +7538,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "| 阶段                      | 核心目标与任务                                               | 关键工具与技术                             …",
-      "words": 878,
+      "words": 903,
       "readingMinutes": 3,
       "file": "content/posts/1328-internal-network-pentest.md"
     },
@@ -7556,7 +7556,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "根据上述流程，将以下检查项整理成可勾选的清单，用于指导实战。",
-      "words": 1108,
+      "words": 1130,
       "readingMinutes": 4,
       "file": "content/posts/1339-ir-checklist.md"
     },
@@ -7574,7 +7574,7 @@
       "author": "K4",
       "cover": "null",
       "excerpt": "网络安全始于对协议栈的理解与防护。根据OSI参考模型，各层协议均面临不同威胁。",
-      "words": 1307,
+      "words": 1327,
       "readingMinutes": 4,
       "file": "content/posts/1355-network-security.md"
     },

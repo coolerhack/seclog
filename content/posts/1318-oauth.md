@@ -8,6 +8,11 @@ author: K4
 cover: null
 ---
 
+
+> ![OAuth2 授权页面示例](assets/images/oauth.png)
+>
+> *图：OAuth2 授权页面示例*
+
 ## oauth认证和授权原理
 
 OAuth是一个关于授权（authorization）的开放网络标准，在全世界得到广泛应用，目前的版本是2.0版。

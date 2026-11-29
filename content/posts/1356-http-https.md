@@ -8,6 +8,11 @@ author: K4
 cover: null
 ---
 
+
+> ![HTTPS/TLS 握手流程](assets/images/http-https.png)
+>
+> *图：HTTPS/TLS 握手流程*
+
 ## 1.1 HTTP 协议
 
 ### 1.1.1 简介

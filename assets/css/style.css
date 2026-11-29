@@ -256,6 +256,16 @@ a.tag-pill:hover { border-color: var(--accent); text-decoration: none; box-shado
 .tag-count { display: inline-block; margin-left: 6px; padding: 0 5px; border-radius: 999px; background: var(--accent); color: var(--bg); font-size: 10px; font-weight: 700; line-height: 16px; vertical-align: 1px; }
 .tag-cloud .tag-pill { display: inline-flex; align-items: center; }
 
+/* ---------- 文章配图 ---------- */
+.prose figure { margin: 22px 0; text-align: center; }
+.prose img { max-width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); transition: transform .25s, box-shadow .25s; }
+.prose img:hover { transform: scale(1.015); box-shadow: 0 0 26px var(--glow); }
+.prose figcaption { font-family: var(--mono); font-size: 12px; color: var(--text-faint); margin-top: 8px; }
+/* 引用块里的图片（导入文章用 > ![](...) 形式） */
+.prose blockquote:has(img) { text-align: center; border-left: none; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 16px 0; margin: 22px 0; background: linear-gradient(90deg, transparent, var(--bg-soft), transparent); }
+.prose blockquote img { display: block; margin: 0 auto; max-width: 100%; }
+.prose blockquote em { font-family: var(--mono); font-size: 12px; color: var(--text-faint); }
+
 /* ---------- Back bar / breadcrumb ---------- */
 .back-bar { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; flex-wrap: wrap; }
 .back-bar .back-link { margin-bottom: 0; }

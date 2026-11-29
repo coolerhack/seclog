@@ -8,6 +8,11 @@ author: K4
 cover: null
 ---
 
+
+> ![应急响应生命周期](assets/images/ir-checklist.png)
+>
+> *图：应急响应生命周期*
+
 ### 📋 核心检查清单
 
 根据上述流程，将以下检查项整理成可勾选的清单，用于指导实战。

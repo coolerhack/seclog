@@ -8,6 +8,11 @@ author: K4
 cover: null
 ---
 
+
+> ![DVWA 命令注入入口](assets/images/command-injection.png)
+>
+> *图：DVWA 命令注入入口*
+
 ## 一. 漏洞成因
 
 应用有时需要调用一些执行系统命令的函数，如`PHP`中的`system`、`exec`、`shell_exec`、
