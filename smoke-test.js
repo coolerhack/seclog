@@ -101,6 +101,8 @@ function check(name, cond) {
   check('首页显示分页导航', !!window.document.querySelector('#app .pagination'));
   check('页码数为 ' + Math.ceil(expectedPosts / pageSize), window.document.querySelectorAll('#app .page-link').length >= Math.min(5, Math.ceil(expectedPosts / pageSize)));
   check('首页含 hero 标题', !!window.document.querySelector('#app .hero h1'));
+  check('首页有 6 个分类导航卡', window.document.querySelectorAll('#app .category-card').length === 6);
+  check('分类卡显示篇数', window.document.querySelectorAll('#app .cat-count').length === 6);
   check('全站不再渲染标签云（首页+侧栏均无）', window.document.querySelectorAll('.tag-cloud').length === 0);
 
   // 分页第二页

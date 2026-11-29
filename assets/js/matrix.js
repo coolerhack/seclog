@@ -7,8 +7,19 @@ SB.matrix = (function () {
 
   function color() {
     var s = getComputedStyle(document.documentElement);
-    var accent = s.getPropertyValue('--accent').trim() || '#ffb000';
+    var accent = s.getPropertyValue('--accent').trim() || '#22d3ee';
     return accent;
+  }
+  function bgColor() {
+    var s = getComputedStyle(document.documentElement);
+    var bg = s.getPropertyValue('--bg').trim() || '#070b14';
+    // 转成 rgba 叠层，用于拖影淡出
+    var m = bg.match(/^#([0-9a-f]{6})$/i);
+    if (m) {
+      var n = parseInt(m[1], 16);
+      return 'rgba(' + ((n >> 16) & 255) + ',' + ((n >> 8) & 255) + ',' + (n & 255) + ',0.09)';
+    }
+    return 'rgba(7, 11, 20, 0.09)';
   }
 
   function resize() {
@@ -22,7 +33,7 @@ SB.matrix = (function () {
 
   function frame() {
     if (!ctx) return;
-    ctx.fillStyle = 'rgba(10, 8, 5, 0.08)';
+    ctx.fillStyle = bgColor();
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.font = fontSize + 'px ui-monospace, monospace';
     var c = color();
