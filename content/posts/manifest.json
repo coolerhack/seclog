@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T10:28:16.838Z",
-  "count": 300,
+  "generatedAt": "2026-11-29T07:31:23.284Z",
+  "count": 305,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 270
+        "count": 275
       }
     ],
     "其它": [
@@ -118,6 +118,10 @@
         "count": 2
       },
       {
+        "tag": "提权",
+        "count": 1
+      },
+      {
         "tag": "自定义首页资源端点",
         "count": 1
       },
@@ -175,6 +179,10 @@
       },
       {
         "tag": "ChronoForms",
+        "count": 1
+      },
+      {
+        "tag": "Cisco Expressway",
         "count": 1
       },
       {
@@ -402,6 +410,10 @@
         "count": 1
       },
       {
+        "tag": "MONAI Label",
+        "count": 1
+      },
+      {
         "tag": "MONEO ERP",
         "count": 1
       },
@@ -490,6 +502,10 @@
         "count": 1
       },
       {
+        "tag": "Rails Active Storage",
+        "count": 1
+      },
+      {
         "tag": "RCDevs OpenOTP",
         "count": 1
       },
@@ -562,7 +578,15 @@
         "count": 1
       },
       {
+        "tag": "SurrealDB",
+        "count": 1
+      },
+      {
         "tag": "Svglib",
+        "count": 1
+      },
+      {
+        "tag": "Tensei",
         "count": 1
       },
       {
@@ -746,16 +770,16 @@
         "count": 42
       },
       {
+        "tag": "RCE",
+        "count": 38
+      },
+      {
         "tag": "内存破坏",
         "count": 36
       },
       {
-        "tag": "RCE",
-        "count": 36
-      },
-      {
         "tag": "认证绕过",
-        "count": 26
+        "count": 27
       },
       {
         "tag": "越权访问",
@@ -767,7 +791,7 @@
       },
       {
         "tag": "路径穿越",
-        "count": 10
+        "count": 11
       },
       {
         "tag": "权限治理",
@@ -841,7 +865,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 295
+        "count": 300
       },
       {
         "tag": "应急响应",
@@ -882,6 +906,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1301,
+      "slug": "1301-cve-2026-133968-monailabel-path-traversal-rce",
+      "title": "CVE-2026-133968：MONAI Label 数据存储路径穿越 RCE 的版本核对与暴露面收敛",
+      "date": "2026-11-29",
+      "tags": [
+        "CVE分析",
+        "MONAI Label",
+        "路径穿越",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "一个医学影像标注服务器上的路径穿越，被攻击者的自主 AI 工具在约 11 分钟内自主发现并接管了大学服务器——这是第一个公开记录里由 AI 代理独立挖掘并利用的零日。本文只谈防守方能直接用的东西：版本核对、路径约束原理、日志检索与最小权限改…",
+      "words": 1826,
+      "readingMinutes": 6,
+      "file": "content/posts/1301-cve-2026-133968-monailabel-path-traversal-rce.md"
+    },
+    {
+      "id": 1302,
+      "slug": "1302-cve-2026-129552-tensei-hardcoded-jwt-auth-bypass",
+      "title": "CVE-2026-129552：Tensei 硬编码 JWT 密钥认证绕过的依赖盘点与密钥轮换",
+      "date": "2026-11-29",
+      "tags": [
+        "CVE分析",
+        "Tensei",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "一个后端框架把 JWT 签名密钥写死在源码里，当环境变量缺失时自动回退到它——于是任何人都能签发一个「我是管理员」的令牌。本文聚焦防守侧：怎么盘点依赖、怎么确认自己是否踩中默认密钥、怎么在官方修复前用配置止血，全部命令可直接执行。内容仅用于…",
+      "words": 1829,
+      "readingMinutes": 6,
+      "file": "content/posts/1302-cve-2026-129552-tensei-hardcoded-jwt-auth-bypass.md"
+    },
+    {
+      "id": 1303,
+      "slug": "1303-cve-2026-126186-rails-active-storage-decoder-rce",
+      "title": "CVE-2026-126186：Rails Active Storage 扩展名选解码器 RCE 的版本核对与渲染隔离",
+      "date": "2026-11-29",
+      "tags": [
+        "CVE分析",
+        "Rails Active Storage",
+        "RCE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "上传文件的「扩展名」竟然能决定服务器用哪个解码器去读它——当解码器是会在特定格式里执行脚本的 FFmpeg / ImageMagick 时，问题就从「读文件」升级成「远程代码执行」。本文只讲防守：版本怎么查、配置是否命中、日志怎么检索、无法…",
+      "words": 1790,
+      "readingMinutes": 6,
+      "file": "content/posts/1303-cve-2026-126186-rails-active-storage-decoder-rce.md"
+    },
+    {
+      "id": 1304,
+      "slug": "1304-cve-2026-76466-cisco-expressway-hardcoded-credential-rce",
+      "title": "CVE-2026-76466：Cisco Expressway 硬编码凭证 root RCE 的版本核对与集群端口收敛",
+      "date": "2026-11-29",
+      "tags": [
+        "CVE分析",
+        "Cisco Expressway",
+        "RCE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "集群数据库服务里编译进了一个固定的维护身份和 Cookie，所有设备都一样——网络可达即可用它通过认证，再以 root 执行任意命令。这是已确认在野利用、CISA 三天期限内要求修复的漏洞。本文只讲防守：哪些部署受影响、版本怎么查、暴露端口…",
+      "words": 1916,
+      "readingMinutes": 6,
+      "file": "content/posts/1304-cve-2026-76466-cisco-expressway-hardcoded-credential-rce.md"
+    },
+    {
+      "id": 1305,
+      "slug": "1305-cve-2026-134292-surrealdb-js-capability-bypass",
+      "title": "CVE-2026-134292：SurrealDB 内嵌 JS 能力校验绕过的版本核对与脚本收敛",
+      "date": "2026-11-29",
+      "tags": [
+        "CVE分析",
+        "SurrealDB",
+        "提权",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "管理员明明在 SurrealQL 里禁掉了某些内置函数，却没意识到同一批函数可以从内嵌 JavaScript 里绕过去调用——这是「你以为的防线其实不存在」的一类漏洞。本文聚焦防守：版本怎么查、能力策略怎么审、日志里找什么、升级前怎样收紧脚…",
+      "words": 1716,
+      "readingMinutes": 6,
+      "file": "content/posts/1305-cve-2026-134292-surrealdb-js-capability-bypass.md"
+    },
     {
       "id": 1021,
       "slug": "1021-cve-2026-123903-vcenter-vmdir-auth-bypass",
