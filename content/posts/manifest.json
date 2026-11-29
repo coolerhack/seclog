@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:06:13.740Z",
+  "generatedAt": "2026-11-29T08:13:17.723Z",
   "count": 356,
   "tagGroups": {
     "年份": [
@@ -782,7 +782,7 @@
         "count": 1
       },
       {
-        "tag": "WAF绕过",
+        "tag": "WAF",
         "count": 1
       },
       {
@@ -7008,25 +7008,25 @@
     {
       "id": 1324,
       "slug": "1324-waf-bypass",
-      "title": "防御与绕过",
+      "title": "WAF 为什么会被绕过：从攻击手法到规则抗绕设计",
       "date": "2026-10-19",
       "tags": [
         "漏洞原理",
-        "WAF绕过",
+        "WAF",
         "2026"
       ],
       "status": "published",
       "author": "K4",
       "cover": "null",
-      "excerpt": "1. 先判断过滤点（前端 JS 还是后端 WAF/代码）",
-      "words": 465,
-      "readingMinutes": 2,
+      "excerpt": "很多团队部署了 WAF 就以为万事大吉，结果一次简单变形就绕过了。原因往往是规则设计太依赖关键词匹配。本文从防御视角梳理常见的绕过思路（理解攻击者怎么想），并给出对应的规则设计改进——目的是写出更抗绕过的检测规则，而不是提供攻击方法。",
+      "words": 1241,
+      "readingMinutes": 4,
       "file": "content/posts/1324-waf-bypass.md"
     },
     {
       "id": 1326,
       "slug": "1326-recon-methodology",
-      "title": "信息收集方法论",
+      "title": "信息收集方法论：从模糊目标到攻击面清单",
       "date": "2026-10-19",
       "tags": [
         "工具实战",
@@ -7036,9 +7036,9 @@
       "status": "published",
       "author": "K4",
       "cover": "null",
-      "excerpt": "",
-      "words": 371,
-      "readingMinutes": 1,
+      "excerpt": "信息收集是渗透测试和质量评估的第一阶段，也是防守方做资产盘点的逆向视角——你能收集到什么，攻击者就能看到什么。本文把信息收集拆成 5 个环节，给出每步的实用工具与命令，最终产出一份可执行的攻击面清单。",
+      "words": 1056,
+      "readingMinutes": 4,
       "file": "content/posts/1326-recon-methodology.md"
     },
     {
@@ -7473,7 +7473,7 @@
     {
       "id": 1336,
       "slug": "1336-nginx-hardening",
-      "title": "web服务安全加固（Nginx中间件加固）",
+      "title": "Nginx 中间件安全加固指南",
       "date": "2026-01-12",
       "tags": [
         "检测运营",
@@ -7483,9 +7483,9 @@
       "status": "published",
       "author": "K4",
       "cover": "null",
-      "excerpt": "Nginx'是一款轻量级的web服务器，具有占内存小，并发能力强等特点",
-      "words": 409,
-      "readingMinutes": 1,
+      "excerpt": "Nginx 是轻量级高性能 Web 服务器，但默认配置下存在几个经典风险：目录遍历、版本信息泄露、PATHINFO 解析漏洞。本文逐项给出成因与修复配置，所有命令可直接落地。",
+      "words": 966,
+      "readingMinutes": 3,
       "file": "content/posts/1336-nginx-hardening.md"
     },
     {
@@ -7599,7 +7599,7 @@
     {
       "id": 1340,
       "slug": "1340-cryptomining-response",
-      "title": "挖矿处置",
+      "title": "挖矿木马应急处置全流程",
       "date": "2025-05-23",
       "tags": [
         "应急响应",
@@ -7609,15 +7609,15 @@
       "status": "published",
       "author": "K4",
       "cover": "null",
-      "excerpt": "0x01 恶意域名",
-      "words": 182,
-      "readingMinutes": 1,
+      "excerpt": "挖矿木马是最常见的服务器入侵类型之一——攻击者利用弱口令、未授权访问或漏洞拿到权限后，植入矿机程序长期占用 CPU 挖矿。它的危害不只是\"卡\"，更是入侵 foothold 的标志：能挖矿就能干别的。本文给出一套完整的排查与处置流程。",
+      "words": 1247,
+      "readingMinutes": 4,
       "file": "content/posts/1340-cryptomining-response.md"
     },
     {
       "id": 1348,
       "slug": "1348-linux-insecure-services",
-      "title": "Linux系统不安全服务排查",
+      "title": "Linux 系统不安全服务排查与加固",
       "date": "2025-04-18",
       "tags": [
         "检测运营",
@@ -7627,9 +7627,9 @@
       "status": "published",
       "author": "K4",
       "cover": "null",
-      "excerpt": "系统服务实在后台运行，我们需要对后台运行的服务进行排查。",
-      "words": 227,
-      "readingMinutes": 1,
+      "excerpt": "Linux 服务器默认会跑一些后台服务，其中不少服务如果暴露在公网或配置不当，就是现成的入侵入口——未授权访问、弱口令、信息泄露。本文讲怎么系统排查这些\"不安全服务\"，以及如何关闭或加固。",
+      "words": 1010,
+      "readingMinutes": 3,
       "file": "content/posts/1348-linux-insecure-services.md"
     },
     {
@@ -7671,7 +7671,7 @@
     {
       "id": 1349,
       "slug": "1349-suid-sgid-audit",
-      "title": "SUIDSGID文件权限排查",
+      "title": "Linux SUID/SGID 特权文件审计与加固",
       "date": "2025-04-16",
       "tags": [
         "检测运营",
@@ -7681,9 +7681,9 @@
       "status": "published",
       "author": "K4",
       "cover": "null",
-      "excerpt": "从权限划分来讲，Linux主要分为管理员和普通用户两种。",
-      "words": 404,
-      "readingMinutes": 1,
+      "excerpt": "Linux 的权限模型里，除了常规的 r（读）、w（写）、x（执行），还有两个特殊的 s 标志位：SUID（Set UID）和 SGID（Set GID）。设置了 SUID 的程序会以文件属主（通常是 root）的身份运行——这是正常功能所…",
+      "words": 1093,
+      "readingMinutes": 4,
       "file": "content/posts/1349-suid-sgid-audit.md"
     },
     {
@@ -7707,7 +7707,7 @@
     {
       "id": 1351,
       "slug": "1351-ssh-hardening",
-      "title": "远程连接安全配置（ssh）",
+      "title": "SSH 远程连接安全加固配置",
       "date": "2025-04-16",
       "tags": [
         "检测运营",
@@ -7717,9 +7717,9 @@
       "status": "published",
       "author": "K4",
       "cover": "null",
-      "excerpt": "常规的远程连接传输，比如ftp，telnet，都是通过明文传输，容易受到中间人攻击",
-      "words": 421,
-      "readingMinutes": 1,
+      "excerpt": "FTP、Telnet 用明文传输，容易被中间人窃听；SSH 加密传输解决了这个问题，但它自身也有弱口令、版本泄露、root 直登等风险。SSH 是服务器的\"大门\"，加固优先级最高。本文给出一套可落地的配置。",
+      "words": 924,
+      "readingMinutes": 3,
       "file": "content/posts/1351-ssh-hardening.md"
     },
     {
@@ -7761,7 +7761,7 @@
     {
       "id": 1343,
       "slug": "1343-hfish-honeypot",
-      "title": "hfish蜜罐搭建",
+      "title": "HFish 蜜罐搭建与威胁感知实践",
       "date": "2023-09-02",
       "tags": [
         "检测运营",
@@ -7771,9 +7771,9 @@
       "status": "published",
       "author": "K4",
       "cover": "null",
-      "excerpt": "docker环境准备",
-      "words": 267,
-      "readingMinutes": 1,
+      "excerpt": "蜜罐是主动防御的好工具——放一个\"看起来有漏洞\"的假服务，谁碰它谁就是攻击者。HFish 是一款国产开源蜜罐，支持多服务模拟、集群部署、攻击画像。本文讲从零搭建到分析告警的完整流程。",
+      "words": 1041,
+      "readingMinutes": 3,
       "file": "content/posts/1343-hfish-honeypot.md"
     }
   ]
