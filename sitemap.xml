@@ -55,6 +55,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1306-alert-dedup-fingerprint</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1307-sqli-blind-injection</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1308-prompt-injection-direct</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://coolerhack.github.io/seclog/#/post/1021-cve-2026-123903-vcenter-vmdir-auth-bypass</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>

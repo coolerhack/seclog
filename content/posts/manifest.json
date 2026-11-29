@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T07:42:46.566Z",
-  "count": 305,
+  "generatedAt": "2026-11-29T07:47:18.695Z",
+  "count": 308,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 275
+        "count": 278
       }
     ],
     "其它": [
@@ -116,6 +116,10 @@
       {
         "tag": "Tinypool",
         "count": 2
+      },
+      {
+        "tag": "告警降噪",
+        "count": 1
       },
       {
         "tag": "提权",
@@ -374,6 +378,10 @@
         "count": 1
       },
       {
+        "tag": "LLM",
+        "count": 1
+      },
+      {
         "tag": "Login Flow Of Apache",
         "count": 1
       },
@@ -419,6 +427,10 @@
       },
       {
         "tag": "Mongoose",
+        "count": 1
+      },
+      {
+        "tag": "MySQL",
         "count": 1
       },
       {
@@ -494,6 +506,10 @@
         "count": 1
       },
       {
+        "tag": "Prompt注入",
+        "count": 1
+      },
+      {
         "tag": "Proxy Addr",
         "count": 1
       },
@@ -527,6 +543,10 @@
       },
       {
         "tag": "Shell Quote",
+        "count": 1
+      },
+      {
+        "tag": "Sigma",
         "count": 1
       },
       {
@@ -760,6 +780,60 @@
         "count": 1
       }
     ],
+    "内容类型": [
+      {
+        "tag": "CVE分析",
+        "count": 300
+      },
+      {
+        "tag": "应急响应",
+        "count": 18
+      },
+      {
+        "tag": "渗透测试",
+        "count": 2
+      },
+      {
+        "tag": "安全运维",
+        "count": 1
+      },
+      {
+        "tag": "笔记",
+        "count": 1
+      },
+      {
+        "tag": "代码审计",
+        "count": 1
+      },
+      {
+        "tag": "工具",
+        "count": 1
+      },
+      {
+        "tag": "检测运营",
+        "count": 1
+      },
+      {
+        "tag": "漏洞复现",
+        "count": 1
+      },
+      {
+        "tag": "漏洞原理",
+        "count": 1
+      },
+      {
+        "tag": "应用安全",
+        "count": 1
+      },
+      {
+        "tag": "AI安全",
+        "count": 1
+      },
+      {
+        "tag": "CTF",
+        "count": 1
+      }
+    ],
     "漏洞/机制": [
       {
         "tag": "安全缺陷",
@@ -818,11 +892,11 @@
         "count": 5
       },
       {
-        "tag": "身份认证",
-        "count": 4
+        "tag": "SQL注入",
+        "count": 5
       },
       {
-        "tag": "SQL注入",
+        "tag": "身份认证",
         "count": 4
       },
       {
@@ -859,48 +933,6 @@
       },
       {
         "tag": "XXE",
-        "count": 1
-      }
-    ],
-    "内容类型": [
-      {
-        "tag": "CVE分析",
-        "count": 300
-      },
-      {
-        "tag": "应急响应",
-        "count": 18
-      },
-      {
-        "tag": "渗透测试",
-        "count": 2
-      },
-      {
-        "tag": "安全运维",
-        "count": 1
-      },
-      {
-        "tag": "笔记",
-        "count": 1
-      },
-      {
-        "tag": "代码审计",
-        "count": 1
-      },
-      {
-        "tag": "工具",
-        "count": 1
-      },
-      {
-        "tag": "漏洞复现",
-        "count": 1
-      },
-      {
-        "tag": "应用安全",
-        "count": 1
-      },
-      {
-        "tag": "CTF",
         "count": 1
       }
     ]
@@ -1000,6 +1032,63 @@
       "words": 1716,
       "readingMinutes": 6,
       "file": "content/posts/1305-cve-2026-134292-surrealdb-js-capability-bypass.md"
+    },
+    {
+      "id": 1306,
+      "slug": "1306-alert-dedup-fingerprint",
+      "title": "告警降噪一：告警指纹化与去重的实现思路",
+      "date": "2026-11-29",
+      "tags": [
+        "检测运营",
+        "告警降噪",
+        "Sigma",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "SOC 每天收到上万条告警，其中 90% 以上是同一件事的重复——同一台机器被同一个扫描器扫了 500 次，产生 500 条告警。告警降噪的第一步是把\"重复\"合并成\"一件事\"，这靠的是告警指纹（fingerprint）。本文讲清楚指纹怎么设…",
+      "words": 1351,
+      "readingMinutes": 5,
+      "file": "content/posts/1306-alert-dedup-fingerprint.md"
+    },
+    {
+      "id": 1307,
+      "slug": "1307-sqli-blind-injection",
+      "title": "SQL 注入全解一：报错注入与布尔盲注的判定流程",
+      "date": "2026-11-29",
+      "tags": [
+        "漏洞原理",
+        "SQL注入",
+        "MySQL",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "报错注入和布尔盲注是 SQL 注入里最基础也最容易判断错的两类。很多人一上来就 sqlmap 一把梭，结果连\"有没有注入\"都没搞清楚。本文讲判定流程——怎么从页面响应里一步步确认注入类型，再决定用什么手法。",
+      "words": 1428,
+      "readingMinutes": 5,
+      "file": "content/posts/1307-sqli-blind-injection.md"
+    },
+    {
+      "id": 1308,
+      "slug": "1308-prompt-injection-direct",
+      "title": "Prompt 注入全解一：直接注入与指令覆盖",
+      "date": "2026-11-29",
+      "tags": [
+        "AI安全",
+        "Prompt注入",
+        "LLM",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Prompt 注入是 LLM 应用的头号风险（OWASP LLM Top 10 排第一）。它的本质很简单：模型的指令和用户输入在同一个上下文里，模型分不清谁是\"老板\"。本文讲直接注入与指令覆盖的原理、可复现的靶场、以及真正有效的防护思路。",
+      "words": 1468,
+      "readingMinutes": 5,
+      "file": "content/posts/1308-prompt-injection-direct.md"
     },
     {
       "id": 1021,

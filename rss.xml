@@ -60,6 +60,39 @@
       <category>2026</category>
     </item>
     <item>
+      <title>告警降噪一：告警指纹化与去重的实现思路</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1306-alert-dedup-fingerprint</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1306-alert-dedup-fingerprint</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>SOC 每天收到上万条告警，其中 90% 以上是同一件事的重复——同一台机器被同一个扫描器扫了 500 次，产生 500 条告警。告警降噪的第一步是把&quot;重复&quot;合并成&quot;一件事&quot;，这靠的是告警指纹（fingerprint）。本文讲清楚指纹怎么设…</description>
+      <category>检测运营</category>
+      <category>告警降噪</category>
+      <category>Sigma</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>SQL 注入全解一：报错注入与布尔盲注的判定流程</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1307-sqli-blind-injection</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1307-sqli-blind-injection</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>报错注入和布尔盲注是 SQL 注入里最基础也最容易判断错的两类。很多人一上来就 sqlmap 一把梭，结果连&quot;有没有注入&quot;都没搞清楚。本文讲判定流程——怎么从页面响应里一步步确认注入类型，再决定用什么手法。</description>
+      <category>漏洞原理</category>
+      <category>SQL注入</category>
+      <category>MySQL</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>Prompt 注入全解一：直接注入与指令覆盖</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1308-prompt-injection-direct</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1308-prompt-injection-direct</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Prompt 注入是 LLM 应用的头号风险（OWASP LLM Top 10 排第一）。它的本质很简单：模型的指令和用户输入在同一个上下文里，模型分不清谁是&quot;老板&quot;。本文讲直接注入与指令覆盖的原理、可复现的靶场、以及真正有效的防护思路。</description>
+      <category>AI安全</category>
+      <category>Prompt注入</category>
+      <category>LLM</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-123903：vCenter 目录服务认证绕过的版本核对与管理面收敛</title>
       <link>https://coolerhack.github.io/seclog/#/post/1021-cve-2026-123903-vcenter-vmdir-auth-bypass</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1021-cve-2026-123903-vcenter-vmdir-auth-bypass</guid>
@@ -197,39 +230,6 @@
       <description>本文整理 CVE-2026-138004 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-77，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。</description>
       <category>CVE分析</category>
       <category>Security</category>
-      <category>安全缺陷</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-138003 分析：Weakness 内存破坏的核对与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1033-cve-2026-138003-weakness</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1033-cve-2026-138003-weakness</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>本文整理 CVE-2026-138003 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9），关联 CWE-119，属于内存破坏类问题。内容为教学/防御导向，仅用于授权环境。</description>
-      <category>CVE分析</category>
-      <category>Weakness</category>
-      <category>内存破坏</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-136113 分析：未标注产品 SQL注入的核对与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1034-component</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1034-component</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>本文整理 CVE-2026-136113 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.3），关联 CWE-89，属于SQL注入类问题。内容为教学/防御导向，仅用于授权环境。</description>
-      <category>CVE分析</category>
-      <category>未标注产品</category>
-      <category>SQL注入</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-136115 分析：MemberPress Discord Addon 安全缺陷的核对与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1035-memberpress-discord-addon</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1035-memberpress-discord-addon</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>本文整理 CVE-2026-136115 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 9.8），关联 CWE-266，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。</description>
-      <category>CVE分析</category>
-      <category>MemberPress Discord Addon</category>
       <category>安全缺陷</category>
       <category>2026</category>
     </item>

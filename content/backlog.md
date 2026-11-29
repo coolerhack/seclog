@@ -28,7 +28,7 @@
 
 ## ① 漏洞技术深度（标签：漏洞原理）
 
-- [ ] SQL 注入全解一：报错注入与布尔盲注的判定流程 | SQL注入,MySQL,盲注
+- [x] SQL 注入全解一：报错注入与布尔盲注的判定流程 | SQL注入,MySQL,盲注
 - [ ] SQL 注入全解二：时间盲注与堆叠查询的利用边界 | SQL注入,MySQL,堆叠查询
 - [ ] SQL 注入全解三：常见 WAF 绕过手法与等价变形 | SQL注入,WAF,绕过
 - [ ] 文件包含入门：LFI/RFI 的判定与 php://filter 读源码 | 文件包含,LFI,PHP
@@ -50,7 +50,7 @@
 - [ ] Windows Event ID 溯源：4624/4688/4697 实战解读 | 日志分析,Windows,EventID
 - [ ] Linux auth.log 与 systemd journal 的入侵痕迹排查 | 日志分析,Linux,auth.log
 - [ ] 云上日志分析：AWS CloudTrail 与 Azure Activity Log | 日志分析,云安全,CloudTrail
-- [ ] 告警降噪一：告警指纹化与去重的实现思路 | 告警降噪,去重,SOC
+- [x] 告警降噪一：告警指纹化与去重的实现思路 | 告警降噪,去重,SOC
 - [ ] 告警降噪二：告警聚合与攻击链合并 | 告警降噪,聚合,SOC
 - [ ] 告警降噪三：风险打分模型（资产×漏洞×暴露面×情报） | 告警降噪,风险打分,SOC
 - [ ] 告警降噪四：抑制规则与误报白名单的落地 | 告警降噪,误报,SOC
@@ -82,7 +82,7 @@
 
 ## ④ AI 安全（标签：AI安全）
 
-- [ ] Prompt 注入全解一：直接注入与指令覆盖 | Prompt注入,LLM,AI安全
+- [x] Prompt 注入全解一：直接注入与指令覆盖 | Prompt注入,LLM,AI安全
 - [ ] Prompt 注入全解二：间接注入（网页/文档藏指令） | Prompt注入,间接注入,AI安全
 - [ ] Prompt 注入全解三：多轮对话与编码绕过 | Prompt注入,绕过,AI安全
 - [ ] 大模型越狱手法与防护机制的原理 | 越狱,LLM,AI安全
