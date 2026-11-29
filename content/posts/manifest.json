@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T07:47:18.695Z",
-  "count": 308,
+  "generatedAt": "2026-11-29T08:06:13.740Z",
+  "count": 356,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 278
+        "count": 326
       }
     ],
     "其它": [
@@ -66,7 +66,15 @@
         "count": 3
       },
       {
+        "tag": "信息收集",
+        "count": 2
+      },
+      {
         "tag": "ABB Relion REX610",
+        "count": 2
+      },
+      {
+        "tag": "AD域",
         "count": 2
       },
       {
@@ -87,6 +95,18 @@
       },
       {
         "tag": "Handlebars",
+        "count": 2
+      },
+      {
+        "tag": "Linux安全",
+        "count": 2
+      },
+      {
+        "tag": "LLM",
+        "count": 2
+      },
+      {
+        "tag": "MySQL",
         "count": 2
       },
       {
@@ -122,11 +142,71 @@
         "count": 1
       },
       {
+        "tag": "漏洞挖掘",
+        "count": 1
+      },
+      {
+        "tag": "蜜罐",
+        "count": 1
+      },
+      {
+        "tag": "模型安全",
+        "count": 1
+      },
+      {
+        "tag": "内存取证",
+        "count": 1
+      },
+      {
+        "tag": "内网安全",
+        "count": 1
+      },
+      {
+        "tag": "日志分析",
+        "count": 1
+      },
+      {
+        "tag": "社会工程",
+        "count": 1
+      },
+      {
+        "tag": "溯源",
+        "count": 1
+      },
+      {
         "tag": "提权",
         "count": 1
       },
       {
+        "tag": "挖矿",
+        "count": 1
+      },
+      {
+        "tag": "网络安全",
+        "count": 1
+      },
+      {
+        "tag": "文件包含",
+        "count": 1
+      },
+      {
+        "tag": "业务逻辑",
+        "count": 1
+      },
+      {
+        "tag": "云安全",
+        "count": 1
+      },
+      {
+        "tag": "主机安全",
+        "count": 1
+      },
+      {
         "tag": "自定义首页资源端点",
+        "count": 1
+      },
+      {
+        "tag": "自动化",
         "count": 1
       },
       {
@@ -139,6 +219,14 @@
       },
       {
         "tag": "Apache Jena Fuseki",
+        "count": 1
+      },
+      {
+        "tag": "Apache加固",
+        "count": 1
+      },
+      {
+        "tag": "API安全",
         "count": 1
       },
       {
@@ -318,6 +406,10 @@
         "count": 1
       },
       {
+        "tag": "HTTP",
+        "count": 1
+      },
+      {
         "tag": "HyperSpy From 1 2",
         "count": 1
       },
@@ -339,6 +431,10 @@
       },
       {
         "tag": "JSONSchema2PoPo2",
+        "count": 1
+      },
+      {
+        "tag": "JWT",
         "count": 1
       },
       {
@@ -370,15 +466,15 @@
         "count": 1
       },
       {
+        "tag": "Linux加固",
+        "count": 1
+      },
+      {
         "tag": "LiteSpeed Cache for PrestaShop",
         "count": 1
       },
       {
         "tag": "Llama Cpp B11450",
-        "count": 1
-      },
-      {
-        "tag": "LLM",
         "count": 1
       },
       {
@@ -430,15 +526,15 @@
         "count": 1
       },
       {
-        "tag": "MySQL",
-        "count": 1
-      },
-      {
         "tag": "Netis WF2409E",
         "count": 1
       },
       {
         "tag": "Nextjs",
+        "count": 1
+      },
+      {
+        "tag": "Nginx加固",
         "count": 1
       },
       {
@@ -455,6 +551,10 @@
       },
       {
         "tag": "Ntop N2n Supernode 3",
+        "count": 1
+      },
+      {
+        "tag": "OAuth",
         "count": 1
       },
       {
@@ -530,6 +630,10 @@
         "count": 1
       },
       {
+        "tag": "Redis",
+        "count": 1
+      },
+      {
         "tag": "SEPPMAIL Secure E-Mail Gateway",
         "count": 1
       },
@@ -574,11 +678,19 @@
         "count": 1
       },
       {
+        "tag": "SOP",
+        "count": 1
+      },
+      {
         "tag": "Sparkle",
         "count": 1
       },
       {
         "tag": "Sparkle 2 2 0",
+        "count": 1
+      },
+      {
+        "tag": "SSH",
         "count": 1
       },
       {
@@ -670,6 +782,10 @@
         "count": 1
       },
       {
+        "tag": "WAF绕过",
+        "count": 1
+      },
+      {
         "tag": "Weakness",
         "count": 1
       },
@@ -687,6 +803,10 @@
       },
       {
         "tag": "WeDevs WP ERP Erp",
+        "count": 1
+      },
+      {
+        "tag": "Windows加固",
         "count": 1
       },
       {
@@ -787,11 +907,27 @@
       },
       {
         "tag": "应急响应",
+        "count": 24
+      },
+      {
+        "tag": "漏洞原理",
         "count": 18
       },
       {
+        "tag": "检测运营",
+        "count": 15
+      },
+      {
+        "tag": "工具实战",
+        "count": 10
+      },
+      {
+        "tag": "AI安全",
+        "count": 4
+      },
+      {
         "tag": "渗透测试",
-        "count": 2
+        "count": 3
       },
       {
         "tag": "安全运维",
@@ -810,23 +946,11 @@
         "count": 1
       },
       {
-        "tag": "检测运营",
-        "count": 1
-      },
-      {
         "tag": "漏洞复现",
         "count": 1
       },
       {
-        "tag": "漏洞原理",
-        "count": 1
-      },
-      {
         "tag": "应用安全",
-        "count": 1
-      },
-      {
-        "tag": "AI安全",
         "count": 1
       },
       {
@@ -841,7 +965,7 @@
       },
       {
         "tag": "XSS",
-        "count": 42
+        "count": 43
       },
       {
         "tag": "RCE",
@@ -861,38 +985,38 @@
       },
       {
         "tag": "命令注入",
-        "count": 13
+        "count": 14
       },
       {
         "tag": "路径穿越",
         "count": 11
       },
       {
+        "tag": "Web安全",
+        "count": 8
+      },
+      {
         "tag": "权限治理",
         "count": 7
       },
       {
-        "tag": "Web安全",
+        "tag": "文件上传",
         "count": 7
       },
       {
-        "tag": "文件上传",
-        "count": 6
-      },
-      {
         "tag": "SSRF",
-        "count": 6
+        "count": 7
       },
       {
         "tag": "供应链",
-        "count": 5
-      },
-      {
-        "tag": "数据库安全",
-        "count": 5
+        "count": 6
       },
       {
         "tag": "SQL注入",
+        "count": 6
+      },
+      {
+        "tag": "数据库安全",
         "count": 5
       },
       {
@@ -902,6 +1026,18 @@
       {
         "tag": "信息泄露",
         "count": 2
+      },
+      {
+        "tag": "CSRF",
+        "count": 2
+      },
+      {
+        "tag": "XXE",
+        "count": 2
+      },
+      {
+        "tag": "反序列化",
+        "count": 1
       },
       {
         "tag": "基础设施",
@@ -924,15 +1060,7 @@
         "count": 1
       },
       {
-        "tag": "CSRF",
-        "count": 1
-      },
-      {
         "tag": "OWASP",
-        "count": 1
-      },
-      {
-        "tag": "XXE",
         "count": 1
       }
     ]
@@ -6698,6 +6826,222 @@
       "file": "content/posts/1010-cve-2026-132825-ruby2shell-regexp-memory.md"
     },
     {
+      "id": 1352,
+      "slug": "1352-ad-security",
+      "title": "Windows AD 安全（攻击与防御）",
+      "date": "2026-10-29",
+      "tags": [
+        "工具实战",
+        "AD域",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "| 组件 | 作用 |",
+      "words": 1688,
+      "readingMinutes": 6,
+      "file": "content/posts/1352-ad-security.md"
+    },
+    {
+      "id": 1354,
+      "slug": "1354-redis-hardening",
+      "title": "Redis 未授权访问与加固",
+      "date": "2026-10-29",
+      "tags": [
+        "检测运营",
+        "Redis",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Redis 自身的未授权访问是\"特性\"而非单一 CVE，以下手法均不依赖漏洞补丁，纯靠配置缺陷：",
+      "words": 1688,
+      "readingMinutes": 6,
+      "file": "content/posts/1354-redis-hardening.md"
+    },
+    {
+      "id": 1342,
+      "slug": "1342-log-analysis",
+      "title": "日志分析实战",
+      "date": "2026-10-28",
+      "tags": [
+        "检测运营",
+        "日志分析",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "实战中不要盲目翻日志，遵循三段式节奏（Guardian Digital 称为 Entity → Timeline → Audit）：",
+      "words": 1904,
+      "readingMinutes": 6,
+      "file": "content/posts/1342-log-analysis.md"
+    },
+    {
+      "id": 1353,
+      "slug": "1353-mysql-hardening",
+      "title": "MySQL 安全加固与常见攻击",
+      "date": "2026-10-28",
+      "tags": [
+        "检测运营",
+        "MySQL",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "| 攻击类型 | 原理 / 风险 | 典型后果 |",
+      "words": 1554,
+      "readingMinutes": 5,
+      "file": "content/posts/1353-mysql-hardening.md"
+    },
+    {
+      "id": 1335,
+      "slug": "1335-windows-hardening",
+      "title": "Windows 安全加固基线",
+      "date": "2026-10-27",
+      "tags": [
+        "检测运营",
+        "Windows加固",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "| 标准/工具 | 发布方 | 特点与适用 |",
+      "words": 1728,
+      "readingMinutes": 6,
+      "file": "content/posts/1335-windows-hardening.md"
+    },
+    {
+      "id": 1341,
+      "slug": "1341-memory-forensics",
+      "title": "内存取证（Volatility）",
+      "date": "2026-10-27",
+      "tags": [
+        "应急响应",
+        "内存取证",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "| 场景 | 工具 |",
+      "words": 1883,
+      "readingMinutes": 6,
+      "file": "content/posts/1341-memory-forensics.md"
+    },
+    {
+      "id": 1345,
+      "slug": "1345-ai-supply-chain",
+      "title": "AI 供应链安全与内容安全·对齐",
+      "date": "2026-10-26",
+      "tags": [
+        "AI安全",
+        "供应链",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "AI 模型供应链指构建一个 AI 系统所涉及的全部组件、依赖与过程：训练数据源、预训练权重、微调数据集、软件框架、硬件/固件、第三方 API/插件。每一环都是潜在攻击面——这与传统软件供应链类似，但多了模型权重、tokenizer、训练数据…",
+      "words": 2207,
+      "readingMinutes": 7,
+      "file": "content/posts/1345-ai-supply-chain.md"
+    },
+    {
+      "id": 1346,
+      "slug": "1346-model-extraction",
+      "title": "模型窃取与提取攻击（Model Extraction）及防护",
+      "date": "2026-10-26",
+      "tags": [
+        "AI安全",
+        "模型安全",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "模型提取/窃取攻击（Model Extraction / Model Stealing Attack, MEA） 指攻击者通过反复与目标模型交互（主要是查询 API 拿到预测结果），在不知道模型架构、参数、训练数据的前提下，复刻出一个功能近…",
+      "words": 2204,
+      "readingMinutes": 7,
+      "file": "content/posts/1346-model-extraction.md"
+    },
+    {
+      "id": 1334,
+      "slug": "1334-linux-hardening",
+      "title": "Linux 系统安全加固基线",
+      "date": "2026-10-24",
+      "tags": [
+        "检测运营",
+        "Linux加固",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "| 控制域 | 关键动作 |",
+      "words": 1282,
+      "readingMinutes": 4,
+      "file": "content/posts/1334-linux-hardening.md"
+    },
+    {
+      "id": 1344,
+      "slug": "1344-llm-owasp-top10",
+      "title": "LLM 应用安全威胁面（OWASP Top 10）",
+      "date": "2026-10-24",
+      "tags": [
+        "AI安全",
+        "LLM",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "| 编号 | 风险 | 一句话 |",
+      "words": 1126,
+      "readingMinutes": 4,
+      "file": "content/posts/1344-llm-owasp-top10.md"
+    },
+    {
+      "id": 1324,
+      "slug": "1324-waf-bypass",
+      "title": "防御与绕过",
+      "date": "2026-10-19",
+      "tags": [
+        "漏洞原理",
+        "WAF绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "1. 先判断过滤点（前端 JS 还是后端 WAF/代码）",
+      "words": 465,
+      "readingMinutes": 2,
+      "file": "content/posts/1324-waf-bypass.md"
+    },
+    {
+      "id": 1326,
+      "slug": "1326-recon-methodology",
+      "title": "信息收集方法论",
+      "date": "2026-10-19",
+      "tags": [
+        "工具实战",
+        "信息收集",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "",
+      "words": 371,
+      "readingMinutes": 1,
+      "file": "content/posts/1326-recon-methodology.md"
+    },
+    {
       "id": 1005,
       "slug": "1005-ctf-sql-injection-waf",
       "title": "CTF Web 入门：SQL 注入从零到绕过 WAF",
@@ -6783,6 +7127,654 @@
       "words": 545,
       "readingMinutes": 2,
       "file": "content/posts/1001-web-security-owasp.md"
+    },
+    {
+      "id": 1332,
+      "slug": "1332-vuln-research",
+      "title": "漏洞搜索",
+      "date": "2026-03-06",
+      "tags": [
+        "工具实战",
+        "漏洞挖掘",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "SearchSploit是一个用于漏洞利用和安全研究的命令行工具。它是Exploit Database（EDB）项目的一部分，提供了一个广泛的漏洞利用数据库，用于搜索和获取已知的漏洞利用代码和信息。",
+      "words": 723,
+      "readingMinutes": 2,
+      "file": "content/posts/1332-vuln-research.md"
+    },
+    {
+      "id": 1356,
+      "slug": "1356-http-https",
+      "title": "http以及https协议",
+      "date": "2026-01-16",
+      "tags": [
+        "漏洞原理",
+        "HTTP",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "超文本传输协议（英语：HyperText Transfer Protocol，缩写：HTTP）是一种用于分布式、协作式和超媒体信息系统的应用层HTTP是万维网的数据通信的基础。",
+      "words": 10533,
+      "readingMinutes": 35,
+      "file": "content/posts/1356-http-https.md"
+    },
+    {
+      "id": 1309,
+      "slug": "1309-sql-injection",
+      "title": "sql注入",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "SQL注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "攻击者插入恶意的sql语句，使得程序原本的sql语句产生歧义，从而使攻击者可以达到操纵数据库的目的。",
+      "words": 10923,
+      "readingMinutes": 36,
+      "file": "content/posts/1309-sql-injection.md"
+    },
+    {
+      "id": 1311,
+      "slug": "1311-ssrf",
+      "title": "ssrf漏洞",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "SSRF",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "SSRF（Server-Side Request Forgery:服务器端请求伪造）是一种由攻击者构造特殊形成的请求，并且由指定服务器端发起恶意请求的一个安全漏洞。 由于业务运行的服务器处于内外网边界，并且可通过利用当前的这台服务器，根据所…",
+      "words": 6507,
+      "readingMinutes": 22,
+      "file": "content/posts/1311-ssrf.md"
+    },
+    {
+      "id": 1312,
+      "slug": "1312-xxe",
+      "title": "xxe漏洞",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "XXE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "准备工作：",
+      "words": 4738,
+      "readingMinutes": 16,
+      "file": "content/posts/1312-xxe.md"
+    },
+    {
+      "id": 1313,
+      "slug": "1313-deserialization",
+      "title": "反序列化",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "反序列化",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "（反）序列化给我们传递对象提供了一种简单的方法。serialize()将一个对象转换成一个字符串，",
+      "words": 2631,
+      "readingMinutes": 9,
+      "file": "content/posts/1313-deserialization.md"
+    },
+    {
+      "id": 1314,
+      "slug": "1314-file-inclusion",
+      "title": "文件包含",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "文件包含",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "远程文件包含漏洞",
+      "words": 3714,
+      "readingMinutes": 12,
+      "file": "content/posts/1314-file-inclusion.md"
+    },
+    {
+      "id": 1315,
+      "slug": "1315-file-upload",
+      "title": "文件上传",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "文件上传",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "一般对于上传漏洞的概念定义如下：由于程序员在对用户文件上传功能实现代码没有严格限制用户上传的文件后缀以及文件类型或者处理缺陷，而导致的用户可以越过其本身权限向服务器上上传可执行的动态脚本文件。打个比方来说，如果你使用 windows 服务器…",
+      "words": 2669,
+      "readingMinutes": 9,
+      "file": "content/posts/1315-file-upload.md"
+    },
+    {
+      "id": 1316,
+      "slug": "1316-csrf",
+      "title": "csrf漏洞",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "CSRF",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "CSRF ，全称 Cross-site request forgery ，翻译过来就是跨站请求伪造（客户端），是指利用受害者尚未失效的身份认证信息（cookie 、会话等），诱骗其点击恶意链接或者访问包含攻击代码的页面，在受害人不知情的情况…",
+      "words": 1738,
+      "readingMinutes": 6,
+      "file": "content/posts/1316-csrf.md"
+    },
+    {
+      "id": 1317,
+      "slug": "1317-jwt",
+      "title": "jwt漏洞",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "JWT",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "在用户注册或登录后，我们想记录用户的登录状态，或者为用户创建身份认证的凭证。我们不再使用Session认证机制，而使用Json Web Token认证机制。",
+      "words": 2379,
+      "readingMinutes": 8,
+      "file": "content/posts/1317-jwt.md"
+    },
+    {
+      "id": 1318,
+      "slug": "1318-oauth",
+      "title": "oauto认证漏洞",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "OAuth",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "OAuth是一个关于授权（authorization）的开放网络标准，在全世界得到广泛应用，目前的版本是2.0版。",
+      "words": 5983,
+      "readingMinutes": 20,
+      "file": "content/posts/1318-oauth.md"
+    },
+    {
+      "id": 1319,
+      "slug": "1319-command-injection",
+      "title": "命令注入",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "命令注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "应用有时需要调用一些执行系统命令的函数，如PHP中的system、exec、shellexec、",
+      "words": 1829,
+      "readingMinutes": 6,
+      "file": "content/posts/1319-command-injection.md"
+    },
+    {
+      "id": 1320,
+      "slug": "1320-logic-flaws",
+      "title": "逻辑漏洞",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "业务逻辑",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "所有web应用程序都通过逻辑实现各种功能。每个阶段都会执行数目庞大的逻辑操作。",
+      "words": 2802,
+      "readingMinutes": 9,
+      "file": "content/posts/1320-logic-flaws.md"
+    },
+    {
+      "id": 1321,
+      "slug": "1321-same-origin-policy",
+      "title": "同源策略及相关漏洞",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "SOP",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "同源策略是指在Web浏览器中，允许某个网页脚本访问另一个网页的数据，但前提是这两个网页必须有相同的URI、主机名和端口号，一旦两个网站满足上述条件，这两个网站就被认定为具有相同来源。此策略可防止某个网页上的恶意脚本通过该页面的文档对象模型访…",
+      "words": 3526,
+      "readingMinutes": 12,
+      "file": "content/posts/1321-same-origin-policy.md"
+    },
+    {
+      "id": 1322,
+      "slug": "1322-api-security",
+      "title": "API接口测试",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "API安全",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "远程过程调用（英语：Remote Procedure Call，缩写为 RPC）是一个计算机通信协议。该协议允许运行于一台计算机的程序调用另一台计算机的子程序，而程序员无需额外地为这个交互作用编程。如果涉及的软件采用面向对象编程，那么远程过…",
+      "words": 4170,
+      "readingMinutes": 14,
+      "file": "content/posts/1322-api-security.md"
+    },
+    {
+      "id": 1323,
+      "slug": "1323-common-vulnerabilities",
+      "title": "通用漏洞",
+      "date": "2026-01-12",
+      "tags": [
+        "漏洞原理",
+        "Web安全",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "在过去的漏洞原理的课程中，我们所传递的知识体系简单可以说成是burp启动，然后有指纹与无指纹两类。",
+      "words": 6002,
+      "readingMinutes": 20,
+      "file": "content/posts/1323-common-vulnerabilities.md"
+    },
+    {
+      "id": 1330,
+      "slug": "1330-ad-domain-security",
+      "title": "ad域渗透",
+      "date": "2026-01-12",
+      "tags": [
+        "工具实战",
+        "AD域",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Active Directory通过维护一个集中式数据库来实现集中管理，该数据库存储了有关用户、计算机、策略、权限等的所有信息。例如，IT 团队可以连接到该数据库并为新来的同事创建新用户，并为他们分配权限，只允许他们读取其部门特定服务器的指…",
+      "words": 7033,
+      "readingMinutes": 23,
+      "file": "content/posts/1330-ad-domain-security.md"
+    },
+    {
+      "id": 1331,
+      "slug": "1331-recon",
+      "title": "信息侦查",
+      "date": "2026-01-12",
+      "tags": [
+        "工具实战",
+        "信息收集",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "好的红队在于前期的信息侦查，区别与普通的渗透测试信息收集一样，侦查在于对信息的提炼，提取出来有价值的东西，例如在野漏洞，以及特殊时间前后目标所在的网站有所变化。快速，隐蔽，准确三大特点都需要满足。对于工具要及时更新以及扩大及丰富自己的漏洞库…",
+      "words": 950,
+      "readingMinutes": 3,
+      "file": "content/posts/1331-recon.md"
+    },
+    {
+      "id": 1333,
+      "slug": "1333-social-engineering",
+      "title": "社会工程",
+      "date": "2026-01-12",
+      "tags": [
+        "工具实战",
+        "社会工程",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "社会工程学（Social Engineering）是一种通过对受害者心理弱点、本能反应、好奇心、信任、贪婪等心理陷阱进行诸如欺骗、伤害等危害手段。 社会工程学攻击在近年来的一些网络入侵事件中起到了很大的作用，对企业信息安全有很大的威胁性。",
+      "words": 1440,
+      "readingMinutes": 5,
+      "file": "content/posts/1333-social-engineering.md"
+    },
+    {
+      "id": 1336,
+      "slug": "1336-nginx-hardening",
+      "title": "web服务安全加固（Nginx中间件加固）",
+      "date": "2026-01-12",
+      "tags": [
+        "检测运营",
+        "Nginx加固",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Nginx'是一款轻量级的web服务器，具有占内存小，并发能力强等特点",
+      "words": 409,
+      "readingMinutes": 1,
+      "file": "content/posts/1336-nginx-hardening.md"
+    },
+    {
+      "id": 1347,
+      "slug": "1347-cloud-security",
+      "title": "AWSAzureGCP云平台安全配置加固与常见攻击手法剖析",
+      "date": "2026-01-11",
+      "tags": [
+        "检测运营",
+        "云安全",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "以下是AWS、Azure和GCP在关键安全领域的核心服务对照，它们是构建安全防线的基础：",
+      "words": 1075,
+      "readingMinutes": 4,
+      "file": "content/posts/1347-cloud-security.md"
+    },
+    {
+      "id": 1325,
+      "slug": "1325-web-pentest-workflow",
+      "title": "Web渗透测试标准流程",
+      "date": "2026-01-10",
+      "tags": [
+        "工具实战",
+        "渗透测试",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "为了使你更清晰地了解每个阶段该做什么，下表汇总了各阶段的关键目标和常用工具：",
+      "words": 798,
+      "readingMinutes": 3,
+      "file": "content/posts/1325-web-pentest-workflow.md"
+    },
+    {
+      "id": 1328,
+      "slug": "1328-internal-network-pentest",
+      "title": "内部网络渗透测试流程",
+      "date": "2026-01-10",
+      "tags": [
+        "工具实战",
+        "内网安全",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "| 阶段                      | 核心目标与任务                                               | 关键工具与技术                             …",
+      "words": 878,
+      "readingMinutes": 3,
+      "file": "content/posts/1328-internal-network-pentest.md"
+    },
+    {
+      "id": 1339,
+      "slug": "1339-ir-checklist",
+      "title": "应急响应检查清单",
+      "date": "2026-01-10",
+      "tags": [
+        "应急响应",
+        "应急响应",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "根据上述流程，将以下检查项整理成可勾选的清单，用于指导实战。",
+      "words": 1108,
+      "readingMinutes": 4,
+      "file": "content/posts/1339-ir-checklist.md"
+    },
+    {
+      "id": 1355,
+      "slug": "1355-network-security",
+      "title": "Network Security",
+      "date": "2026-01-10",
+      "tags": [
+        "工具实战",
+        "网络安全",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "网络安全始于对协议栈的理解与防护。根据OSI参考模型，各层协议均面临不同威胁。",
+      "words": 1307,
+      "readingMinutes": 4,
+      "file": "content/posts/1355-network-security.md"
+    },
+    {
+      "id": 1327,
+      "slug": "1327-red-blue-automation",
+      "title": "红蓝自动化",
+      "date": "2025-06-06",
+      "tags": [
+        "工具实战",
+        "自动化",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "https://github.com/guchangan1/Al1-Defense-Tool",
+      "words": 681,
+      "readingMinutes": 2,
+      "file": "content/posts/1327-red-blue-automation.md"
+    },
+    {
+      "id": 1340,
+      "slug": "1340-cryptomining-response",
+      "title": "挖矿处置",
+      "date": "2025-05-23",
+      "tags": [
+        "应急响应",
+        "挖矿",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "0x01 恶意域名",
+      "words": 182,
+      "readingMinutes": 1,
+      "file": "content/posts/1340-cryptomining-response.md"
+    },
+    {
+      "id": 1348,
+      "slug": "1348-linux-insecure-services",
+      "title": "Linux系统不安全服务排查",
+      "date": "2025-04-18",
+      "tags": [
+        "检测运营",
+        "Linux安全",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "系统服务实在后台运行，我们需要对后台运行的服务进行排查。",
+      "words": 227,
+      "readingMinutes": 1,
+      "file": "content/posts/1348-linux-insecure-services.md"
+    },
+    {
+      "id": 1337,
+      "slug": "1337-apache-hardening",
+      "title": "web服务安全加固（apache中间件加固）",
+      "date": "2025-04-16",
+      "tags": [
+        "检测运营",
+        "Apache加固",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "对于使用Apache中间件的网站，Ubuntu和Debian系统可以通过修改/etc/apache2目录下的apache2.conf配置文件",
+      "words": 615,
+      "readingMinutes": 2,
+      "file": "content/posts/1337-apache-hardening.md"
+    },
+    {
+      "id": 1338,
+      "slug": "1338-incident-response",
+      "title": "应急响应",
+      "date": "2025-04-16",
+      "tags": [
+        "应急响应",
+        "应急响应",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "A1 保护现场",
+      "words": 1747,
+      "readingMinutes": 6,
+      "file": "content/posts/1338-incident-response.md"
+    },
+    {
+      "id": 1349,
+      "slug": "1349-suid-sgid-audit",
+      "title": "SUIDSGID文件权限排查",
+      "date": "2025-04-16",
+      "tags": [
+        "检测运营",
+        "Linux安全",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "从权限划分来讲，Linux主要分为管理员和普通用户两种。",
+      "words": 404,
+      "readingMinutes": 1,
+      "file": "content/posts/1349-suid-sgid-audit.md"
+    },
+    {
+      "id": 1350,
+      "slug": "1350-host-security",
+      "title": "主机安全",
+      "date": "2025-04-16",
+      "tags": [
+        "检测运营",
+        "主机安全",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "OSSEC是一款开源的多平台的入侵检测系统，可以运行于Windows, Linux, OpenBSD/FreeBSD, 以及 MacOS等操作系统中。包括了日志分析，全面检测，root-kit检测。作为一款HIDS，OSSEC应该被安装 在…",
+      "words": 3061,
+      "readingMinutes": 10,
+      "file": "content/posts/1350-host-security.md"
+    },
+    {
+      "id": 1351,
+      "slug": "1351-ssh-hardening",
+      "title": "远程连接安全配置（ssh）",
+      "date": "2025-04-16",
+      "tags": [
+        "检测运营",
+        "SSH",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "常规的远程连接传输，比如ftp，telnet，都是通过明文传输，容易受到中间人攻击",
+      "words": 421,
+      "readingMinutes": 1,
+      "file": "content/posts/1351-ssh-hardening.md"
+    },
+    {
+      "id": 1329,
+      "slug": "1329-reverse-traceback",
+      "title": "反向溯源",
+      "date": "2024-02-26",
+      "tags": [
+        "检测运营",
+        "溯源",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "在尝试进行溯源反制的时候，我们需要明确一点：此时的蓝队是被动的。",
+      "words": 10639,
+      "readingMinutes": 35,
+      "file": "content/posts/1329-reverse-traceback.md"
+    },
+    {
+      "id": 1310,
+      "slug": "1310-xss",
+      "title": "xss攻击",
+      "date": "2023-10-08",
+      "tags": [
+        "漏洞原理",
+        "XSS",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "跨站脚本攻击",
+      "words": 726,
+      "readingMinutes": 2,
+      "file": "content/posts/1310-xss.md"
+    },
+    {
+      "id": 1343,
+      "slug": "1343-hfish-honeypot",
+      "title": "hfish蜜罐搭建",
+      "date": "2023-09-02",
+      "tags": [
+        "检测运营",
+        "蜜罐",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "docker环境准备",
+      "words": 267,
+      "readingMinutes": 1,
+      "file": "content/posts/1343-hfish-honeypot.md"
     }
   ]
 }
