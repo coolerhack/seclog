@@ -60,6 +60,61 @@
       <category>2026</category>
     </item>
     <item>
+      <title>CVE-2026-133555（db_connection）：伪造 Stream 结构触发 Elixir 数据库驱动 RCE 的资产盘点与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1367-cve-2026-133555-elixir-dbconnection-deserialization</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1367-cve-2026-133555-elixir-dbconnection-deserialization</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026 年 11 月下旬，Elixir 生态广泛使用的数据库连接库 dbconnection 披露了一个不安全反射漏洞，编号 CVE-2026-133555，CVSS v4.0 评分 8.9。这条漏洞因为出现在 Hex.pm 包仓库失陷事…</description>
+      <category>CVE分析</category>
+      <category>Elixir</category>
+      <category>反序列化RCE</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-138085（ThingsBoard）：报表下载接口的 userId 越权访问与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1368-cve-2026-138085-thingsboard-report-auth-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1368-cve-2026-138085-thingsboard-report-auth-bypass</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026 年 11 月 28 日，IoT 平台 ThingsBoard 披露了一个授权绕过漏洞，编号 CVE-2026-138085，CVSS 3.1 评分 6.3。问题出在报表服务的 downloadTestReport 接口：userI…</description>
+      <category>CVE分析</category>
+      <category>ThingsBoard</category>
+      <category>越权访问</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-138331（Gopeed）：Web 代理端点 X-Target-Uri 服务端请求伪造的识别与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1369-cve-2026-138331-gopeed-proxy-ssrf</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1369-cve-2026-138331-gopeed-proxy-ssrf</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026 年 11 月 29 日，开源下载器 Gopeed 披露了一个服务端请求伪造（SSRF）漏洞，编号 CVE-2026-138331，CVSS 3.1 评分 7.3。问题出在 Web Proxy 端点的 DoProxy 函数：X-Ta…</description>
+      <category>CVE分析</category>
+      <category>Gopeed</category>
+      <category>SSRF</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>Linux auth.log 与 systemd journal 的入侵痕迹排查：从失败登录到提权落地</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1370-linux-authlog-journald-intrusion-tracing</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1370-linux-authlog-journald-intrusion-tracing</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>主机被入侵后，最容易被忽略也最不该忽略的证据往往就在 auth.log 和 systemd journal 里：SSH 爆破的失败记录、新用户创建、sudo 提权、异常会话、服务被改动——这些动作几乎都会在认证日志里留下痕迹。本文给出一套照…</description>
+      <category>检测运营</category>
+      <category>日志分析</category>
+      <category>Linux</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>Sigma 规则编写入门：从一条检测需求到可用规则</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1371-sigma-rule-writing-intro</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1371-sigma-rule-writing-intro</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>SIEM 里最值钱的不是工具有多贵，而是“把一条检测想法变成稳定告警”的能力。Sigma 是跨平台检测规则的通用格式：同一份规则，能转换成 Splunk、Elasticsearch、Sentinel、Suricata 等多种查询。本文走一条…</description>
+      <category>检测运营</category>
+      <category>检测工程</category>
+      <category>Sigma</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-134401：Chrome Variations 输入验证不当导致沙箱逃逸的版本核对与暴露收敛</title>
       <link>https://coolerhack.github.io/seclog/#/post/1357-cve-2026-134401-chrome-variations-sandbox-escape</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1357-cve-2026-134401-chrome-variations-sandbox-escape</guid>
@@ -168,62 +223,5 @@
       <category>SurrealDB</category>
       <category>提权</category>
       <category>2026</category>
-    </item>
-    <item>
-      <title>告警降噪一：告警指纹化与去重的实现思路</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1306-alert-dedup-fingerprint</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1306-alert-dedup-fingerprint</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>SOC 每天收到上万条告警，其中 90% 以上是同一件事的重复——同一台机器被同一个扫描器扫了 500 次，产生 500 条告警。告警降噪的第一步是把&quot;重复&quot;合并成&quot;一件事&quot;，这靠的是告警指纹（fingerprint）。本文讲清楚指纹怎么设…</description>
-      <category>检测运营</category>
-      <category>告警降噪</category>
-      <category>Sigma</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>SQL 注入全解一：报错注入与布尔盲注的判定流程</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1307-sqli-blind-injection</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1307-sqli-blind-injection</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>报错注入和布尔盲注是 SQL 注入里最基础也最容易判断错的两类。很多人一上来就 sqlmap 一把梭，结果连&quot;有没有注入&quot;都没搞清楚。本文讲判定流程——怎么从页面响应里一步步确认注入类型，再决定用什么手法。</description>
-      <category>漏洞原理</category>
-      <category>SQL注入</category>
-      <category>MySQL</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>Prompt 注入全解一：直接注入与指令覆盖</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1308-prompt-injection-direct</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1308-prompt-injection-direct</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Prompt 注入是 LLM 应用的头号风险（OWASP LLM Top 10 排第一）。它的本质很简单：模型的指令和用户输入在同一个上下文里，模型分不清谁是&quot;老板&quot;。本文讲直接注入与指令覆盖的原理、可复现的靶场、以及真正有效的防护思路。</description>
-      <category>AI安全</category>
-      <category>Prompt注入</category>
-      <category>LLM</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-123903：vCenter 目录服务认证绕过的版本核对与管理面收敛</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1021-cve-2026-123903-vcenter-vmdir-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1021-cve-2026-123903-vcenter-vmdir-auth-bypass</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026 年 11 月 24 日，Broadcom 发布 VMSA-2026-0011，修复了 vCenter Server 中一个 CVSS 9.8 的认证绕过漏洞 CVE-2026-123903。它位于 VMware Directory…</description>
-      <category>CVE分析</category>
-      <category>云基础设施</category>
-      <category>虚拟化</category>
-      <category>身份认证</category>
-      <category>应急响应</category>
-    </item>
-    <item>
-      <title>CVE-2026-129243：GeoServer 服务名前缀绕过 ACL 的版本核对与配置自查</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1022-cve-2026-129243-geoserver-service-acl-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1022-cve-2026-129243-geoserver-service-acl-bypass</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026 年 11 月 23 日，GeoServer 官方发布五个安全通告，修复一条由匿名 WFS 请求通向远程代码执行的漏洞链。CVE-2026-129243 是其中承上启下的一环：它让匿名用户绕过服务级安全规则，创建本应只有管理员能创建…</description>
-      <category>CVE分析</category>
-      <category>Web安全</category>
-      <category>中间件</category>
-      <category>地理信息</category>
-      <category>权限治理</category>
     </item>
 </channel></rss>

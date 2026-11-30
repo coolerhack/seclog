@@ -59,3 +59,15 @@
 - 构建后 manifest 共 366 篇，tagGroups 含 CVE分析 / 检测运营；冒烟测试 36 通过 / 0 失败（脚本断言动态扩展至 36 项，非提示词中的 29）。
 - 已提交 151dfca，GitHub 与 Gitee 双远程均推送成功，三处 HEAD 一致，工作区干净。
 - 去重台账已更新，下次从 id 1367 开始。
+
+## 2026-12-01（当日再次触发）
+- 同日防重命中：去重台账 `.workbuddy-ai/memory/automations/daily-cve-articles.md` 已存在 `## 2026-12-01` 记录（id 1362–1366，3 CVE + 2 栏目）。
+- 按任务规则「同日防重」直接跳过，未检索情报、未新增文章、未改 backlog、未构建、未提交推送。
+- 仓库 HEAD 为 1aa6ef8，工作区干净；manifest 共 366 篇、最大 id 1366、tagGroups 存在；台账记录的最大 id 为 1366。
+
+## 2026-12-01（当日再次触发·内容去重后增稿）
+- 按本次任务规则不按日期跳过，仅做内容去重（3 CVE + 2 选题均与 manifest 293 个历史 CVE 及台账无重复）。
+- 新增 id 1367–1371：3 篇 CVE（CVE-2026-133555 Elixir db_connection RCE / CVE-2026-138085 ThingsBoard 越权 / CVE-2026-138331 Gopeed SSRF，覆盖运行时库、IoT 平台、Go 工具三个技术栈）+ 2 篇周二检测运营栏目（Linux auth.log/journald 排查、Sigma 规则编写入门）。
+- 情报经 GitHub Advisory/仓库提交、NVD、VulDB、GitHub issue/PR、Corgea Research、VulnCheck 交叉验证；全部防御导向，含自查命令/检测规则/修复，无武器化 EXP。
+- 构建后 manifest 共 371 篇，tagGroups 内容类型含 CVE分析/检测运营；冒烟测试 36 通过 / 0 失败。
+- backlog 两条检测运营选题已标记 - [x]；去重台账已更新，下次从 id 1372 开始。

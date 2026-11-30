@@ -48,13 +48,13 @@
 
 - [x] Nginx 访问日志分析：从海量请求里揪出扫描与爆破 | 日志分析,Nginx,grep
 - [x] Windows Event ID 溯源：4624/4688/4697 实战解读 | 日志分析,Windows,EventID
-- [ ] Linux auth.log 与 systemd journal 的入侵痕迹排查 | 日志分析,Linux,auth.log
+- [x] Linux auth.log 与 systemd journal 的入侵痕迹排查 | 日志分析,Linux,auth.log
 - [ ] 云上日志分析：AWS CloudTrail 与 Azure Activity Log | 日志分析,云安全,CloudTrail
 - [x] 告警降噪一：告警指纹化与去重的实现思路 | 告警降噪,去重,SOC
 - [ ] 告警降噪二：告警聚合与攻击链合并 | 告警降噪,聚合,SOC
 - [ ] 告警降噪三：风险打分模型（资产×漏洞×暴露面×情报） | 告警降噪,风险打分,SOC
 - [ ] 告警降噪四：抑制规则与误报白名单的落地 | 告警降噪,误报,SOC
-- [ ] Sigma 规则编写入门：从一条检测需求到可用规则 | Sigma,检测工程,SIEM
+- [x] Sigma 规则编写入门：从一条检测需求到可用规则 | Sigma,检测工程,SIEM
 - [ ] Suricata 规则实战：写一条完整的 CVE 检测规则 | Suricata,IDS,检测工程
 - [ ] YARA 规则在恶意样本识别中的应用 | YARA,恶意样本,检测工程
 - [ ] ATT&CK 战术映射：把告警翻译成攻击链 | ATT&CK,威胁狩猎,检测工程

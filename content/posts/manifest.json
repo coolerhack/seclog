@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T18:21:07.696Z",
-  "count": 366,
+  "generatedAt": "2026-11-30T18:36:54.015Z",
+  "count": 371,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 336
+        "count": 341
       }
     ],
     "其它": [
@@ -26,6 +26,10 @@
         "count": 5
       },
       {
+        "tag": "日志分析",
+        "count": 4
+      },
+      {
         "tag": "Gammu",
         "count": 4
       },
@@ -39,10 +43,6 @@
       },
       {
         "tag": "路径遍历组件",
-        "count": 3
-      },
-      {
-        "tag": "日志分析",
         "count": 3
       },
       {
@@ -72,6 +72,10 @@
       {
         "tag": "Tenda RX3",
         "count": 3
+      },
+      {
+        "tag": "反序列化RCE",
+        "count": 2
       },
       {
         "tag": "信息收集",
@@ -130,6 +134,10 @@
         "count": 2
       },
       {
+        "tag": "Sigma",
+        "count": 2
+      },
+      {
         "tag": "Smart Slider 3",
         "count": 2
       },
@@ -146,11 +154,11 @@
         "count": 2
       },
       {
-        "tag": "反序列化RCE",
+        "tag": "告警降噪",
         "count": 1
       },
       {
-        "tag": "告警降噪",
+        "tag": "检测工程",
         "count": 1
       },
       {
@@ -354,6 +362,10 @@
         "count": 1
       },
       {
+        "tag": "Elixir",
+        "count": 1
+      },
+      {
         "tag": "Ep Etherpad Lite",
         "count": 1
       },
@@ -423,6 +435,10 @@
       },
       {
         "tag": "Google Cloud Vertex AI",
+        "count": 1
+      },
+      {
+        "tag": "Gopeed",
         "count": 1
       },
       {
@@ -694,10 +710,6 @@
         "count": 1
       },
       {
-        "tag": "Sigma",
-        "count": 1
-      },
-      {
         "tag": "Signalk Server",
         "count": 1
       },
@@ -775,6 +787,10 @@
       },
       {
         "tag": "theMarketer",
+        "count": 1
+      },
+      {
+        "tag": "ThingsBoard",
         "count": 1
       },
       {
@@ -884,6 +900,10 @@
         "count": 2
       },
       {
+        "tag": "Linux",
+        "count": 2
+      },
+      {
         "tag": "地理信息",
         "count": 1
       },
@@ -928,10 +948,6 @@
         "count": 1
       },
       {
-        "tag": "Linux",
-        "count": 1
-      },
-      {
         "tag": "NAS",
         "count": 1
       },
@@ -947,7 +963,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 306
+        "count": 309
       },
       {
         "tag": "应急响应",
@@ -959,7 +975,7 @@
       },
       {
         "tag": "检测运营",
-        "count": 17
+        "count": 19
       },
       {
         "tag": "工具实战",
@@ -1025,7 +1041,7 @@
       },
       {
         "tag": "越权访问",
-        "count": 23
+        "count": 24
       },
       {
         "tag": "命令注入",
@@ -1040,6 +1056,10 @@
         "count": 8
       },
       {
+        "tag": "SSRF",
+        "count": 8
+      },
+      {
         "tag": "Web安全",
         "count": 8
       },
@@ -1049,10 +1069,6 @@
       },
       {
         "tag": "文件上传",
-        "count": 7
-      },
-      {
-        "tag": "SSRF",
         "count": 7
       },
       {
@@ -1204,6 +1220,101 @@
       "words": 1638,
       "readingMinutes": 5,
       "file": "content/posts/1366-windows-event-id-4624-4688-4697-tracing.md"
+    },
+    {
+      "id": 1367,
+      "slug": "1367-cve-2026-133555-elixir-dbconnection-deserialization",
+      "title": "CVE-2026-133555（db_connection）：伪造 Stream 结构触发 Elixir 数据库驱动 RCE 的资产盘点与加固",
+      "date": "2026-12-01",
+      "tags": [
+        "CVE分析",
+        "Elixir",
+        "反序列化RCE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月下旬，Elixir 生态广泛使用的数据库连接库 dbconnection 披露了一个不安全反射漏洞，编号 CVE-2026-133555，CVSS v4.0 评分 8.9。这条漏洞因为出现在 Hex.pm 包仓库失陷事…",
+      "words": 2059,
+      "readingMinutes": 7,
+      "file": "content/posts/1367-cve-2026-133555-elixir-dbconnection-deserialization.md"
+    },
+    {
+      "id": 1368,
+      "slug": "1368-cve-2026-138085-thingsboard-report-auth-bypass",
+      "title": "CVE-2026-138085（ThingsBoard）：报表下载接口的 userId 越权访问与加固",
+      "date": "2026-12-01",
+      "tags": [
+        "CVE分析",
+        "ThingsBoard",
+        "越权访问",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 28 日，IoT 平台 ThingsBoard 披露了一个授权绕过漏洞，编号 CVE-2026-138085，CVSS 3.1 评分 6.3。问题出在报表服务的 downloadTestReport 接口：userI…",
+      "words": 1637,
+      "readingMinutes": 5,
+      "file": "content/posts/1368-cve-2026-138085-thingsboard-report-auth-bypass.md"
+    },
+    {
+      "id": 1369,
+      "slug": "1369-cve-2026-138331-gopeed-proxy-ssrf",
+      "title": "CVE-2026-138331（Gopeed）：Web 代理端点 X-Target-Uri 服务端请求伪造的识别与加固",
+      "date": "2026-12-01",
+      "tags": [
+        "CVE分析",
+        "Gopeed",
+        "SSRF",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 29 日，开源下载器 Gopeed 披露了一个服务端请求伪造（SSRF）漏洞，编号 CVE-2026-138331，CVSS 3.1 评分 7.3。问题出在 Web Proxy 端点的 DoProxy 函数：X-Ta…",
+      "words": 1674,
+      "readingMinutes": 6,
+      "file": "content/posts/1369-cve-2026-138331-gopeed-proxy-ssrf.md"
+    },
+    {
+      "id": 1370,
+      "slug": "1370-linux-authlog-journald-intrusion-tracing",
+      "title": "Linux auth.log 与 systemd journal 的入侵痕迹排查：从失败登录到提权落地",
+      "date": "2026-12-01",
+      "tags": [
+        "检测运营",
+        "日志分析",
+        "Linux",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "主机被入侵后，最容易被忽略也最不该忽略的证据往往就在 auth.log 和 systemd journal 里：SSH 爆破的失败记录、新用户创建、sudo 提权、异常会话、服务被改动——这些动作几乎都会在认证日志里留下痕迹。本文给出一套照…",
+      "words": 1843,
+      "readingMinutes": 6,
+      "file": "content/posts/1370-linux-authlog-journald-intrusion-tracing.md"
+    },
+    {
+      "id": 1371,
+      "slug": "1371-sigma-rule-writing-intro",
+      "title": "Sigma 规则编写入门：从一条检测需求到可用规则",
+      "date": "2026-12-01",
+      "tags": [
+        "检测运营",
+        "检测工程",
+        "Sigma",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "SIEM 里最值钱的不是工具有多贵，而是“把一条检测想法变成稳定告警”的能力。Sigma 是跨平台检测规则的通用格式：同一份规则，能转换成 Splunk、Elasticsearch、Sentinel、Suricata 等多种查询。本文走一条…",
+      "words": 1606,
+      "readingMinutes": 5,
+      "file": "content/posts/1371-sigma-rule-writing-intro.md"
     },
     {
       "id": 1357,
