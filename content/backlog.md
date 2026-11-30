@@ -46,8 +46,8 @@
 
 ## ② 检测与运营（标签：检测运营）
 
-- [ ] Nginx 访问日志分析：从海量请求里揪出扫描与爆破 | 日志分析,Nginx,grep
-- [ ] Windows Event ID 溯源：4624/4688/4697 实战解读 | 日志分析,Windows,EventID
+- [x] Nginx 访问日志分析：从海量请求里揪出扫描与爆破 | 日志分析,Nginx,grep
+- [x] Windows Event ID 溯源：4624/4688/4697 实战解读 | 日志分析,Windows,EventID
 - [ ] Linux auth.log 与 systemd journal 的入侵痕迹排查 | 日志分析,Linux,auth.log
 - [ ] 云上日志分析：AWS CloudTrail 与 Azure Activity Log | 日志分析,云安全,CloudTrail
 - [x] 告警降噪一：告警指纹化与去重的实现思路 | 告警降噪,去重,SOC

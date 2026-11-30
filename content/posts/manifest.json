@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T10:09:27.241Z",
-  "count": 361,
+  "generatedAt": "2026-11-30T18:21:07.696Z",
+  "count": 366,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 331
+        "count": 336
       }
     ],
     "其它": [
@@ -39,6 +39,10 @@
       },
       {
         "tag": "路径遍历组件",
+        "count": 3
+      },
+      {
+        "tag": "日志分析",
         "count": 3
       },
       {
@@ -142,6 +146,10 @@
         "count": 2
       },
       {
+        "tag": "反序列化RCE",
+        "count": 1
+      },
+      {
         "tag": "告警降噪",
         "count": 1
       },
@@ -162,15 +170,15 @@
         "count": 1
       },
       {
+        "tag": "内核堆溢出",
+        "count": 1
+      },
+      {
         "tag": "内网安全",
         "count": 1
       },
       {
         "tag": "权限提升",
-        "count": 1
-      },
-      {
-        "tag": "日志分析",
         "count": 1
       },
       {
@@ -283,6 +291,10 @@
       },
       {
         "tag": "Camunda 8 8 0",
+        "count": 1
+      },
+      {
+        "tag": "CHGNet",
         "count": 1
       },
       {
@@ -482,6 +494,10 @@
         "count": 1
       },
       {
+        "tag": "Linux Kernel",
+        "count": 1
+      },
+      {
         "tag": "Linux PAM",
         "count": 1
       },
@@ -554,6 +570,10 @@
         "count": 1
       },
       {
+        "tag": "Nginx",
+        "count": 1
+      },
+      {
         "tag": "Nginx加固",
         "count": 1
       },
@@ -619,6 +639,10 @@
       },
       {
         "tag": "PrestaShop phsuperpack",
+        "count": 1
+      },
+      {
+        "tag": "Privasys Enclave OS Mini",
         "count": 1
       },
       {
@@ -852,11 +876,11 @@
         "count": 3
       },
       {
-        "tag": "DevOps安全",
-        "count": 2
+        "tag": "Windows",
+        "count": 3
       },
       {
-        "tag": "Windows",
+        "tag": "DevOps安全",
         "count": 2
       },
       {
@@ -923,7 +947,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 303
+        "count": 306
       },
       {
         "tag": "应急响应",
@@ -935,7 +959,7 @@
       },
       {
         "tag": "检测运营",
-        "count": 15
+        "count": 17
       },
       {
         "tag": "工具实战",
@@ -997,7 +1021,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 27
+        "count": 28
       },
       {
         "tag": "越权访问",
@@ -1086,6 +1110,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1362,
+      "slug": "1362-cve-2026-99362-nfs2root-nfsd-heap-overflow",
+      "title": "CVE-2026-99362（NFS2ROOT）：内核 nfsd 预认证堆溢出的资产盘点与暴露收敛",
+      "date": "2026-12-01",
+      "tags": [
+        "CVE分析",
+        "Linux Kernel",
+        "内核堆溢出",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月，Linux 内核 NFS 服务端组件 nfsd 的一个预认证堆越界写入漏洞被广泛披露，编号 CVE-2026-99362，代号 NFS2ROOT。它的危险之处在于：只要主机运行 NFS 服务、启用 NFSv4.1/4…",
+      "words": 1876,
+      "readingMinutes": 6,
+      "file": "content/posts/1362-cve-2026-99362-nfs2root-nfsd-heap-overflow.md"
+    },
+    {
+      "id": 1363,
+      "slug": "1363-cve-2026-137018-enclave-os-mini-jwt-bypass",
+      "title": "CVE-2026-137018：Enclave OS Mini 未验签 JWT 导致密钥导出巨洞的排查与加固",
+      "date": "2026-12-01",
+      "tags": [
+        "CVE分析",
+        "Privasys Enclave OS Mini",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "机密计算的目标是“即使宿主不可信，密钥也不该被拿走”。CVE-2026-137018 恰恰打在这个前提上：Privasys Enclave OS Mini 在非 wasm 构建中，OIDC 令牌的载荷被解析了，但签名没有验证；iss、aud…",
+      "words": 1716,
+      "readingMinutes": 6,
+      "file": "content/posts/1363-cve-2026-137018-enclave-os-mini-jwt-bypass.md"
+    },
+    {
+      "id": 1364,
+      "slug": "1364-cve-2026-138444-chgnet-insecure-deserialization",
+      "title": "CVE-2026-138444：CHGNet 模型加载反序列化 RCE 的依赖排查与安全加载改造",
+      "date": "2026-12-01",
+      "tags": [
+        "CVE分析",
+        "CHGNet",
+        "反序列化RCE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "在机器学习工程里，checkpoint 常被当成“数据”。但只要加载路径落到 pickle 系列反序列化上，模型文件就是可执行输入。CVE-2026-138444 就是一个典型例子：CHGNet 0.4.2 及更早版本的 CHGNet.fr…",
+      "words": 1568,
+      "readingMinutes": 5,
+      "file": "content/posts/1364-cve-2026-138444-chgnet-insecure-deserialization.md"
+    },
+    {
+      "id": 1365,
+      "slug": "1365-nginx-access-log-scan-bruteforce-analysis",
+      "title": "Nginx 访问日志分析：从海量请求里揪出扫描与爆破",
+      "date": "2026-12-01",
+      "tags": [
+        "检测运营",
+        "日志分析",
+        "Nginx",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "“日志都在，但看不过来”是很多站点的真实状态。扫描与爆破并不神秘：它们在访问日志里留下的痕迹很固定——高频单一来源、异常路径集合、 Apriori 不存在的 User-Agent、特定状态码组合与时间聚集。本文给出一套从原始 access.…",
+      "words": 1881,
+      "readingMinutes": 6,
+      "file": "content/posts/1365-nginx-access-log-scan-bruteforce-analysis.md"
+    },
+    {
+      "id": 1366,
+      "slug": "1366-windows-event-id-4624-4688-4697-tracing",
+      "title": "Windows Event ID 溯源：4624/4688/4697 实战解读",
+      "date": "2026-12-01",
+      "tags": [
+        "检测运营",
+        "日志分析",
+        "Windows",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Windows 安全日志里，4624、4688、4697 分别回答三个问题：谁登进来了、进来后跑了什么、有没有留下持久化服务。单独看任何一条都容易误判；把三者按时间线拼起来，才是可用的攻击链证据。本文给出从审计策略开启、字段解读、Power…",
+      "words": 1638,
+      "readingMinutes": 5,
+      "file": "content/posts/1366-windows-event-id-4624-4688-4697-tracing.md"
+    },
     {
       "id": 1357,
       "slug": "1357-cve-2026-134401-chrome-variations-sandbox-escape",
