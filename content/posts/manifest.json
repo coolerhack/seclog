@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T08:27:06.457Z",
-  "count": 356,
+  "generatedAt": "2026-11-30T10:09:27.241Z",
+  "count": 361,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 326
+        "count": 331
       }
     ],
     "其它": [
@@ -51,6 +51,10 @@
       },
       {
         "tag": "Mitel OpenScape 4000",
+        "count": 3
+      },
+      {
+        "tag": "MySQL",
         "count": 3
       },
       {
@@ -106,10 +110,6 @@
         "count": 2
       },
       {
-        "tag": "MySQL",
-        "count": 2
-      },
-      {
         "tag": "Nmap",
         "count": 2
       },
@@ -138,6 +138,10 @@
         "count": 2
       },
       {
+        "tag": "WAF",
+        "count": 2
+      },
+      {
         "tag": "告警降噪",
         "count": 1
       },
@@ -162,7 +166,15 @@
         "count": 1
       },
       {
+        "tag": "权限提升",
+        "count": 1
+      },
+      {
         "tag": "日志分析",
+        "count": 1
+      },
+      {
+        "tag": "沙箱逃逸",
         "count": 1
       },
       {
@@ -238,6 +250,10 @@
         "count": 1
       },
       {
+        "tag": "Azure",
+        "count": 1
+      },
+      {
         "tag": "Better Auth",
         "count": 1
       },
@@ -267,6 +283,10 @@
       },
       {
         "tag": "Camunda 8 8 0",
+        "count": 1
+      },
+      {
+        "tag": "Chrome",
         "count": 1
       },
       {
@@ -782,10 +802,6 @@
         "count": 1
       },
       {
-        "tag": "WAF",
-        "count": 1
-      },
-      {
         "tag": "Weakness",
         "count": 1
       },
@@ -898,12 +914,16 @@
       {
         "tag": "Ruby",
         "count": 1
+      },
+      {
+        "tag": "WordPress",
+        "count": 1
       }
     ],
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 300
+        "count": 303
       },
       {
         "tag": "应急响应",
@@ -911,7 +931,7 @@
       },
       {
         "tag": "漏洞原理",
-        "count": 18
+        "count": 20
       },
       {
         "tag": "检测运营",
@@ -992,6 +1012,10 @@
         "count": 11
       },
       {
+        "tag": "SQL注入",
+        "count": 8
+      },
+      {
         "tag": "Web安全",
         "count": 8
       },
@@ -1012,16 +1036,16 @@
         "count": 6
       },
       {
-        "tag": "SQL注入",
-        "count": 6
-      },
-      {
         "tag": "数据库安全",
         "count": 5
       },
       {
         "tag": "身份认证",
         "count": 4
+      },
+      {
+        "tag": "反序列化",
+        "count": 2
       },
       {
         "tag": "信息泄露",
@@ -1034,10 +1058,6 @@
       {
         "tag": "XXE",
         "count": 2
-      },
-      {
-        "tag": "反序列化",
-        "count": 1
       },
       {
         "tag": "基础设施",
@@ -1066,6 +1086,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1357,
+      "slug": "1357-cve-2026-134401-chrome-variations-sandbox-escape",
+      "title": "CVE-2026-134401：Chrome Variations 输入验证不当导致沙箱逃逸的版本核对与暴露收敛",
+      "date": "2026-11-30",
+      "tags": [
+        "CVE分析",
+        "Chrome",
+        "沙箱逃逸",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "浏览器是终端侧最大的攻击面之一。2026 年 11 月 24 日，NVD 与 GitHub Advisory 同步收录了 Chrome 的一个 Critical 级漏洞：Variations（Chrome 的远程功能配置系统）对输入校验不严…",
+      "words": 1525,
+      "readingMinutes": 5,
+      "file": "content/posts/1357-cve-2026-134401-chrome-variations-sandbox-escape.md"
+    },
+    {
+      "id": 1358,
+      "slug": "1358-cve-2026-109484-azure-app-service-privesc",
+      "title": "CVE-2026-109484：Azure App Service 特殊元素注入提权的配置自查与权限收敛",
+      "date": "2026-11-30",
+      "tags": [
+        "CVE分析",
+        "Azure",
+        "权限提升",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "云 PaaS 的提权漏洞往往不来自\"某行代码\",而来自不同控制平面之间对特殊字符的处理不一致。2026 年 11 月 24 日，NVD 与 GitHub Advisory 同步收录了 Azure App Service 的一个 CVSS 1…",
+      "words": 1683,
+      "readingMinutes": 6,
+      "file": "content/posts/1358-cve-2026-109484-azure-app-service-privesc.md"
+    },
+    {
+      "id": 1359,
+      "slug": "1359-cve-2026-104736-learnpress-object-injection",
+      "title": "CVE-2026-104736：LearnPress 访客结账 PHP 对象注入的版本核对与防护收敛",
+      "date": "2026-11-30",
+      "tags": [
+        "CVE分析",
+        "WordPress",
+        "反序列化",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "WordPress 生态里最容易被忽视的攻击面，是\"登录前就能访问\"的 AJAX 端点。2026 年 11 月 25 日披露的 LearnPress 漏洞（CVE-2026-104736，CVSS 9.8）就属于这一类：访客结账流程把用户输…",
+      "words": 1652,
+      "readingMinutes": 6,
+      "file": "content/posts/1359-cve-2026-104736-learnpress-object-injection.md"
+    },
+    {
+      "id": 1360,
+      "slug": "1360-sqli-time-blind-stacked-queries",
+      "title": "SQL 注入全解二：时间盲注与堆叠查询的判定流程与利用边界",
+      "date": "2026-11-30",
+      "tags": [
+        "漏洞原理",
+        "SQL注入",
+        "MySQL",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "报错注入和布尔盲注能覆盖大部分场景，但有一种情况两者都失效：页面既不回显数据、也不报错，真假条件的响应还完全一样。这时就要靠时间盲注——用数据库的响应时延当作\"信道\"。本篇承接《全解一》，讲清楚时间盲注的判定流程、堆叠查询的边界，以及防守方…",
+      "words": 1856,
+      "readingMinutes": 6,
+      "file": "content/posts/1360-sqli-time-blind-stacked-queries.md"
+    },
+    {
+      "id": 1361,
+      "slug": "1361-sqli-waf-bypass-equivalent",
+      "title": "SQL 注入全解三：常见 WAF 绕过手法与等价变形的检测视角",
+      "date": "2026-11-30",
+      "tags": [
+        "漏洞原理",
+        "SQL注入",
+        "WAF",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "很多团队把 WAF 当成 SQL 注入的终点——装上了就以为安全了。但 WAF 本质是基于特征的模式匹配，而 SQL 是一门表达能力极强的语言：同一个语义有无数种写法。本篇从防御视角梳理常见的等价变形思路，目的不是教你绕过，而是让你明白为什…",
+      "words": 1638,
+      "readingMinutes": 5,
+      "file": "content/posts/1361-sqli-waf-bypass-equivalent.md"
+    },
     {
       "id": 1301,
       "slug": "1301-cve-2026-133968-monailabel-path-traversal-rce",

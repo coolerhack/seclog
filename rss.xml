@@ -5,6 +5,61 @@
     <description>网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘</description>
     <language>zh-CN</language>
     <item>
+      <title>CVE-2026-134401：Chrome Variations 输入验证不当导致沙箱逃逸的版本核对与暴露收敛</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1357-cve-2026-134401-chrome-variations-sandbox-escape</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1357-cve-2026-134401-chrome-variations-sandbox-escape</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>浏览器是终端侧最大的攻击面之一。2026 年 11 月 24 日，NVD 与 GitHub Advisory 同步收录了 Chrome 的一个 Critical 级漏洞：Variations（Chrome 的远程功能配置系统）对输入校验不严…</description>
+      <category>CVE分析</category>
+      <category>Chrome</category>
+      <category>沙箱逃逸</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-109484：Azure App Service 特殊元素注入提权的配置自查与权限收敛</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1358-cve-2026-109484-azure-app-service-privesc</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1358-cve-2026-109484-azure-app-service-privesc</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>云 PaaS 的提权漏洞往往不来自&quot;某行代码&quot;,而来自不同控制平面之间对特殊字符的处理不一致。2026 年 11 月 24 日，NVD 与 GitHub Advisory 同步收录了 Azure App Service 的一个 CVSS 1…</description>
+      <category>CVE分析</category>
+      <category>Azure</category>
+      <category>权限提升</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-104736：LearnPress 访客结账 PHP 对象注入的版本核对与防护收敛</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1359-cve-2026-104736-learnpress-object-injection</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1359-cve-2026-104736-learnpress-object-injection</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>WordPress 生态里最容易被忽视的攻击面，是&quot;登录前就能访问&quot;的 AJAX 端点。2026 年 11 月 25 日披露的 LearnPress 漏洞（CVE-2026-104736，CVSS 9.8）就属于这一类：访客结账流程把用户输…</description>
+      <category>CVE分析</category>
+      <category>WordPress</category>
+      <category>反序列化</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>SQL 注入全解二：时间盲注与堆叠查询的判定流程与利用边界</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1360-sqli-time-blind-stacked-queries</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1360-sqli-time-blind-stacked-queries</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>报错注入和布尔盲注能覆盖大部分场景，但有一种情况两者都失效：页面既不回显数据、也不报错，真假条件的响应还完全一样。这时就要靠时间盲注——用数据库的响应时延当作&quot;信道&quot;。本篇承接《全解一》，讲清楚时间盲注的判定流程、堆叠查询的边界，以及防守方…</description>
+      <category>漏洞原理</category>
+      <category>SQL注入</category>
+      <category>MySQL</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>SQL 注入全解三：常见 WAF 绕过手法与等价变形的检测视角</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1361-sqli-waf-bypass-equivalent</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1361-sqli-waf-bypass-equivalent</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>很多团队把 WAF 当成 SQL 注入的终点——装上了就以为安全了。但 WAF 本质是基于特征的模式匹配，而 SQL 是一门表达能力极强的语言：同一个语义有无数种写法。本篇从防御视角梳理常见的等价变形思路，目的不是教你绕过，而是让你明白为什…</description>
+      <category>漏洞原理</category>
+      <category>SQL注入</category>
+      <category>WAF</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-133968：MONAI Label 数据存储路径穿越 RCE 的版本核对与暴露面收敛</title>
       <link>https://coolerhack.github.io/seclog/#/post/1301-cve-2026-133968-monailabel-path-traversal-rce</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1301-cve-2026-133968-monailabel-path-traversal-rce</guid>
@@ -174,63 +229,5 @@
       <category>目录服务</category>
       <category>身份认证</category>
       <category>应急响应</category>
-    </item>
-    <item>
-      <title>CVE-2026-130001：Ruby Mustache 模板方法链 RCE 的依赖盘点与渲染隔离</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1028-cve-2026-130001-ruby-mustache-template-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1028-cve-2026-130001-ruby-mustache-template-rce</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026 年 11 月 18 日，GitHub Advisory Database 收录 CVE-2026-130001（GHSA-5hrj-7fc3-cmx9）：Ruby 版 Mustache 模板引擎在 1.1.2 及以前版本未正确限制…</description>
-      <category>CVE分析</category>
-      <category>Ruby</category>
-      <category>模板引擎</category>
-      <category>供应链</category>
-      <category>应急响应</category>
-    </item>
-    <item>
-      <title>CVE-2026-59726：ruflo MCP 桥未授权 RCE 的暴露面核对与密钥轮换</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1029-cve-2026-59726-ruflo-mcp-bridge-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1029-cve-2026-59726-ruflo-mcp-bridge-rce</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026 年 11 月 24 日，GitHub Advisory 收录 CVE-2026-59726（GHSA-c4hm-4h84-2cf3）：npm 包 ruflo 默认 docker-compose 配置中的 MCP 桥把 POST /…</description>
-      <category>CVE分析</category>
-      <category>AI基础设施</category>
-      <category>Node.js</category>
-      <category>供应链</category>
-      <category>应急响应</category>
-    </item>
-    <item>
-      <title>CVE-2026-134896：华硕 NAS ADM OpenVPN 配置导入命令注入的版本核对与管理面收敛</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1030-cve-2026-134896-asustor-adm-openvpn-command-injection</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1030-cve-2026-134896-asustor-adm-openvpn-command-injection</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026 年 11 月 23–25 日，ASUSTOR 发布 AS-2026-029，修复 ADM 中一组命令注入漏洞，其中 CVE-2026-134896（CVSS 4.0 评分 8.4）位于 OpenVPN 客户端配置导入功能：具有管理…</description>
-      <category>CVE分析</category>
-      <category>网络设备</category>
-      <category>NAS</category>
-      <category>命令注入</category>
-      <category>应急响应</category>
-    </item>
-    <item>
-      <title>CVE-2026-138154 分析：POSTAL 2 安全缺陷的核对与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1031-cve-2026-138154-postal-2</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1031-cve-2026-138154-postal-2</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>本文整理 CVE-2026-138154 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 8.6），关联 CWE-749，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。</description>
-      <category>CVE分析</category>
-      <category>POSTAL 2</category>
-      <category>安全缺陷</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-138004 分析：Security 安全缺陷的核对与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1032-cve-2026-138004-security</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1032-cve-2026-138004-security</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>本文整理 CVE-2026-138004 的关键信息与防御要点。该问题评级 CRITICAL（CVSS 10），关联 CWE-77，属于安全缺陷类问题。内容为教学/防御导向，仅用于授权环境。</description>
-      <category>CVE分析</category>
-      <category>Security</category>
-      <category>安全缺陷</category>
-      <category>2026</category>
     </item>
 </channel></rss>
