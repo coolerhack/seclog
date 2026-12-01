@@ -64,9 +64,9 @@
 
 ## ③ 工具与实战（标签：工具实战）
 
-- [ ] WAF 规则调优：误报处理与虚拟补丁部署 | WAF,规则调优,防护
+- [x] WAF 规则调优：误报处理与虚拟补丁部署 | WAF,规则调优,防护
 - [ ] 如何验证你的 WAF 真的生效：十个测试用例 | WAF,测试,防护
-- [ ] Suricata IDS 部署与规则管理入门 | Suricata,IDS,部署
+- [x] Suricata IDS 部署与规则管理入门 | Suricata,IDS,部署
 - [ ] EDR 告警调查：从一条可疑进程告警开始的溯源 | EDR,溯源,终端安全
 - [ ] SIEM 告警调查标准流程（SOP） | SIEM,SOC,流程
 - [ ] Burp Suite 进阶一：宏与会话处理 | Burp,工具,Web安全

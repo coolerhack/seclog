@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T18:36:54.015Z",
-  "count": 371,
+  "generatedAt": "2026-12-01T17:01:33.283Z",
+  "count": 376,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 341
+        "count": 346
       }
     ],
     "其它": [
@@ -71,6 +71,10 @@
       },
       {
         "tag": "Tenda RX3",
+        "count": 3
+      },
+      {
+        "tag": "WAF",
         "count": 3
       },
       {
@@ -147,10 +151,6 @@
       },
       {
         "tag": "Tinypool",
-        "count": 2
-      },
-      {
-        "tag": "WAF",
         "count": 2
       },
       {
@@ -402,6 +402,10 @@
         "count": 1
       },
       {
+        "tag": "FreeIPA",
+        "count": 1
+      },
+      {
         "tag": "FunnelKit Automations",
         "count": 1
       },
@@ -463,6 +467,10 @@
       },
       {
         "tag": "HyperSpy From 1 4",
+        "count": 1
+      },
+      {
+        "tag": "IDS",
         "count": 1
       },
       {
@@ -563,6 +571,10 @@
       },
       {
         "tag": "Microsoft Office Visio",
+        "count": 1
+      },
+      {
+        "tag": "ModSecurity",
         "count": 1
       },
       {
@@ -766,6 +778,10 @@
         "count": 1
       },
       {
+        "tag": "Suricata",
+        "count": 1
+      },
+      {
         "tag": "SurrealDB",
         "count": 1
       },
@@ -834,6 +850,10 @@
         "count": 1
       },
       {
+        "tag": "Vite",
+        "count": 1
+      },
+      {
         "tag": "VMware ESXi",
         "count": 1
       },
@@ -896,6 +916,10 @@
         "count": 3
       },
       {
+        "tag": "AI基础设施",
+        "count": 2
+      },
+      {
         "tag": "DevOps安全",
         "count": 2
       },
@@ -932,10 +956,6 @@
         "count": 1
       },
       {
-        "tag": "AI基础设施",
-        "count": 1
-      },
-      {
         "tag": "CMS",
         "count": 1
       },
@@ -963,7 +983,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 309
+        "count": 312
       },
       {
         "tag": "应急响应",
@@ -979,7 +999,7 @@
       },
       {
         "tag": "工具实战",
-        "count": 10
+        "count": 12
       },
       {
         "tag": "AI安全",
@@ -1029,7 +1049,7 @@
       },
       {
         "tag": "RCE",
-        "count": 38
+        "count": 39
       },
       {
         "tag": "内存破坏",
@@ -1037,7 +1057,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 28
+        "count": 29
       },
       {
         "tag": "越权访问",
@@ -1045,7 +1065,7 @@
       },
       {
         "tag": "命令注入",
-        "count": 14
+        "count": 15
       },
       {
         "tag": "路径穿越",
@@ -1126,6 +1146,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1372,
+      "slug": "1372-cve-2026-140097-vite-dev-server-rce",
+      "title": "CVE-2026-140097（Vite）：开发服务器虚拟模块注入导致 RCE 的识别与加固",
+      "date": "2026-12-02",
+      "tags": [
+        "CVE分析",
+        "Vite",
+        "RCE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Vite 是前端工程最常见的开发服务器之一。2026 年 11 月 10 日，Vite 官方发布安全公告 GHSA-p4f5-76q4-ffq7；11 月 30 日，CVE 记录 CVE-2026-140097 正式公开，CVSS 4.0 …",
+      "words": 1953,
+      "readingMinutes": 7,
+      "file": "content/posts/1372-cve-2026-140097-vite-dev-server-rce.md"
+    },
+    {
+      "id": 1373,
+      "slug": "1373-cve-2026-129995-mcp-ssh-manager-backup-rce",
+      "title": "CVE-2026-129995（mcp-ssh-manager）：AI Agent SSH 备份工具命令注入的识别与加固",
+      "date": "2026-12-02",
+      "tags": [
+        "CVE分析",
+        "AI基础设施",
+        "命令注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "当 MCP（Model Context Protocol）让大模型直接操作服务器时，“工具参数”就成了新的攻击面。GitHub Advisory Database 于 2026 年 11 月 30 日收录 GHSA-qwwm-vrm9-4m…",
+      "words": 1872,
+      "readingMinutes": 6,
+      "file": "content/posts/1373-cve-2026-129995-mcp-ssh-manager-backup-rce.md"
+    },
+    {
+      "id": 1374,
+      "slug": "1374-cve-2026-108122-freeipa-zero-nthash-bypass",
+      "title": "CVE-2026-108122（FreeIPA）：全零 NT hash 导致 Samba 无密码认证的识别与加固",
+      "date": "2026-12-02",
+      "tags": [
+        "CVE分析",
+        "FreeIPA",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026 年 11 月 30 日，Red Hat 与 FreeIPA 项目披露了一系列身份认证缺陷，其中 CVE-2026-108122（CVSS 9.8）影响尤为直接：当管理员关闭 NT hash 生成后，用户下次改密会把全零值写入 ip…",
+      "words": 1776,
+      "readingMinutes": 6,
+      "file": "content/posts/1374-cve-2026-108122-freeipa-zero-nthash-bypass.md"
+    },
+    {
+      "id": 1375,
+      "slug": "1375-waf-tuning-false-positive-and-virtual-patching",
+      "title": "WAF 规则调优：误报处理与虚拟补丁部署",
+      "date": "2026-12-02",
+      "tags": [
+        "工具实战",
+        "WAF",
+        "ModSecurity",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "WAF 上线后最常见的两个结局：要么规则太松，形同虚设；要么误报太多，日志没人看、告警被整体静音。本文给出一条可照做的调优路径：以 ModSecurity + OWASP CRS 为例，先建立基线，再用审计日志定位误报，用“最小范围例外”处…",
+      "words": 1706,
+      "readingMinutes": 6,
+      "file": "content/posts/1375-waf-tuning-false-positive-and-virtual-patching.md"
+    },
+    {
+      "id": 1376,
+      "slug": "1376-suricata-deployment-and-rule-management",
+      "title": "Suricata IDS 部署与规则管理入门",
+      "date": "2026-12-02",
+      "tags": [
+        "工具实战",
+        "Suricata",
+        "IDS",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "IDS 的价值不在“装上了”，而在“规则持续可用、告警可信”。本文用一台授权环境内的 Linux 主机，走完 Suricata 的安装、配置、规则更新、测试、告警查看与降噪流程，并给出一条可运行的自定义规则骨架。重点是检测与防御，不提供绕过…",
+      "words": 1560,
+      "readingMinutes": 5,
+      "file": "content/posts/1376-suricata-deployment-and-rule-management.md"
+    },
     {
       "id": 1362,
       "slug": "1362-cve-2026-99362-nfs2root-nfsd-heap-overflow",
