@@ -71,3 +71,12 @@
 - 情报经 GitHub Advisory/仓库提交、NVD、VulDB、GitHub issue/PR、Corgea Research、VulnCheck 交叉验证；全部防御导向，含自查命令/检测规则/修复，无武器化 EXP。
 - 构建后 manifest 共 371 篇，tagGroups 内容类型含 CVE分析/检测运营；冒烟测试 36 通过 / 0 失败。
 - backlog 两条检测运营选题已标记 - [x]；去重台账已更新，下次从 id 1372 开始。
+
+## 2026-12-02
+- 不按日期跳过，仅做内容去重；新增 id 1372–1376（3 CVE + 2 周三「工具实战」栏目）。
+- CVE：CVE-2026-140097（Vite dev server RCE）、CVE-2026-129995（mcp-ssh-manager 备份命令注入）、CVE-2026-108122（FreeIPA 全零 NT hash 认证绕过）；经 GitHub Advisory / CVE Program / NVD / 厂商公告与多家安全媒体交叉验证。
+- 栏目：WAF 规则调优（误报处理与虚拟补丁）、Suricata IDS 部署与规则管理入门；backlog 两条已标记 - [x]。
+- 全部防御/教学导向，含自查命令、检测规则与修复建议，无武器化 EXP；标签四段式，首标签为枚举值。
+- 构建后 manifest 共 376 篇、最大 id 1376，tagGroups 含 CVE分析/工具实战；冒烟测试 36 通过 / 0 失败。
+- 已提交 be00627 并推送 GitHub 与 Gitee 双远程，三处 HEAD 一致，工作区干净。
+- 去重台账 `.workbuddy-ai/memory/automations/daily-cve-articles.md` 已更新，下次从 id 1377 开始。
