@@ -85,6 +85,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1382-cve-2026-140409-zitadel-login-v2-auth-bypass</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1383-cve-2026-140348-praisonai-auth-bypass</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1384-cve-2026-139877-mysql2-no-backslash-escapes-sqli</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1385-siem-alert-investigation-sop</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1386-cryptography-engineering-practices</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://coolerhack.github.io/seclog/#/post/1362-cve-2026-99362-nfs2root-nfsd-heap-overflow</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>

@@ -80,3 +80,13 @@
 - 构建后 manifest 共 376 篇、最大 id 1376，tagGroups 含 CVE分析/工具实战；冒烟测试 36 通过 / 0 失败。
 - 已提交 be00627 并推送 GitHub 与 Gitee 双远程，三处 HEAD 一致，工作区干净。
 - 去重台账 `.workbuddy-ai/memory/automations/daily-cve-articles.md` 已更新，下次从 id 1377 开始。
+
+## 2026-12-02（当日再次触发·内容去重后增稿）
+- 按规则不因当天已跑过而跳过，仅做内容去重；新增 id 1377–1381（3 CVE + 2 周三「工具实战」栏目），与 manifest 376 篇历史及台账无重复。
+- CVE：CVE-2026-61500（Rejetto HFS 弱 PRNG 会话伪造，CISA KEV）、CVE-2026-98232（usb2shell Linux 内核 SCSI CDL 越界写）、CVE-2026-137199（cross-spawn Windows 批处理命令注入），覆盖 Web 文件服务器、内核/USB、Node.js 工具链三个技术栈。
+- 栏目：EDR 告警调查：从一条可疑进程告警开始的溯源；OWASP ZAP 自动化扫描与 API 集成：从零跑通一次基线扫描。backlog 两条已标记 - [x]。
+- 全部防御/教学导向，含自查命令、检测规则与修复建议，无武器化 EXP；标签四段式，首标签为枚举值。
+- 情报来源含 GitHub Advisory（GHSA-ghv9-86vm-4v8m）、NVD、CISA KEV、VulnCheck、Drivesec 官方门户与上游内核修复提交。
+- 构建后 manifest 共 381 篇、最大 id 1381，tagGroups 含 CVE分析/工具实战；冒烟测试 36 通过 / 0 失败。
+- 已提交 5905cc4 并推送 GitHub 与 Gitee 双远程，三处 HEAD 一致，工作区干净。
+- 去重台账已更新，下次从 id 1382 开始。

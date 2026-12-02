@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T02:21:06.520Z",
-  "count": 381,
+  "generatedAt": "2026-12-02T08:12:10.950Z",
+  "count": 386,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 351
+        "count": 356
       }
     ],
     "其它": [
@@ -598,6 +598,10 @@
         "count": 1
       },
       {
+        "tag": "mysql2",
+        "count": 1
+      },
+      {
         "tag": "Netis WF2409E",
         "count": 1
       },
@@ -642,6 +646,10 @@
         "count": 1
       },
       {
+        "tag": "OpenSSL",
+        "count": 1
+      },
+      {
         "tag": "OWASP ZAP",
         "count": 1
       },
@@ -675,6 +683,10 @@
       },
       {
         "tag": "POSTAL 2",
+        "count": 1
+      },
+      {
+        "tag": "PraisonAI",
         "count": 1
       },
       {
@@ -738,6 +750,10 @@
         "count": 1
       },
       {
+        "tag": "SIEM",
+        "count": 1
+      },
+      {
         "tag": "Signalk Server",
         "count": 1
       },
@@ -759,6 +775,10 @@
       },
       {
         "tag": "Sneeit Framework",
+        "count": 1
+      },
+      {
+        "tag": "SOC流程",
         "count": 1
       },
       {
@@ -912,6 +932,10 @@
       {
         "tag": "Xo Server",
         "count": 1
+      },
+      {
+        "tag": "ZITADEL",
+        "count": 1
       }
     ],
     "厂商/产品": [
@@ -999,7 +1023,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 315
+        "count": 318
       },
       {
         "tag": "应急响应",
@@ -1015,7 +1039,7 @@
       },
       {
         "tag": "工具实战",
-        "count": 14
+        "count": 16
       },
       {
         "tag": "AI安全",
@@ -1073,7 +1097,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 30
+        "count": 32
       },
       {
         "tag": "越权访问",
@@ -1089,7 +1113,7 @@
       },
       {
         "tag": "SQL注入",
-        "count": 8
+        "count": 9
       },
       {
         "tag": "SSRF",
@@ -1124,6 +1148,10 @@
         "count": 2
       },
       {
+        "tag": "密码学",
+        "count": 2
+      },
+      {
         "tag": "信息泄露",
         "count": 2
       },
@@ -1137,10 +1165,6 @@
       },
       {
         "tag": "基础设施",
-        "count": 1
-      },
-      {
-        "tag": "密码学",
         "count": 1
       },
       {
@@ -1351,6 +1375,101 @@
       "words": 1776,
       "readingMinutes": 6,
       "file": "content/posts/1381-owasp-zap-automation-api-integration.md"
+    },
+    {
+      "id": 1382,
+      "slug": "1382-cve-2026-140409-zitadel-login-v2-auth-bypass",
+      "title": "CVE-2026-140409（ZITADEL）：Login V2 未授权内部函数调用的排查与加固",
+      "date": "2026-12-02",
+      "tags": [
+        "CVE分析",
+        "ZITADEL",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "ZITADEL 是开源的身份认证与访问管理（IAM）平台。CVE-2026-140409（GitHub Advisory Database 收录为 GHSA-mc75-f6mm-2949，厂商公告 GHSA-vg5j-vf6h-586m）指…",
+      "words": 2278,
+      "readingMinutes": 8,
+      "file": "content/posts/1382-cve-2026-140409-zitadel-login-v2-auth-bypass.md"
+    },
+    {
+      "id": 1383,
+      "slug": "1383-cve-2026-140348-praisonai-auth-bypass",
+      "title": "CVE-2026-140348（PraisonAI/aiui）：认证中间件只守 /api/ 前缀的排查与加固",
+      "date": "2026-12-02",
+      "tags": [
+        "CVE分析",
+        "PraisonAI",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "PraisonAI 是面向 LLM 的 Agent 编排框架，其 Web UI 由 pip 包 aiui 提供（praisonaiui.server）。CVE-2026-140348 指出：该应用的 AuthEnforcementMiddl…",
+      "words": 1965,
+      "readingMinutes": 7,
+      "file": "content/posts/1383-cve-2026-140348-praisonai-auth-bypass.md"
+    },
+    {
+      "id": 1384,
+      "slug": "1384-cve-2026-139877-mysql2-no-backslash-escapes-sqli",
+      "title": "CVE-2026-139877（mysql2）：NO_BACKSLASH_ESCAPES 下参数化查询失效的排查与加固",
+      "date": "2026-12-02",
+      "tags": [
+        "CVE分析",
+        "mysql2",
+        "SQL注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "mysql2 是 Node.js 生态中使用量极大的 MySQL 客户端驱动。CVE-2026-139877（GHSA-f763-mv98-7rv9）指出：当 MySQL 服务端会话启用了 NOBACKSLASHESCAPES SQL 模式…",
+      "words": 1964,
+      "readingMinutes": 7,
+      "file": "content/posts/1384-cve-2026-139877-mysql2-no-backslash-escapes-sqli.md"
+    },
+    {
+      "id": 1385,
+      "slug": "1385-siem-alert-investigation-sop",
+      "title": "SIEM 告警调查标准流程（SOP）：从一条告警到可结案的处置",
+      "date": "2026-12-02",
+      "tags": [
+        "工具实战",
+        "SIEM",
+        "SOC流程",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "SOC 里最消耗人的不是“没有告警”，而是“每条告警都从头想一遍怎么查”。SOP 的价值在于把调查动作固化为可复用的步骤：先验真、再定级、后溯源、最后处置与记录。本文给出一套可直接落地的告警调查标准流程，包含每一步的查询示例、判定标准与留痕…",
+      "words": 2079,
+      "readingMinutes": 7,
+      "file": "content/posts/1385-siem-alert-investigation-sop.md"
+    },
+    {
+      "id": 1386,
+      "slug": "1386-cryptography-engineering-practices",
+      "title": "密码学工程实践：对称加密、非对称加密与哈希的正确用法",
+      "date": "2026-12-02",
+      "tags": [
+        "工具实战",
+        "密码学",
+        "OpenSSL",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "密码学漏洞很少是“算法被攻破”，多数是“用错了方式”：用 MD5 存密码、用 ECB 模式加密、IV 复用、密钥硬编码、随机数可预测。本文从工程角度讲清三类原语（对称加密、非对称加密、哈希）各自解决什么问题、正确用法是什么，并给出可直接运行…",
+      "words": 1930,
+      "readingMinutes": 6,
+      "file": "content/posts/1386-cryptography-engineering-practices.md"
     },
     {
       "id": 1362,

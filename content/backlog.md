@@ -68,7 +68,7 @@
 - [ ] 如何验证你的 WAF 真的生效：十个测试用例 | WAF,测试,防护
 - [x] Suricata IDS 部署与规则管理入门 | Suricata,IDS,部署
 - [x] EDR 告警调查：从一条可疑进程告警开始的溯源 | EDR,溯源,终端安全
-- [ ] SIEM 告警调查标准流程（SOP） | SIEM,SOC,流程
+- [x] SIEM 告警调查标准流程（SOP） | SIEM,SOC,流程
 - [ ] Burp Suite 进阶一：宏与会话处理 | Burp,工具,Web安全
 - [ ] Burp Suite 进阶二：Intruder payload 构造技巧 | Burp,工具,模糊测试
 - [x] OWASP ZAP 自动化扫描与 API 集成 | ZAP,工具,自动化扫描
@@ -78,7 +78,7 @@
 - [ ] 靶机网络隔离：用 VirtualBox/VMware 搭建安全实验环境 | 靶场,网络隔离,环境
 - [ ] Nmap 在授权测试中的高级用法 | Nmap,工具,信息收集
 - [ ] Metasploit 基础：从 payload 到会话管理 | Metasploit,工具,渗透测试
-- [ ] 密码学工程实践：对称加密、非对称加密与哈希的正确用法 | 密码学,工程实践,开发
+- [x] 密码学工程实践：对称加密、非对称加密与哈希的正确用法 | 密码学,工程实践,开发
 
 ## ④ AI 安全（标签：AI安全）
 
