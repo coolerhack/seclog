@@ -90,3 +90,13 @@
 - 构建后 manifest 共 381 篇、最大 id 1381，tagGroups 含 CVE分析/工具实战；冒烟测试 36 通过 / 0 失败。
 - 已提交 5905cc4 并推送 GitHub 与 Gitee 双远程，三处 HEAD 一致，工作区干净。
 - 去重台账已更新，下次从 id 1382 开始。
+
+## 2026-12-02（第三次触发·内容去重后增稿）
+- 按规则不因当天已跑过而跳过，仅做内容去重；新增 id 1382–1386（3 CVE + 2 周三「工具实战」栏目），与 manifest 381 篇历史及台账无重复。
+- CVE：CVE-2026-140409（ZITADEL Login V2 未授权内部函数调用/账户接管）、CVE-2026-140348（PraisonAI aiui 认证中间件只守 /api/ 前缀绕过）、CVE-2026-139877（mysql2 NO_BACKSLASH_ESCAPES 下参数化查询 SQL 注入），覆盖身份认证/IAM、AI Agent 框架、Node.js 数据库驱动三个技术栈。
+- 栏目：SIEM 告警调查标准流程（SOP）；密码学工程实践：对称加密、非对称加密与哈希的正确用法。backlog 两条已标记 - [x]。
+- 情报来源含 GitHub Advisory（GHSA-mc75-f6mm-2949 / GHSA-vg5j-vf6h-586m、GHSA-2v5m-57pq-r9j3、GHSA-f763-mv98-7rv9）、NVD、CVE Program、VulnCheck、厂商公告与 mysql2 修复提交 ef0dfa4/PR #4684。
+- 全部防御/教学导向，含自查命令、检测规则与修复建议，无武器化 EXP；标签四段式，首标签为枚举值。
+- 构建后 manifest 共 386 篇、最大 id 1386，tagGroups 含 CVE分析/工具实战；冒烟测试 36 通过 / 0 失败。
+- 已提交 d4107d6 并推送 GitHub 与 Gitee 双远程，三处 HEAD 一致，工作区干净。
+- 去重台账已更新，下次从 id 1387 开始。
