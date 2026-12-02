@@ -60,6 +60,61 @@
       <category>2026</category>
     </item>
     <item>
+      <title>CVE-2026-61500（Rejetto HFS）：弱随机数导致会话伪造的排查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1377-cve-2026-61500-rejetto-hfs-session-forgery</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1377-cve-2026-61500-rejetto-hfs-session-forgery</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Rejetto HTTP File Server（HFS）是一款 Windows 平台上常见的轻量文件服务器。CVE-2026-61500 的根因不是复杂的内存破坏，而是用非密码学随机数生成会话 Cookie 签名密钥，并把同一随机源的输出…</description>
+      <category>CVE分析</category>
+      <category>Rejetto HFS</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-98232（usb2shell）：Linux SCSI CDL 越界写入的内核自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1378-cve-2026-98232-usb2shell-scsi-cdl</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1378-cve-2026-98232-usb2shell-scsi-cdl</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>usb2shell 是 2026-11-30 公开的一组 Linux 内核物理攻击链，编号 CVE-2026-98232。它不依赖远程网络可达，也不需要登录、挂载或用户点击：只要有人把特制 USB 存储设备插进端口，内核在自动枚举阶段就会处…</description>
+      <category>CVE分析</category>
+      <category>Linux Kernel</category>
+      <category>内存破坏</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-137199（cross-spawn）：Windows 批处理命令注入的依赖排查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1379-cve-2026-137199-cross-spawn-windows-command-injection</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1379-cve-2026-137199-cross-spawn-windows-command-injection</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>cross-spawn 是 Node.js 生态中使用量极大的跨平台子进程调用库。CVE-2026-137199（GHSA-ghv9-86vm-4v8m）指出：在 Windows 上，当被调命令不是 .exe/.com 而是 .bat/.c…</description>
+      <category>CVE分析</category>
+      <category>Node.js</category>
+      <category>命令注入</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>EDR 告警调查：从一条可疑进程告警开始的溯源</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1380-edr-alert-investigation-process-triage</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1380-edr-alert-investigation-process-triage</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>EDR 告警最常见的形态是“某个进程做了可疑的事”。单看这一条告警，往往无法判断是管理员的合法操作还是攻击链的一环。本文用一台 Windows 测试机 + Sysmon + PowerShell，把一条进程告警拆成可复现的调查流程：确认进程…</description>
+      <category>工具实战</category>
+      <category>EDR</category>
+      <category>终端安全</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>OWASP ZAP 自动化扫描与 API 集成：从零跑通一次基线扫描</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1381-owasp-zap-automation-api-integration</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1381-owasp-zap-automation-api-integration</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ZAP（Zed Attack Proxy）既能手工代理，也能以守护进程模式运行并通过 REST API 驱动。把 ZAP 接进 CI 或定时基线扫描的关键，不是“点一下扫描按钮”，而是把目标授权、上下文配置、扫描结果基线与误报处理固化下来。…</description>
+      <category>工具实战</category>
+      <category>OWASP ZAP</category>
+      <category>自动化扫描</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-99362（NFS2ROOT）：内核 nfsd 预认证堆溢出的资产盘点与暴露收敛</title>
       <link>https://coolerhack.github.io/seclog/#/post/1362-cve-2026-99362-nfs2root-nfsd-heap-overflow</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1362-cve-2026-99362-nfs2root-nfsd-heap-overflow</guid>
@@ -167,61 +222,6 @@
       <category>检测运营</category>
       <category>检测工程</category>
       <category>Sigma</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-134401：Chrome Variations 输入验证不当导致沙箱逃逸的版本核对与暴露收敛</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1357-cve-2026-134401-chrome-variations-sandbox-escape</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1357-cve-2026-134401-chrome-variations-sandbox-escape</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>浏览器是终端侧最大的攻击面之一。2026 年 11 月 24 日，NVD 与 GitHub Advisory 同步收录了 Chrome 的一个 Critical 级漏洞：Variations（Chrome 的远程功能配置系统）对输入校验不严…</description>
-      <category>CVE分析</category>
-      <category>Chrome</category>
-      <category>沙箱逃逸</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-109484：Azure App Service 特殊元素注入提权的配置自查与权限收敛</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1358-cve-2026-109484-azure-app-service-privesc</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1358-cve-2026-109484-azure-app-service-privesc</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>云 PaaS 的提权漏洞往往不来自&quot;某行代码&quot;,而来自不同控制平面之间对特殊字符的处理不一致。2026 年 11 月 24 日，NVD 与 GitHub Advisory 同步收录了 Azure App Service 的一个 CVSS 1…</description>
-      <category>CVE分析</category>
-      <category>Azure</category>
-      <category>权限提升</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-104736：LearnPress 访客结账 PHP 对象注入的版本核对与防护收敛</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1359-cve-2026-104736-learnpress-object-injection</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1359-cve-2026-104736-learnpress-object-injection</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>WordPress 生态里最容易被忽视的攻击面，是&quot;登录前就能访问&quot;的 AJAX 端点。2026 年 11 月 25 日披露的 LearnPress 漏洞（CVE-2026-104736，CVSS 9.8）就属于这一类：访客结账流程把用户输…</description>
-      <category>CVE分析</category>
-      <category>WordPress</category>
-      <category>反序列化</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>SQL 注入全解二：时间盲注与堆叠查询的判定流程与利用边界</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1360-sqli-time-blind-stacked-queries</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1360-sqli-time-blind-stacked-queries</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>报错注入和布尔盲注能覆盖大部分场景，但有一种情况两者都失效：页面既不回显数据、也不报错，真假条件的响应还完全一样。这时就要靠时间盲注——用数据库的响应时延当作&quot;信道&quot;。本篇承接《全解一》，讲清楚时间盲注的判定流程、堆叠查询的边界，以及防守方…</description>
-      <category>漏洞原理</category>
-      <category>SQL注入</category>
-      <category>MySQL</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>SQL 注入全解三：常见 WAF 绕过手法与等价变形的检测视角</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1361-sqli-waf-bypass-equivalent</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1361-sqli-waf-bypass-equivalent</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>很多团队把 WAF 当成 SQL 注入的终点——装上了就以为安全了。但 WAF 本质是基于特征的模式匹配，而 SQL 是一门表达能力极强的语言：同一个语义有无数种写法。本篇从防御视角梳理常见的等价变形思路，目的不是教你绕过，而是让你明白为什…</description>
-      <category>漏洞原理</category>
-      <category>SQL注入</category>
-      <category>WAF</category>
       <category>2026</category>
     </item>
 </channel></rss>

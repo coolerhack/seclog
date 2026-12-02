@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T17:01:33.283Z",
-  "count": 376,
+  "generatedAt": "2026-12-02T02:21:06.520Z",
+  "count": 381,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 346
+        "count": 351
       }
     ],
     "其它": [
@@ -111,6 +111,10 @@
       },
       {
         "tag": "Handlebars",
+        "count": 2
+      },
+      {
+        "tag": "Linux Kernel",
         "count": 2
       },
       {
@@ -238,6 +242,10 @@
         "count": 1
       },
       {
+        "tag": "自动化扫描",
+        "count": 1
+      },
+      {
         "tag": "Adobe Campaign Classic",
         "count": 1
       },
@@ -359,6 +367,10 @@
       },
       {
         "tag": "Edbrowse",
+        "count": 1
+      },
+      {
+        "tag": "EDR",
         "count": 1
       },
       {
@@ -518,10 +530,6 @@
         "count": 1
       },
       {
-        "tag": "Linux Kernel",
-        "count": 1
-      },
-      {
         "tag": "Linux PAM",
         "count": 1
       },
@@ -634,6 +642,10 @@
         "count": 1
       },
       {
+        "tag": "OWASP ZAP",
+        "count": 1
+      },
+      {
         "tag": "Panabit Smart Application Gateway",
         "count": 1
       },
@@ -703,6 +715,10 @@
       },
       {
         "tag": "Redis",
+        "count": 1
+      },
+      {
+        "tag": "Rejetto HFS",
         "count": 1
       },
       {
@@ -900,6 +916,10 @@
     ],
     "厂商/产品": [
       {
+        "tag": "Node.js",
+        "count": 4
+      },
+      {
         "tag": "网络设备",
         "count": 3
       },
@@ -908,12 +928,12 @@
         "count": 3
       },
       {
-        "tag": "Node.js",
+        "tag": "Windows",
         "count": 3
       },
       {
-        "tag": "Windows",
-        "count": 3
+        "tag": "终端安全",
+        "count": 2
       },
       {
         "tag": "AI基础设施",
@@ -948,10 +968,6 @@
         "count": 1
       },
       {
-        "tag": "终端安全",
-        "count": 1
-      },
-      {
         "tag": "桌面应用",
         "count": 1
       },
@@ -983,7 +999,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 312
+        "count": 315
       },
       {
         "tag": "应急响应",
@@ -999,7 +1015,7 @@
       },
       {
         "tag": "工具实战",
-        "count": 12
+        "count": 14
       },
       {
         "tag": "AI安全",
@@ -1053,11 +1069,11 @@
       },
       {
         "tag": "内存破坏",
-        "count": 36
+        "count": 37
       },
       {
         "tag": "认证绕过",
-        "count": 29
+        "count": 30
       },
       {
         "tag": "越权访问",
@@ -1065,7 +1081,7 @@
       },
       {
         "tag": "命令注入",
-        "count": 15
+        "count": 16
       },
       {
         "tag": "路径穿越",
@@ -1240,6 +1256,101 @@
       "words": 1560,
       "readingMinutes": 5,
       "file": "content/posts/1376-suricata-deployment-and-rule-management.md"
+    },
+    {
+      "id": 1377,
+      "slug": "1377-cve-2026-61500-rejetto-hfs-session-forgery",
+      "title": "CVE-2026-61500（Rejetto HFS）：弱随机数导致会话伪造的排查与加固",
+      "date": "2026-12-02",
+      "tags": [
+        "CVE分析",
+        "Rejetto HFS",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Rejetto HTTP File Server（HFS）是一款 Windows 平台上常见的轻量文件服务器。CVE-2026-61500 的根因不是复杂的内存破坏，而是用非密码学随机数生成会话 Cookie 签名密钥，并把同一随机源的输出…",
+      "words": 1821,
+      "readingMinutes": 6,
+      "file": "content/posts/1377-cve-2026-61500-rejetto-hfs-session-forgery.md"
+    },
+    {
+      "id": 1378,
+      "slug": "1378-cve-2026-98232-usb2shell-scsi-cdl",
+      "title": "CVE-2026-98232（usb2shell）：Linux SCSI CDL 越界写入的内核自查与加固",
+      "date": "2026-12-02",
+      "tags": [
+        "CVE分析",
+        "Linux Kernel",
+        "内存破坏",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "usb2shell 是 2026-11-30 公开的一组 Linux 内核物理攻击链，编号 CVE-2026-98232。它不依赖远程网络可达，也不需要登录、挂载或用户点击：只要有人把特制 USB 存储设备插进端口，内核在自动枚举阶段就会处…",
+      "words": 2117,
+      "readingMinutes": 7,
+      "file": "content/posts/1378-cve-2026-98232-usb2shell-scsi-cdl.md"
+    },
+    {
+      "id": 1379,
+      "slug": "1379-cve-2026-137199-cross-spawn-windows-command-injection",
+      "title": "CVE-2026-137199（cross-spawn）：Windows 批处理命令注入的依赖排查与加固",
+      "date": "2026-12-02",
+      "tags": [
+        "CVE分析",
+        "Node.js",
+        "命令注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "cross-spawn 是 Node.js 生态中使用量极大的跨平台子进程调用库。CVE-2026-137199（GHSA-ghv9-86vm-4v8m）指出：在 Windows 上，当被调命令不是 .exe/.com 而是 .bat/.c…",
+      "words": 1856,
+      "readingMinutes": 6,
+      "file": "content/posts/1379-cve-2026-137199-cross-spawn-windows-command-injection.md"
+    },
+    {
+      "id": 1380,
+      "slug": "1380-edr-alert-investigation-process-triage",
+      "title": "EDR 告警调查：从一条可疑进程告警开始的溯源",
+      "date": "2026-12-02",
+      "tags": [
+        "工具实战",
+        "EDR",
+        "终端安全",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "EDR 告警最常见的形态是“某个进程做了可疑的事”。单看这一条告警，往往无法判断是管理员的合法操作还是攻击链的一环。本文用一台 Windows 测试机 + Sysmon + PowerShell，把一条进程告警拆成可复现的调查流程：确认进程…",
+      "words": 1850,
+      "readingMinutes": 6,
+      "file": "content/posts/1380-edr-alert-investigation-process-triage.md"
+    },
+    {
+      "id": 1381,
+      "slug": "1381-owasp-zap-automation-api-integration",
+      "title": "OWASP ZAP 自动化扫描与 API 集成：从零跑通一次基线扫描",
+      "date": "2026-12-02",
+      "tags": [
+        "工具实战",
+        "OWASP ZAP",
+        "自动化扫描",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "ZAP（Zed Attack Proxy）既能手工代理，也能以守护进程模式运行并通过 REST API 驱动。把 ZAP 接进 CI 或定时基线扫描的关键，不是“点一下扫描按钮”，而是把目标授权、上下文配置、扫描结果基线与误报处理固化下来。…",
+      "words": 1776,
+      "readingMinutes": 6,
+      "file": "content/posts/1381-owasp-zap-automation-api-integration.md"
     },
     {
       "id": 1362,
