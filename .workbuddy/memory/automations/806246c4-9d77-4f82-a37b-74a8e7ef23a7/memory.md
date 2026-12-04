@@ -109,3 +109,12 @@
 - 构建后 manifest 共 391 篇、最大 id 1391，tagGroups 含 CVE分析/应急响应；冒烟测试 36 通过 / 0 失败。
 - 已提交 5a92a64（增稿）与 322f851（台账），GitHub 与 Gitee 双远程均推送成功，三处 HEAD 一致，工作区干净。
 - 去重台账已更新，下次从 id 1392 开始。
+
+## 2026-12-04（当日再次触发·内容去重后增稿）
+- 按规则不因当天已触发而跳过，仅做内容去重；新增 id 1392–1396（3 CVE + 2 周五「应急响应案例」栏目），与 manifest 391 篇/308 个历史 CVE 及台账无重复。
+- CVE：CVE-2026-125615（Movable Type mt-wizard.cgi 未授权命令注入 RCE，Web/CMS）、CVE-2026-127148（CODESYS Control 在线服务越界写未授权 RCE，工控/OT）、CVE-2026-119150（Elasticsearch phrase suggester 递归栈溢出 DoS，中间件）。
+- 栏目：勒索病毒应急处置与解密可能性评估 / 钓鱼邮件导致账号失陷的处置（backlog ⑤ 两条已标记 - [x]）。
+- 情报来源含 GitHub Advisory、GitHub 公开 PoC 索引仓库、厂商公告（Movable Type / Elastic / CERT@VDE）、JVN、JPCERT/CC、NVD 等；全部防御/教学导向，无武器化 EXP。
+- 构建后 manifest 共 396 篇、最大 id 1396，tagGroups 含 CVE分析/应急响应；冒烟测试 36 通过 / 0 失败。
+- 已提交 11b80d4（增稿）与 46801e6（台账），GitHub 与 Gitee 双远程均推送成功，三处 HEAD 一致，工作区干净。
+- 去重台账已更新，下次从 id 1397 开始。
