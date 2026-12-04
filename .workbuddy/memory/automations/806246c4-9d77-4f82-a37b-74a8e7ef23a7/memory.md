@@ -118,3 +118,12 @@
 - 构建后 manifest 共 396 篇、最大 id 1396，tagGroups 含 CVE分析/应急响应；冒烟测试 36 通过 / 0 失败。
 - 已提交 11b80d4（增稿）与 46801e6（台账），GitHub 与 Gitee 双远程均推送成功，三处 HEAD 一致，工作区干净。
 - 去重台账已更新，下次从 id 1397 开始。
+
+## 2026-12-04（第三次触发·内容去重后增稿）
+- 按规则不因当天已触发而跳过，仅做内容去重；新增 id 1397–1401（3 CVE + 2 周五「应急响应案例」栏目），与 manifest 396 篇/311 个历史 CVE 及台账无重复。
+- CVE：CVE-2026-144292（DOMPurify SAFE_FOR_TEMPLATES 绕过 XSS，前端库）、CVE-2026-128050（Mirth Connect 等默认凭据→通道脚本执行，医疗集成中间件）、CVE-2026-108044（Weidmueller u-link VPN-Client 提权路由服务未鉴权流量劫持，工业 VPN/网络设备）。
+- 栏目：数据库被拖库的取证与加固 / 云服务器被植入后门的完整排查（backlog ⑤ 两条已标记 - [x]）。
+- 情报来源含 GitHub Advisory（GHSA-hrxw-jjj6-2g2j）、CISA ICSMA-26-335-01、CERT@VDE VDE-2026-120、NVD/EUVD 等交叉验证；全部防御导向，无武器化 EXP。
+- 构建后 manifest 共 401 篇、最大 id 1401，tagGroups「内容类型」含 CVE分析/应急响应；冒烟测试 36 通过 / 0 失败。
+- 已提交 3d18495，GitHub 与 Gitee 双远程均推送成功，三处 HEAD 一致，工作区干净。
+- 去重台账已更新，下次从 id 1402 开始。
