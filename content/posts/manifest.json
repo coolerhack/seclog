@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T08:25:14.208Z",
-  "count": 396,
+  "generatedAt": "2026-12-04T08:56:40.692Z",
+  "count": 401,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 366
+        "count": 371
       }
     ],
     "其它": [
@@ -46,6 +46,10 @@
         "count": 3
       },
       {
+        "tag": "取证",
+        "count": 3
+      },
+      {
         "tag": "Flowise",
         "count": 3
       },
@@ -82,15 +86,15 @@
         "count": 2
       },
       {
-        "tag": "取证",
-        "count": 2
-      },
-      {
         "tag": "溯源",
         "count": 2
       },
       {
         "tag": "信息收集",
+        "count": 2
+      },
+      {
+        "tag": "云安全",
         "count": 2
       },
       {
@@ -174,6 +178,10 @@
         "count": 1
       },
       {
+        "tag": "后门",
+        "count": 1
+      },
+      {
         "tag": "检测工程",
         "count": 1
       },
@@ -190,11 +198,19 @@
         "count": 1
       },
       {
+        "tag": "路由劫持",
+        "count": 1
+      },
+      {
         "tag": "蜜罐",
         "count": 1
       },
       {
         "tag": "模型安全",
+        "count": 1
+      },
+      {
+        "tag": "默认凭据",
         "count": 1
       },
       {
@@ -222,6 +238,10 @@
         "count": 1
       },
       {
+        "tag": "数据库",
+        "count": 1
+      },
+      {
         "tag": "提权",
         "count": 1
       },
@@ -243,10 +263,6 @@
       },
       {
         "tag": "业务逻辑",
-        "count": 1
-      },
-      {
-        "tag": "云安全",
         "count": 1
       },
       {
@@ -387,6 +403,10 @@
       },
       {
         "tag": "DIGIT Platform",
+        "count": 1
+      },
+      {
+        "tag": "DOMPurify",
         "count": 1
       },
       {
@@ -615,6 +635,10 @@
       },
       {
         "tag": "Microsoft Office Visio",
+        "count": 1
+      },
+      {
+        "tag": "Mirth Connect",
         "count": 1
       },
       {
@@ -970,6 +994,10 @@
         "count": 1
       },
       {
+        "tag": "Weidmueller",
+        "count": 1
+      },
+      {
         "tag": "Windows加固",
         "count": 1
       },
@@ -1075,11 +1103,11 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 324
+        "count": 327
       },
       {
         "tag": "应急响应",
-        "count": 28
+        "count": 30
       },
       {
         "tag": "漏洞原理",
@@ -1137,7 +1165,7 @@
       },
       {
         "tag": "XSS",
-        "count": 43
+        "count": 44
       },
       {
         "tag": "RCE",
@@ -1427,6 +1455,101 @@
       "words": 2260,
       "readingMinutes": 8,
       "file": "content/posts/1396-phishing-email-account-compromise-response.md"
+    },
+    {
+      "id": 1397,
+      "slug": "1397-cve-2026-144292-dompurify-safe-for-templates-xss",
+      "title": "CVE-2026-144292（DOMPurify）：SAFE_FOR_TEMPLATES 绕过导致模板注入 XSS 的排查与加固",
+      "date": "2026-12-04",
+      "tags": [
+        "CVE分析",
+        "DOMPurify",
+        "XSS",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "前端把用户输入交给 DOMPurify 清洗、再把结果塞进 innerHTML 由 Vue/AngularJS 编译，是很多后台和评论区的常见做法。CVE-2026-144292 说明：即使开了 SAFEFORTEMPLATES: true…",
+      "words": 2305,
+      "readingMinutes": 8,
+      "file": "content/posts/1397-cve-2026-144292-dompurify-safe-for-templates-xss.md"
+    },
+    {
+      "id": 1398,
+      "slug": "1398-cve-2026-128050-mirth-connect-default-credentials",
+      "title": "CVE-2026-128050（Mirth Connect 等）：默认管理员凭据导致通道脚本执行的排查与加固",
+      "date": "2026-12-04",
+      "tags": [
+        "CVE分析",
+        "Mirth Connect",
+        "默认凭据",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "医疗集成平台负责把 HL7 消息、患者记录和检验结果在各临床系统之间搬运，一旦边界失守，攻击者拿到的不是一台普通服务器，而是临床数据流的中间节点。CISA 于 2026-12-01 发布 ICS 医疗公告 ICSMA-26-335-01，披…",
+      "words": 2212,
+      "readingMinutes": 7,
+      "file": "content/posts/1398-cve-2026-128050-mirth-connect-default-credentials.md"
+    },
+    {
+      "id": 1399,
+      "slug": "1399-cve-2026-108044-weidmueller-u-link-vpn-route-hijack",
+      "title": "CVE-2026-108044（Weidmueller u-link VPN-Client）：提权路由服务未鉴权导致流量劫持的排查与加固",
+      "date": "2026-12-04",
+      "tags": [
+        "CVE分析",
+        "Weidmueller",
+        "路由劫持",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "工业现场的 VPN 客户端往往被当成\"网络通道\"而非\"攻击面\"。CERT@VDE 于 2026-12-01 发布 VDE-2026-120，披露 Weidmueller u-link VPN-Client 多个漏洞，其中 CVE-2026-…",
+      "words": 2142,
+      "readingMinutes": 7,
+      "file": "content/posts/1399-cve-2026-108044-weidmueller-u-link-vpn-route-hijack.md"
+    },
+    {
+      "id": 1400,
+      "slug": "1400-database-exfiltration-forensics-and-hardening",
+      "title": "数据库被拖库的取证与加固：从异常导出到收口的完整流程",
+      "date": "2026-12-04",
+      "tags": [
+        "应急响应",
+        "数据库",
+        "取证",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "拖库事件的价值判断不在于\"表被读了多少行\"，而在于三件事：数据到底出没出网、入口在哪里、还能不能堵上。很多团队一发现异常查询就急着重启数据库或改账号口令，结果把审计日志和临时文件一起抹掉，最后既说不清影响范围也定不了责。本文给出一条可照着做…",
+      "words": 2325,
+      "readingMinutes": 8,
+      "file": "content/posts/1400-database-exfiltration-forensics-and-hardening.md"
+    },
+    {
+      "id": 1401,
+      "slug": "1401-cloud-server-backdoor-investigation",
+      "title": "云服务器被植入后门的完整排查：从异常告警到收口重建",
+      "date": "2026-12-04",
+      "tags": [
+        "应急响应",
+        "云安全",
+        "后门",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "云主机被植入后门后，最常见的错误是\"删掉那个可疑文件就当没事了\"。后门从来不是孤立文件：它伴随着持久化的计划任务、被替换的系统二进制、新增的 SSH 公钥、被改的安全组，甚至云端 IAM 密钥的滥用。只删文件不改凭据，几小时内就会被重新打进…",
+      "words": 2230,
+      "readingMinutes": 7,
+      "file": "content/posts/1401-cloud-server-backdoor-investigation.md"
     },
     {
       "id": 1372,
