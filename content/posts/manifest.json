@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T08:12:10.950Z",
-  "count": 386,
+  "generatedAt": "2026-12-04T08:17:39.416Z",
+  "count": 391,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 356
+        "count": 361
       }
     ],
     "其它": [
@@ -79,6 +79,10 @@
       },
       {
         "tag": "反序列化RCE",
+        "count": 2
+      },
+      {
+        "tag": "溯源",
         "count": 2
       },
       {
@@ -190,6 +194,10 @@
         "count": 1
       },
       {
+        "tag": "取证",
+        "count": 1
+      },
+      {
         "tag": "权限提升",
         "count": 1
       },
@@ -202,15 +210,15 @@
         "count": 1
       },
       {
-        "tag": "溯源",
-        "count": 1
-      },
-      {
         "tag": "提权",
         "count": 1
       },
       {
         "tag": "挖矿",
+        "count": 1
+      },
+      {
+        "tag": "外联",
         "count": 1
       },
       {
@@ -511,6 +519,10 @@
       },
       {
         "tag": "Kestra 1 3 24",
+        "count": 1
+      },
+      {
+        "tag": "Langflow",
         "count": 1
       },
       {
@@ -826,6 +838,10 @@
         "count": 1
       },
       {
+        "tag": "Synology MailPlus Server",
+        "count": 1
+      },
+      {
         "tag": "Tensei",
         "count": 1
       },
@@ -878,6 +894,10 @@
         "count": 1
       },
       {
+        "tag": "TYPO3 CMS",
+        "count": 1
+      },
+      {
         "tag": "Ultimate Member",
         "count": 1
       },
@@ -911,6 +931,10 @@
       },
       {
         "tag": "Webmin",
+        "count": 1
+      },
+      {
+        "tag": "Webshell",
         "count": 1
       },
       {
@@ -1023,11 +1047,11 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 318
+        "count": 321
       },
       {
         "tag": "应急响应",
-        "count": 24
+        "count": 26
       },
       {
         "tag": "漏洞原理",
@@ -1089,7 +1113,7 @@
       },
       {
         "tag": "RCE",
-        "count": 39
+        "count": 40
       },
       {
         "tag": "内存破坏",
@@ -1101,7 +1125,7 @@
       },
       {
         "tag": "越权访问",
-        "count": 24
+        "count": 25
       },
       {
         "tag": "命令注入",
@@ -1144,15 +1168,15 @@
         "count": 4
       },
       {
+        "tag": "信息泄露",
+        "count": 3
+      },
+      {
         "tag": "反序列化",
         "count": 2
       },
       {
         "tag": "密码学",
-        "count": 2
-      },
-      {
-        "tag": "信息泄露",
         "count": 2
       },
       {
@@ -1186,6 +1210,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1387,
+      "slug": "1387-cve-2026-13136-synology-mailplus-auth-bypass",
+      "title": "CVE-2026-13136（Synology MailPlus Server）：未授权任意文件读写的版本核对与暴露收敛",
+      "date": "2026-12-04",
+      "tags": [
+        "CVE分析",
+        "Synology MailPlus Server",
+        "越权访问",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Synology MailPlus Server 是运行在 DSM 上的自建邮件套件，常被中小企业直接暴露到公网。CVE-2026-13136 指出其远程服务存在授权校验错误（CWE-863）：未认证攻击者可通过网络读写 DSM 上的任意文…",
+      "words": 2143,
+      "readingMinutes": 7,
+      "file": "content/posts/1387-cve-2026-13136-synology-mailplus-auth-bypass.md"
+    },
+    {
+      "id": 1388,
+      "slug": "1388-cve-2026-115550-langflow-sandbox-escape",
+      "title": "CVE-2026-115550（IBM Langflow OSS）：AST 过滤器绕过导致进程内沙箱逃逸的排查与加固",
+      "date": "2026-12-04",
+      "tags": [
+        "CVE分析",
+        "Langflow",
+        "RCE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "IBM Langflow OSS 是可视化编排 LLM 应用的开源工具，自定义组件代码会在服务端进程内运行——这意味着“能编辑流程”在很多部署里等价于“能让服务器执行代码”。CVE-2026-115550（GitHub Advisory G…",
+      "words": 2304,
+      "readingMinutes": 8,
+      "file": "content/posts/1388-cve-2026-115550-langflow-sandbox-escape.md"
+    },
+    {
+      "id": 1389,
+      "slug": "1389-cve-2026-125160-typo3-form-upload-path-leak",
+      "title": "CVE-2026-125160（TYPO3 CMS）：表单上传路径泄露的在野漏洞排查与加固",
+      "date": "2026-12-04",
+      "tags": [
+        "CVE分析",
+        "TYPO3 CMS",
+        "信息泄露",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "TYPO3 CMS 的 Form Framework（ext:form）在文件上传失败时会把原始错误信息返回给前端用户，而错误信息里包含本应不可猜测的会话上传目录和服务器临时目录。攻击者据此可以确定自己上传文件的公网 URL；若表单允许上传…",
+      "words": 2239,
+      "readingMinutes": 7,
+      "file": "content/posts/1389-cve-2026-125160-typo3-form-upload-path-leak.md"
+    },
+    {
+      "id": 1390,
+      "slug": "1390-webshell-incident-response",
+      "title": "Webshell 入侵的排查与清理：从可疑文件到入口收敛的完整流程",
+      "date": "2026-12-04",
+      "tags": [
+        "应急响应",
+        "Webshell",
+        "取证",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Webshell 事件最忌讳“找到文件就删”。删除只能让告警消失，不能回答“怎么进来的、还留了什么、凭据有没有泄露”。本文给出一套在授权 Linux Web 服务器上可照着执行的排查流程：先保证据、再定范围、后找入口、最后清理与验证，配套可…",
+      "words": 2104,
+      "readingMinutes": 7,
+      "file": "content/posts/1390-webshell-incident-response.md"
+    },
+    {
+      "id": 1391,
+      "slug": "1391-egress-trace-and-block",
+      "title": "服务器异常外联的溯源与阻断：从一条连接告警到闭环处置",
+      "date": "2026-12-04",
+      "tags": [
+        "应急响应",
+        "外联",
+        "溯源",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "“服务器在往外连一个陌生 IP”是 SOC 里最常见的告警之一，也是最容易被误处置的一类：直接封 IP 看似解决了问题，实际上既不知道是谁在连、也不知道连了什么，几分钟后换个地址就回来了。本文给出一条可照着做的流程：确认连接真实性 → 定位…",
+      "words": 2143,
+      "readingMinutes": 7,
+      "file": "content/posts/1391-egress-trace-and-block.md"
+    },
     {
       "id": 1372,
       "slug": "1372-cve-2026-140097-vite-dev-server-rce",

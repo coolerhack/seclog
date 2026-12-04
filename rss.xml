@@ -5,6 +5,61 @@
     <description>网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘</description>
     <language>zh-CN</language>
     <item>
+      <title>CVE-2026-13136（Synology MailPlus Server）：未授权任意文件读写的版本核对与暴露收敛</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1387-cve-2026-13136-synology-mailplus-auth-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1387-cve-2026-13136-synology-mailplus-auth-bypass</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Synology MailPlus Server 是运行在 DSM 上的自建邮件套件，常被中小企业直接暴露到公网。CVE-2026-13136 指出其远程服务存在授权校验错误（CWE-863）：未认证攻击者可通过网络读写 DSM 上的任意文…</description>
+      <category>CVE分析</category>
+      <category>Synology MailPlus Server</category>
+      <category>越权访问</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-115550（IBM Langflow OSS）：AST 过滤器绕过导致进程内沙箱逃逸的排查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1388-cve-2026-115550-langflow-sandbox-escape</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1388-cve-2026-115550-langflow-sandbox-escape</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>IBM Langflow OSS 是可视化编排 LLM 应用的开源工具，自定义组件代码会在服务端进程内运行——这意味着“能编辑流程”在很多部署里等价于“能让服务器执行代码”。CVE-2026-115550（GitHub Advisory G…</description>
+      <category>CVE分析</category>
+      <category>Langflow</category>
+      <category>RCE</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-125160（TYPO3 CMS）：表单上传路径泄露的在野漏洞排查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1389-cve-2026-125160-typo3-form-upload-path-leak</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1389-cve-2026-125160-typo3-form-upload-path-leak</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>TYPO3 CMS 的 Form Framework（ext:form）在文件上传失败时会把原始错误信息返回给前端用户，而错误信息里包含本应不可猜测的会话上传目录和服务器临时目录。攻击者据此可以确定自己上传文件的公网 URL；若表单允许上传…</description>
+      <category>CVE分析</category>
+      <category>TYPO3 CMS</category>
+      <category>信息泄露</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>Webshell 入侵的排查与清理：从可疑文件到入口收敛的完整流程</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1390-webshell-incident-response</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1390-webshell-incident-response</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Webshell 事件最忌讳“找到文件就删”。删除只能让告警消失，不能回答“怎么进来的、还留了什么、凭据有没有泄露”。本文给出一套在授权 Linux Web 服务器上可照着执行的排查流程：先保证据、再定范围、后找入口、最后清理与验证，配套可…</description>
+      <category>应急响应</category>
+      <category>Webshell</category>
+      <category>取证</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>服务器异常外联的溯源与阻断：从一条连接告警到闭环处置</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1391-egress-trace-and-block</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1391-egress-trace-and-block</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>“服务器在往外连一个陌生 IP”是 SOC 里最常见的告警之一，也是最容易被误处置的一类：直接封 IP 看似解决了问题，实际上既不知道是谁在连、也不知道连了什么，几分钟后换个地址就回来了。本文给出一条可照着做的流程：确认连接真实性 → 定位…</description>
+      <category>应急响应</category>
+      <category>外联</category>
+      <category>溯源</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-140097（Vite）：开发服务器虚拟模块注入导致 RCE 的识别与加固</title>
       <link>https://coolerhack.github.io/seclog/#/post/1372-cve-2026-140097-vite-dev-server-rce</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1372-cve-2026-140097-vite-dev-server-rce</guid>
@@ -167,61 +222,6 @@
       <category>工具实战</category>
       <category>密码学</category>
       <category>OpenSSL</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-99362（NFS2ROOT）：内核 nfsd 预认证堆溢出的资产盘点与暴露收敛</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1362-cve-2026-99362-nfs2root-nfsd-heap-overflow</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1362-cve-2026-99362-nfs2root-nfsd-heap-overflow</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026 年 11 月，Linux 内核 NFS 服务端组件 nfsd 的一个预认证堆越界写入漏洞被广泛披露，编号 CVE-2026-99362，代号 NFS2ROOT。它的危险之处在于：只要主机运行 NFS 服务、启用 NFSv4.1/4…</description>
-      <category>CVE分析</category>
-      <category>Linux Kernel</category>
-      <category>内核堆溢出</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-137018：Enclave OS Mini 未验签 JWT 导致密钥导出巨洞的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1363-cve-2026-137018-enclave-os-mini-jwt-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1363-cve-2026-137018-enclave-os-mini-jwt-bypass</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>机密计算的目标是“即使宿主不可信，密钥也不该被拿走”。CVE-2026-137018 恰恰打在这个前提上：Privasys Enclave OS Mini 在非 wasm 构建中，OIDC 令牌的载荷被解析了，但签名没有验证；iss、aud…</description>
-      <category>CVE分析</category>
-      <category>Privasys Enclave OS Mini</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-138444：CHGNet 模型加载反序列化 RCE 的依赖排查与安全加载改造</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1364-cve-2026-138444-chgnet-insecure-deserialization</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1364-cve-2026-138444-chgnet-insecure-deserialization</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>在机器学习工程里，checkpoint 常被当成“数据”。但只要加载路径落到 pickle 系列反序列化上，模型文件就是可执行输入。CVE-2026-138444 就是一个典型例子：CHGNet 0.4.2 及更早版本的 CHGNet.fr…</description>
-      <category>CVE分析</category>
-      <category>CHGNet</category>
-      <category>反序列化RCE</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>Nginx 访问日志分析：从海量请求里揪出扫描与爆破</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1365-nginx-access-log-scan-bruteforce-analysis</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1365-nginx-access-log-scan-bruteforce-analysis</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>“日志都在，但看不过来”是很多站点的真实状态。扫描与爆破并不神秘：它们在访问日志里留下的痕迹很固定——高频单一来源、异常路径集合、 Apriori 不存在的 User-Agent、特定状态码组合与时间聚集。本文给出一套从原始 access.…</description>
-      <category>检测运营</category>
-      <category>日志分析</category>
-      <category>Nginx</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>Windows Event ID 溯源：4624/4688/4697 实战解读</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1366-windows-event-id-4624-4688-4697-tracing</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1366-windows-event-id-4624-4688-4697-tracing</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Windows 安全日志里，4624、4688、4697 分别回答三个问题：谁登进来了、进来后跑了什么、有没有留下持久化服务。单独看任何一条都容易误判；把三者按时间线拼起来，才是可用的攻击链证据。本文给出从审计策略开启、字段解读、Power…</description>
-      <category>检测运营</category>
-      <category>日志分析</category>
-      <category>Windows</category>
       <category>2026</category>
     </item>
 </channel></rss>
