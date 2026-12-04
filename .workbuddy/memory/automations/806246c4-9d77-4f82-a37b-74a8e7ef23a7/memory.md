@@ -100,3 +100,12 @@
 - 构建后 manifest 共 386 篇、最大 id 1386，tagGroups 含 CVE分析/工具实战；冒烟测试 36 通过 / 0 失败。
 - 已提交 d4107d6 并推送 GitHub 与 Gitee 双远程，三处 HEAD 一致，工作区干净。
 - 去重台账已更新，下次从 id 1387 开始。
+
+## 2026-12-04
+- 按规则不因当天已触发而跳过，仅做内容去重；新增 id 1387–1391（3 CVE + 2 周五「应急响应案例」栏目），与 manifest 386 篇历史及台账无重复。
+- CVE：CVE-2026-13136（Synology MailPlus Server 未授权任意文件读写，CVSS 3.1 10.0）、CVE-2026-115550（IBM Langflow OSS AST 过滤器绕过沙箱逃逸 RCE，CVSS 3.1 9.9）、CVE-2026-125160（TYPO3 CMS 表单上传路径泄露，CISA KEV，厂商确认在野），覆盖 NAS/网络设备、AI 编排平台、Web/CMS 三个技术栈。
+- 栏目：Webshell 入侵的排查与清理 / 服务器异常外联的溯源与阻断（backlog ⑤ 两条已标记 - [x]）。
+- 情报来源含 GitHub Advisory（GHSA-73mg-prh6-36jg、GHSA-8qpj-27x8-pwpq）、GitHub 公开情报仓库 cve-sentinel、Synology/IBM/TYPO3 厂商公告、CISA KEV、NVD 等；全部防御/教学导向，含自查命令、检测规则与授权声明，无武器化 EXP。
+- 构建后 manifest 共 391 篇、最大 id 1391，tagGroups 含 CVE分析/应急响应；冒烟测试 36 通过 / 0 失败。
+- 已提交 5a92a64（增稿）与 322f851（台账），GitHub 与 Gitee 双远程均推送成功，三处 HEAD 一致，工作区干净。
+- 去重台账已更新，下次从 id 1392 开始。
