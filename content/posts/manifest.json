@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T08:17:39.416Z",
-  "count": 391,
+  "generatedAt": "2026-12-04T08:25:14.208Z",
+  "count": 396,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 361
+        "count": 366
       }
     ],
     "其它": [
@@ -79,6 +79,10 @@
       },
       {
         "tag": "反序列化RCE",
+        "count": 2
+      },
+      {
+        "tag": "取证",
         "count": 2
       },
       {
@@ -162,11 +166,23 @@
         "count": 2
       },
       {
+        "tag": "钓鱼邮件",
+        "count": 1
+      },
+      {
         "tag": "告警降噪",
         "count": 1
       },
       {
         "tag": "检测工程",
+        "count": 1
+      },
+      {
+        "tag": "拒绝服务",
+        "count": 1
+      },
+      {
+        "tag": "勒索病毒",
         "count": 1
       },
       {
@@ -191,10 +207,6 @@
       },
       {
         "tag": "内网安全",
-        "count": 1
-      },
-      {
-        "tag": "取证",
         "count": 1
       },
       {
@@ -235,6 +247,10 @@
       },
       {
         "tag": "云安全",
+        "count": 1
+      },
+      {
+        "tag": "账号安全",
         "count": 1
       },
       {
@@ -342,6 +358,10 @@
         "count": 1
       },
       {
+        "tag": "CODESYS",
+        "count": 1
+      },
+      {
         "tag": "Copeland XWEB Pro",
         "count": 1
       },
@@ -379,6 +399,10 @@
       },
       {
         "tag": "EDR",
+        "count": 1
+      },
+      {
+        "tag": "Elasticsearch",
         "count": 1
       },
       {
@@ -607,6 +631,10 @@
       },
       {
         "tag": "Mongoose",
+        "count": 1
+      },
+      {
+        "tag": "Movable Type",
         "count": 1
       },
       {
@@ -1047,11 +1075,11 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 321
+        "count": 324
       },
       {
         "tag": "应急响应",
-        "count": 26
+        "count": 28
       },
       {
         "tag": "漏洞原理",
@@ -1117,7 +1145,7 @@
       },
       {
         "tag": "内存破坏",
-        "count": 37
+        "count": 38
       },
       {
         "tag": "认证绕过",
@@ -1129,7 +1157,7 @@
       },
       {
         "tag": "命令注入",
-        "count": 16
+        "count": 17
       },
       {
         "tag": "路径穿越",
@@ -1304,6 +1332,101 @@
       "words": 2143,
       "readingMinutes": 7,
       "file": "content/posts/1391-egress-trace-and-block.md"
+    },
+    {
+      "id": 1392,
+      "slug": "1392-cve-2026-125615-movable-type-mt-wizard-rce",
+      "title": "CVE-2026-125615（Movable Type）：安装向导 mt-wizard.cgi 未授权命令注入排查与加固",
+      "date": "2026-12-04",
+      "tags": [
+        "CVE分析",
+        "Movable Type",
+        "命令注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Movable Type 的安装向导脚本 mt-wizard.cgi 在处理特制请求时会把用户输入拼进操作系统命令执行，未登录的远程攻击者即可用它跑命令。Six Apart 于 2026-12-01 发布修复，并明确表示已观察到针对该漏洞的…",
+      "words": 2363,
+      "readingMinutes": 8,
+      "file": "content/posts/1392-cve-2026-125615-movable-type-mt-wizard-rce.md"
+    },
+    {
+      "id": 1393,
+      "slug": "1393-cve-2026-127148-codesys-control-oob-write",
+      "title": "CVE-2026-127148（CODESYS Control）：工控运行时未授权越界写 RCE 的排查与隔离",
+      "date": "2026-12-04",
+      "tags": [
+        "CVE分析",
+        "CODESYS",
+        "内存破坏",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "CODESYS Control 运行时处理在线服务（online services）报文的两个组件存在越界写漏洞：未经认证的攻击者只要能连上控制器的在线服务端口，就能发送特制报文在运行时进程里执行代码。CVSS 3.1 评分 9.8，影响 …",
+      "words": 2264,
+      "readingMinutes": 8,
+      "file": "content/posts/1393-cve-2026-127148-codesys-control-oob-write.md"
+    },
+    {
+      "id": 1394,
+      "slug": "1394-cve-2026-119150-elasticsearch-stack-overflow-dos",
+      "title": "CVE-2026-119150（Elasticsearch）：短语建议器递归栈溢出致节点退出的排查与加固",
+      "date": "2026-12-04",
+      "tags": [
+        "CVE分析",
+        "Elasticsearch",
+        "拒绝服务",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Elasticsearch 的 phrase suggester（短语建议器）在解析 tokenlimit 时只拒绝了小于等于 0 的取值，未设置上限。拥有读权限的认证用户提交一个超大的 tokenlimit，会让候选评分按 token 数…",
+      "words": 1929,
+      "readingMinutes": 6,
+      "file": "content/posts/1394-cve-2026-119150-elasticsearch-stack-overflow-dos.md"
+    },
+    {
+      "id": 1395,
+      "slug": "1395-ransomware-incident-response-and-decryptability",
+      "title": "勒索病毒应急处置与解密可能性评估：从隔离到能否恢复的完整流程",
+      "date": "2026-12-04",
+      "tags": [
+        "应急响应",
+        "勒索病毒",
+        "取证",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "勒索事件的处置目标不是\"立刻解密\"，而是先止血、保证据、判类型，再理性评估恢复路径。本文给出一条可照着做的流程：隔离与遏制 → 现场取证 → 识别家族与判定解密可能性 → 规划恢复 → 根因收敛与复盘，重点讲清楚\"什么时候有免费解密、什么时…",
+      "words": 2450,
+      "readingMinutes": 8,
+      "file": "content/posts/1395-ransomware-incident-response-and-decryptability.md"
+    },
+    {
+      "id": 1396,
+      "slug": "1396-phishing-email-account-compromise-response",
+      "title": "钓鱼邮件导致账号失陷的处置：从一封邮件到全线收口的流程",
+      "date": "2026-12-04",
+      "tags": [
+        "应急响应",
+        "钓鱼邮件",
+        "账号安全",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "\"同事点了一封邮件\"之后，真正的风险往往不是那台电脑，而是那个账号能碰到的一切：邮箱转发规则、OAuth 授权、MFA 设备、同账号登录的其他系统，以及它在内网里的横向位置。本文给出一条可照着做的处置流程：确认邮件与投递面 → 评估账号失陷…",
+      "words": 2260,
+      "readingMinutes": 8,
+      "file": "content/posts/1396-phishing-email-account-compromise-response.md"
     },
     {
       "id": 1372,

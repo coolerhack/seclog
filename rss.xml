@@ -60,6 +60,61 @@
       <category>2026</category>
     </item>
     <item>
+      <title>CVE-2026-125615（Movable Type）：安装向导 mt-wizard.cgi 未授权命令注入排查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1392-cve-2026-125615-movable-type-mt-wizard-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1392-cve-2026-125615-movable-type-mt-wizard-rce</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Movable Type 的安装向导脚本 mt-wizard.cgi 在处理特制请求时会把用户输入拼进操作系统命令执行，未登录的远程攻击者即可用它跑命令。Six Apart 于 2026-12-01 发布修复，并明确表示已观察到针对该漏洞的…</description>
+      <category>CVE分析</category>
+      <category>Movable Type</category>
+      <category>命令注入</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-127148（CODESYS Control）：工控运行时未授权越界写 RCE 的排查与隔离</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1393-cve-2026-127148-codesys-control-oob-write</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1393-cve-2026-127148-codesys-control-oob-write</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CODESYS Control 运行时处理在线服务（online services）报文的两个组件存在越界写漏洞：未经认证的攻击者只要能连上控制器的在线服务端口，就能发送特制报文在运行时进程里执行代码。CVSS 3.1 评分 9.8，影响 …</description>
+      <category>CVE分析</category>
+      <category>CODESYS</category>
+      <category>内存破坏</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-119150（Elasticsearch）：短语建议器递归栈溢出致节点退出的排查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1394-cve-2026-119150-elasticsearch-stack-overflow-dos</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1394-cve-2026-119150-elasticsearch-stack-overflow-dos</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Elasticsearch 的 phrase suggester（短语建议器）在解析 tokenlimit 时只拒绝了小于等于 0 的取值，未设置上限。拥有读权限的认证用户提交一个超大的 tokenlimit，会让候选评分按 token 数…</description>
+      <category>CVE分析</category>
+      <category>Elasticsearch</category>
+      <category>拒绝服务</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>勒索病毒应急处置与解密可能性评估：从隔离到能否恢复的完整流程</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1395-ransomware-incident-response-and-decryptability</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1395-ransomware-incident-response-and-decryptability</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>勒索事件的处置目标不是&quot;立刻解密&quot;，而是先止血、保证据、判类型，再理性评估恢复路径。本文给出一条可照着做的流程：隔离与遏制 → 现场取证 → 识别家族与判定解密可能性 → 规划恢复 → 根因收敛与复盘，重点讲清楚&quot;什么时候有免费解密、什么时…</description>
+      <category>应急响应</category>
+      <category>勒索病毒</category>
+      <category>取证</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>钓鱼邮件导致账号失陷的处置：从一封邮件到全线收口的流程</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1396-phishing-email-account-compromise-response</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1396-phishing-email-account-compromise-response</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&quot;同事点了一封邮件&quot;之后，真正的风险往往不是那台电脑，而是那个账号能碰到的一切：邮箱转发规则、OAuth 授权、MFA 设备、同账号登录的其他系统，以及它在内网里的横向位置。本文给出一条可照着做的处置流程：确认邮件与投递面 → 评估账号失陷…</description>
+      <category>应急响应</category>
+      <category>钓鱼邮件</category>
+      <category>账号安全</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-140097（Vite）：开发服务器虚拟模块注入导致 RCE 的识别与加固</title>
       <link>https://coolerhack.github.io/seclog/#/post/1372-cve-2026-140097-vite-dev-server-rce</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1372-cve-2026-140097-vite-dev-server-rce</guid>
@@ -167,61 +222,6 @@
       <category>工具实战</category>
       <category>OWASP ZAP</category>
       <category>自动化扫描</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-140409（ZITADEL）：Login V2 未授权内部函数调用的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1382-cve-2026-140409-zitadel-login-v2-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1382-cve-2026-140409-zitadel-login-v2-auth-bypass</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>ZITADEL 是开源的身份认证与访问管理（IAM）平台。CVE-2026-140409（GitHub Advisory Database 收录为 GHSA-mc75-f6mm-2949，厂商公告 GHSA-vg5j-vf6h-586m）指…</description>
-      <category>CVE分析</category>
-      <category>ZITADEL</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-140348（PraisonAI/aiui）：认证中间件只守 /api/ 前缀的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1383-cve-2026-140348-praisonai-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1383-cve-2026-140348-praisonai-auth-bypass</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>PraisonAI 是面向 LLM 的 Agent 编排框架，其 Web UI 由 pip 包 aiui 提供（praisonaiui.server）。CVE-2026-140348 指出：该应用的 AuthEnforcementMiddl…</description>
-      <category>CVE分析</category>
-      <category>PraisonAI</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-139877（mysql2）：NO_BACKSLASH_ESCAPES 下参数化查询失效的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1384-cve-2026-139877-mysql2-no-backslash-escapes-sqli</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1384-cve-2026-139877-mysql2-no-backslash-escapes-sqli</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>mysql2 是 Node.js 生态中使用量极大的 MySQL 客户端驱动。CVE-2026-139877（GHSA-f763-mv98-7rv9）指出：当 MySQL 服务端会话启用了 NOBACKSLASHESCAPES SQL 模式…</description>
-      <category>CVE分析</category>
-      <category>mysql2</category>
-      <category>SQL注入</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>SIEM 告警调查标准流程（SOP）：从一条告警到可结案的处置</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1385-siem-alert-investigation-sop</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1385-siem-alert-investigation-sop</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>SOC 里最消耗人的不是“没有告警”，而是“每条告警都从头想一遍怎么查”。SOP 的价值在于把调查动作固化为可复用的步骤：先验真、再定级、后溯源、最后处置与记录。本文给出一套可直接落地的告警调查标准流程，包含每一步的查询示例、判定标准与留痕…</description>
-      <category>工具实战</category>
-      <category>SIEM</category>
-      <category>SOC流程</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>密码学工程实践：对称加密、非对称加密与哈希的正确用法</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1386-cryptography-engineering-practices</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1386-cryptography-engineering-practices</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>密码学漏洞很少是“算法被攻破”，多数是“用错了方式”：用 MD5 存密码、用 ECB 模式加密、IV 复用、密钥硬编码、随机数可预测。本文从工程角度讲清三类原语（对称加密、非对称加密、哈希）各自解决什么问题、正确用法是什么，并给出可直接运行…</description>
-      <category>工具实战</category>
-      <category>密码学</category>
-      <category>OpenSSL</category>
       <category>2026</category>
     </item>
 </channel></rss>
