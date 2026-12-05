@@ -31,7 +31,7 @@
 - [x] SQL 注入全解一：报错注入与布尔盲注的判定流程 | SQL注入,MySQL,盲注
 - [x] SQL 注入全解二：时间盲注与堆叠查询的利用边界 | SQL注入,MySQL,堆叠查询
 - [x] SQL 注入全解三：常见 WAF 绕过手法与等价变形 | SQL注入,WAF,绕过
-- [ ] 文件包含入门：LFI/RFI 的判定与 php://filter 读源码 | 文件包含,LFI,PHP
+- [x] 文件包含入门：LFI/RFI 的判定与 php://filter 读源码 | 文件包含,LFI,PHP
 - [ ] 文件包含进阶：日志投毒、Session 包含与截断绕过 | 文件包含,日志投毒,PHP
 - [ ] 反序列化一：PHP __wakeup 绕过与 POP 链构造 | 反序列化,PHP,POP链
 - [ ] 反序列化二：Java CommonsCollections gadget 链逐层拆解 | 反序列化,Java,gadget
@@ -52,7 +52,7 @@
 - [ ] 云上日志分析：AWS CloudTrail 与 Azure Activity Log | 日志分析,云安全,CloudTrail
 - [x] 告警降噪一：告警指纹化与去重的实现思路 | 告警降噪,去重,SOC
 - [x] 告警降噪二：告警聚合与攻击链合并 | 告警降噪,聚合,SOC
-- [ ] 告警降噪三：风险打分模型（资产×漏洞×暴露面×情报） | 告警降噪,风险打分,SOC
+- [x] 告警降噪三：风险打分模型（资产×漏洞×暴露面×情报） | 告警降噪,风险打分,SOC
 - [ ] 告警降噪四：抑制规则与误报白名单的落地 | 告警降噪,误报,SOC
 - [x] Sigma 规则编写入门：从一条检测需求到可用规则 | Sigma,检测工程,SIEM
 - [ ] Suricata 规则实战：写一条完整的 CVE 检测规则 | Suricata,IDS,检测工程

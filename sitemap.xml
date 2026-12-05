@@ -55,6 +55,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1407-cve-2026-135458-ghes-lfs-ssrf</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1408-cve-2026-65840-fider-tenant-bypass</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1409-cve-2026-65429-nokia-sr-linux-auth-bypass</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1410-file-inclusion-lfi-rfi</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1411-alert-risk-scoring-model</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://coolerhack.github.io/seclog/#/post/1387-cve-2026-13136-synology-mailplus-auth-bypass</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>

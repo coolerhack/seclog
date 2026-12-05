@@ -60,6 +60,61 @@
       <category>2026</category>
     </item>
     <item>
+      <title>CVE-2026-135458（GitHub Enterprise Server）：Git LFS 校验路径穿越到 SSRF 的排查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1407-cve-2026-135458-ghes-lfs-ssrf</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1407-cve-2026-135458-ghes-lfs-ssrf</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>GitHub Enterprise Server（下称 GHES）把代码、工单、CI 与大量内部服务编排在同一台设备上，因此任何一个&quot;服务器代用户发起请求&quot;的功能都值得重点盯防。2026 年 12 月 4 至 5 日，NVD 收录了 GHE…</description>
+      <category>CVE分析</category>
+      <category>GitHub Enterprise Server</category>
+      <category>SSRF</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-65840（Fider）：多租户验证码密钥绕过导致的跨租户账户接管排查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1408-cve-2026-65840-fider-tenant-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1408-cve-2026-65840-fider-tenant-bypass</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>反馈门户（feedback portal）常被企业用来收集用户需求，多租户模式下多个客户/团队共用一套 Fider 实例，租户隔离就是最重要的安全边界。2026 年 12 月 3 日进入 GitHub Advisory Database 的…</description>
+      <category>CVE分析</category>
+      <category>Fider</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-65429（Nokia SR Linux）：SPIFFE-ID 场景下 JSON-RPC 认证绕过的排查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1409-cve-2026-65429-nokia-sr-linux-auth-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1409-cve-2026-65429-nokia-sr-linux-auth-bypass</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>数据中心的路由/交换机操作系统一旦在管理接口上出现认证绕过，往往意味着攻击者能直接拿到设备的最高权限。2026 年 12 月 1 日，Nokia 公开了 SR Linux 的 CVE-2026-65429：当系统配置了 SPIFFE-ID …</description>
+      <category>CVE分析</category>
+      <category>网络设备</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>文件包含入门：LFI/RFI 的判定与 php://filter 读源码的防御视角</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1410-file-inclusion-lfi-rfi</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1410-file-inclusion-lfi-rfi</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文件包含（File Inclusion）是 PHP 应用里最经典也最容易被忽视的一类问题：开发者把用户输入拼进 include/require 的路径，服务器就把&quot;读哪个文件、执行哪段代码&quot;的决定权交了出去。本文从防守方视角讲清楚 LFI（…</description>
+      <category>漏洞原理</category>
+      <category>文件包含</category>
+      <category>PHP</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>告警降噪三：风险打分模型（资产×漏洞×暴露面×情报）的可落地实现</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1411-alert-risk-scoring-model</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1411-alert-risk-scoring-model</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>告警降噪的前两篇讲了指纹去重（告警降噪一）与聚合/攻击链合并（告警降噪二）。这两步解决的是&quot;把多条重复告警合成一条&quot;，但合成之后仍然要回答一个关键问题：这一条值不值得现在处理？ 风险打分模型就是把&quot;资产重要性、漏洞严重性、暴露程度、外部情报…</description>
+      <category>检测运营</category>
+      <category>告警降噪</category>
+      <category>SOC</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-13136（Synology MailPlus Server）：未授权任意文件读写的版本核对与暴露收敛</title>
       <link>https://coolerhack.github.io/seclog/#/post/1387-cve-2026-13136-synology-mailplus-auth-bypass</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1387-cve-2026-13136-synology-mailplus-auth-bypass</guid>
@@ -167,61 +222,6 @@
       <category>应急响应</category>
       <category>钓鱼邮件</category>
       <category>账号安全</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-144292（DOMPurify）：SAFE_FOR_TEMPLATES 绕过导致模板注入 XSS 的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1397-cve-2026-144292-dompurify-safe-for-templates-xss</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1397-cve-2026-144292-dompurify-safe-for-templates-xss</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>前端把用户输入交给 DOMPurify 清洗、再把结果塞进 innerHTML 由 Vue/AngularJS 编译，是很多后台和评论区的常见做法。CVE-2026-144292 说明：即使开了 SAFEFORTEMPLATES: true…</description>
-      <category>CVE分析</category>
-      <category>DOMPurify</category>
-      <category>XSS</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-128050（Mirth Connect 等）：默认管理员凭据导致通道脚本执行的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1398-cve-2026-128050-mirth-connect-default-credentials</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1398-cve-2026-128050-mirth-connect-default-credentials</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>医疗集成平台负责把 HL7 消息、患者记录和检验结果在各临床系统之间搬运，一旦边界失守，攻击者拿到的不是一台普通服务器，而是临床数据流的中间节点。CISA 于 2026-12-01 发布 ICS 医疗公告 ICSMA-26-335-01，披…</description>
-      <category>CVE分析</category>
-      <category>Mirth Connect</category>
-      <category>默认凭据</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-108044（Weidmueller u-link VPN-Client）：提权路由服务未鉴权导致流量劫持的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1399-cve-2026-108044-weidmueller-u-link-vpn-route-hijack</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1399-cve-2026-108044-weidmueller-u-link-vpn-route-hijack</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>工业现场的 VPN 客户端往往被当成&quot;网络通道&quot;而非&quot;攻击面&quot;。CERT@VDE 于 2026-12-01 发布 VDE-2026-120，披露 Weidmueller u-link VPN-Client 多个漏洞，其中 CVE-2026-…</description>
-      <category>CVE分析</category>
-      <category>Weidmueller</category>
-      <category>路由劫持</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>数据库被拖库的取证与加固：从异常导出到收口的完整流程</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1400-database-exfiltration-forensics-and-hardening</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1400-database-exfiltration-forensics-and-hardening</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>拖库事件的价值判断不在于&quot;表被读了多少行&quot;，而在于三件事：数据到底出没出网、入口在哪里、还能不能堵上。很多团队一发现异常查询就急着重启数据库或改账号口令，结果把审计日志和临时文件一起抹掉，最后既说不清影响范围也定不了责。本文给出一条可照着做…</description>
-      <category>应急响应</category>
-      <category>数据库</category>
-      <category>取证</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>云服务器被植入后门的完整排查：从异常告警到收口重建</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1401-cloud-server-backdoor-investigation</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1401-cloud-server-backdoor-investigation</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>云主机被植入后门后，最常见的错误是&quot;删掉那个可疑文件就当没事了&quot;。后门从来不是孤立文件：它伴随着持久化的计划任务、被替换的系统二进制、新增的 SSH 公钥、被改的安全组，甚至云端 IAM 密钥的滥用。只删文件不改凭据，几小时内就会被重新打进…</description>
-      <category>应急响应</category>
-      <category>云安全</category>
-      <category>后门</category>
       <category>2026</category>
     </item>
 </channel></rss>

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T04:47:10.199Z",
-  "count": 406,
+  "generatedAt": "2026-12-05T04:54:43.015Z",
+  "count": 411,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 376
+        "count": 381
       }
     ],
     "其它": [
@@ -40,6 +40,10 @@
       {
         "tag": "ToolJet",
         "count": 4
+      },
+      {
+        "tag": "告警降噪",
+        "count": 3
       },
       {
         "tag": "路径遍历组件",
@@ -90,11 +94,11 @@
         "count": 2
       },
       {
-        "tag": "告警降噪",
+        "tag": "溯源",
         "count": 2
       },
       {
-        "tag": "溯源",
+        "tag": "文件包含",
         "count": 2
       },
       {
@@ -167,6 +171,10 @@
       },
       {
         "tag": "Smart Slider 3",
+        "count": 2
+      },
+      {
+        "tag": "SOC",
         "count": 2
       },
       {
@@ -259,10 +267,6 @@
       },
       {
         "tag": "网络安全",
-        "count": 1
-      },
-      {
-        "tag": "文件包含",
         "count": 1
       },
       {
@@ -466,6 +470,10 @@
         "count": 1
       },
       {
+        "tag": "Fider",
+        "count": 1
+      },
+      {
         "tag": "FOG Project",
         "count": 1
       },
@@ -499,6 +507,10 @@
       },
       {
         "tag": "Git Diff",
+        "count": 1
+      },
+      {
+        "tag": "GitHub Enterprise Server",
         "count": 1
       },
       {
@@ -746,6 +758,10 @@
         "count": 1
       },
       {
+        "tag": "PHP",
+        "count": 1
+      },
+      {
         "tag": "Piscina",
         "count": 1
       },
@@ -851,10 +867,6 @@
       },
       {
         "tag": "Sneeit Framework",
-        "count": 1
-      },
-      {
-        "tag": "SOC",
         "count": 1
       },
       {
@@ -1040,12 +1052,12 @@
     ],
     "厂商/产品": [
       {
-        "tag": "Node.js",
+        "tag": "网络设备",
         "count": 4
       },
       {
-        "tag": "网络设备",
-        "count": 3
+        "tag": "Node.js",
+        "count": 4
       },
       {
         "tag": "中间件",
@@ -1123,7 +1135,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 330
+        "count": 333
       },
       {
         "tag": "应急响应",
@@ -1131,11 +1143,11 @@
       },
       {
         "tag": "检测运营",
-        "count": 20
+        "count": 21
       },
       {
         "tag": "漏洞原理",
-        "count": 20
+        "count": 21
       },
       {
         "tag": "工具实战",
@@ -1197,7 +1209,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 34
+        "count": 36
       },
       {
         "tag": "越权访问",
@@ -1217,7 +1229,7 @@
       },
       {
         "tag": "SSRF",
-        "count": 8
+        "count": 9
       },
       {
         "tag": "Web安全",
@@ -1380,6 +1392,101 @@
       "words": 2228,
       "readingMinutes": 7,
       "file": "content/posts/1406-alert-correlation-attack-chain.md"
+    },
+    {
+      "id": 1407,
+      "slug": "1407-cve-2026-135458-ghes-lfs-ssrf",
+      "title": "CVE-2026-135458（GitHub Enterprise Server）：Git LFS 校验路径穿越到 SSRF 的排查与加固",
+      "date": "2026-12-05",
+      "tags": [
+        "CVE分析",
+        "GitHub Enterprise Server",
+        "SSRF",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "GitHub Enterprise Server（下称 GHES）把代码、工单、CI 与大量内部服务编排在同一台设备上，因此任何一个\"服务器代用户发起请求\"的功能都值得重点盯防。2026 年 12 月 4 至 5 日，NVD 收录了 GHE…",
+      "words": 2140,
+      "readingMinutes": 7,
+      "file": "content/posts/1407-cve-2026-135458-ghes-lfs-ssrf.md"
+    },
+    {
+      "id": 1408,
+      "slug": "1408-cve-2026-65840-fider-tenant-bypass",
+      "title": "CVE-2026-65840（Fider）：多租户验证码密钥绕过导致的跨租户账户接管排查与加固",
+      "date": "2026-12-05",
+      "tags": [
+        "CVE分析",
+        "Fider",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "反馈门户（feedback portal）常被企业用来收集用户需求，多租户模式下多个客户/团队共用一套 Fider 实例，租户隔离就是最重要的安全边界。2026 年 12 月 3 日进入 GitHub Advisory Database 的…",
+      "words": 1948,
+      "readingMinutes": 6,
+      "file": "content/posts/1408-cve-2026-65840-fider-tenant-bypass.md"
+    },
+    {
+      "id": 1409,
+      "slug": "1409-cve-2026-65429-nokia-sr-linux-auth-bypass",
+      "title": "CVE-2026-65429（Nokia SR Linux）：SPIFFE-ID 场景下 JSON-RPC 认证绕过的排查与加固",
+      "date": "2026-12-05",
+      "tags": [
+        "CVE分析",
+        "网络设备",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "数据中心的路由/交换机操作系统一旦在管理接口上出现认证绕过，往往意味着攻击者能直接拿到设备的最高权限。2026 年 12 月 1 日，Nokia 公开了 SR Linux 的 CVE-2026-65429：当系统配置了 SPIFFE-ID …",
+      "words": 1864,
+      "readingMinutes": 6,
+      "file": "content/posts/1409-cve-2026-65429-nokia-sr-linux-auth-bypass.md"
+    },
+    {
+      "id": 1410,
+      "slug": "1410-file-inclusion-lfi-rfi",
+      "title": "文件包含入门：LFI/RFI 的判定与 php://filter 读源码的防御视角",
+      "date": "2026-12-05",
+      "tags": [
+        "漏洞原理",
+        "文件包含",
+        "PHP",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "文件包含（File Inclusion）是 PHP 应用里最经典也最容易被忽视的一类问题：开发者把用户输入拼进 include/require 的路径，服务器就把\"读哪个文件、执行哪段代码\"的决定权交了出去。本文从防守方视角讲清楚 LFI（…",
+      "words": 2206,
+      "readingMinutes": 7,
+      "file": "content/posts/1410-file-inclusion-lfi-rfi.md"
+    },
+    {
+      "id": 1411,
+      "slug": "1411-alert-risk-scoring-model",
+      "title": "告警降噪三：风险打分模型（资产×漏洞×暴露面×情报）的可落地实现",
+      "date": "2026-12-05",
+      "tags": [
+        "检测运营",
+        "告警降噪",
+        "SOC",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "告警降噪的前两篇讲了指纹去重（告警降噪一）与聚合/攻击链合并（告警降噪二）。这两步解决的是\"把多条重复告警合成一条\"，但合成之后仍然要回答一个关键问题：这一条值不值得现在处理？ 风险打分模型就是把\"资产重要性、漏洞严重性、暴露程度、外部情报…",
+      "words": 2162,
+      "readingMinutes": 7,
+      "file": "content/posts/1411-alert-risk-scoring-model.md"
     },
     {
       "id": 1387,
