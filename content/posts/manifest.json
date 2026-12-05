@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T08:56:40.692Z",
-  "count": 401,
+  "generatedAt": "2026-12-05T04:47:10.199Z",
+  "count": 406,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 371
+        "count": 376
       }
     ],
     "其它": [
@@ -58,6 +58,10 @@
         "count": 3
       },
       {
+        "tag": "LLM",
+        "count": 3
+      },
+      {
         "tag": "Mitel OpenScape 4000",
         "count": 3
       },
@@ -83,6 +87,10 @@
       },
       {
         "tag": "反序列化RCE",
+        "count": 2
+      },
+      {
+        "tag": "告警降噪",
         "count": 2
       },
       {
@@ -134,15 +142,15 @@
         "count": 2
       },
       {
-        "tag": "LLM",
-        "count": 2
-      },
-      {
         "tag": "Nmap",
         "count": 2
       },
       {
         "tag": "Obsidian Tc",
+        "count": 2
+      },
+      {
+        "tag": "Prompt注入",
         "count": 2
       },
       {
@@ -171,10 +179,6 @@
       },
       {
         "tag": "钓鱼邮件",
-        "count": 1
-      },
-      {
-        "tag": "告警降噪",
         "count": 1
       },
       {
@@ -266,6 +270,10 @@
         "count": 1
       },
       {
+        "tag": "越界写",
+        "count": 1
+      },
+      {
         "tag": "账号安全",
         "count": 1
       },
@@ -307,6 +315,10 @@
       },
       {
         "tag": "Argv Parser",
+        "count": 1
+      },
+      {
+        "tag": "ARTEX",
         "count": 1
       },
       {
@@ -475,6 +487,10 @@
       },
       {
         "tag": "Genetec Security Center",
+        "count": 1
+      },
+      {
+        "tag": "Ghost",
         "count": 1
       },
       {
@@ -766,10 +782,6 @@
         "count": 1
       },
       {
-        "tag": "Prompt注入",
-        "count": 1
-      },
-      {
         "tag": "Proxy Addr",
         "count": 1
       },
@@ -839,6 +851,10 @@
       },
       {
         "tag": "Sneeit Framework",
+        "count": 1
+      },
+      {
+        "tag": "SOC",
         "count": 1
       },
       {
@@ -959,6 +975,10 @@
       },
       {
         "tag": "Vite",
+        "count": 1
+      },
+      {
+        "tag": "VMware",
         "count": 1
       },
       {
@@ -1103,19 +1123,19 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 327
+        "count": 330
       },
       {
         "tag": "应急响应",
         "count": 30
       },
       {
-        "tag": "漏洞原理",
+        "tag": "检测运营",
         "count": 20
       },
       {
-        "tag": "检测运营",
-        "count": 19
+        "tag": "漏洞原理",
+        "count": 20
       },
       {
         "tag": "工具实战",
@@ -1123,7 +1143,7 @@
       },
       {
         "tag": "AI安全",
-        "count": 4
+        "count": 5
       },
       {
         "tag": "渗透测试",
@@ -1177,7 +1197,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 32
+        "count": 34
       },
       {
         "tag": "越权访问",
@@ -1266,6 +1286,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1402,
+      "slug": "1402-cve-2026-140406-ghost-brute-force-bypass",
+      "title": "CVE-2026-140406（Ghost）：并发请求绕过暴力破解防护的排查与加固",
+      "date": "2026-12-05",
+      "tags": [
+        "CVE分析",
+        "Ghost",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "自托管博客/CMS 的后台登录往往是唯一一道门。Ghost 官方在 2026 年 11 月发布安全公告 GHSA-fxxr-gqx3-p253，NVD 于 12 月 1 日收录为 CVE-2026-140406：暴力破解防护在并发请求下可被…",
+      "words": 1910,
+      "readingMinutes": 6,
+      "file": "content/posts/1402-cve-2026-140406-ghost-brute-force-bypass.md"
+    },
+    {
+      "id": 1403,
+      "slug": "1403-cve-2026-123910-esxi-iofilter-heap-oob-write",
+      "title": "CVE-2026-123910（VMware ESXi）：I/O Filter 服务堆越界写入的排查与加固",
+      "date": "2026-12-05",
+      "tags": [
+        "CVE分析",
+        "VMware",
+        "越界写",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Broadcom 于 2026-11-24 发布 VMSA-2026-0011（12-02 更新），覆盖 23 个 VMware 漏洞。其中 CVE-2026-123910 是 ESXi I/O Filter 服务中的堆越界写入，CVSS …",
+      "words": 1841,
+      "readingMinutes": 6,
+      "file": "content/posts/1403-cve-2026-123910-esxi-iofilter-heap-oob-write.md"
+    },
+    {
+      "id": 1404,
+      "slug": "1404-cve-2026-140422-artex-first-run-auth-bypass",
+      "title": "CVE-2026-140422（ARTEX）：未初始化实例首启接口未鉴权接管管理员的排查与加固",
+      "date": "2026-12-05",
+      "tags": [
+        "CVE分析",
+        "ARTEX",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "ARTEX 是一款把大模型、MCP Server 与任务凭据集中管理的开源工具，也因此成为高价值凭据仓库。GitHub Advisory Database 于 2026-11-05 收录厂商公告 GHSA-q4j5-2wwq-gmq5，NV…",
+      "words": 1948,
+      "readingMinutes": 6,
+      "file": "content/posts/1404-cve-2026-140422-artex-first-run-auth-bypass.md"
+    },
+    {
+      "id": 1405,
+      "slug": "1405-prompt-injection-indirect-web-doc",
+      "title": "Prompt 注入全解二：间接注入（网页/文档藏指令）的识别与防护落地",
+      "date": "2026-12-05",
+      "tags": [
+        "AI安全",
+        "Prompt注入",
+        "LLM",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "直接注入是用户自己在对话框里写\"忽略上面的指令\"；间接注入则是把指令藏进 AI 会去读取的外部内容——网页、PDF、邮件、工单、代码注释、RAG 知识库文档。后者更危险，因为内容来自\"看起来可信\"的数据源，用户本人并没有输入任何恶意文字。本…",
+      "words": 2596,
+      "readingMinutes": 9,
+      "file": "content/posts/1405-prompt-injection-indirect-web-doc.md"
+    },
+    {
+      "id": 1406,
+      "slug": "1406-alert-correlation-attack-chain",
+      "title": "告警降噪二：告警聚合与攻击链合并的可落地实现",
+      "date": "2026-12-05",
+      "tags": [
+        "检测运营",
+        "告警降噪",
+        "SOC",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "上一篇讲了告警指纹化与去重：同一条规则、同一实体、同一时间窗内的重复事件压成一条。但安全运营真正的痛点往往是另一面——一次攻击会触发几十条不同规则的告警，分散在不同分析员手里，谁都看不出它们属于同一条攻击链。本文给出一套可照着做的聚合方案：…",
+      "words": 2228,
+      "readingMinutes": 7,
+      "file": "content/posts/1406-alert-correlation-attack-chain.md"
+    },
     {
       "id": 1387,
       "slug": "1387-cve-2026-13136-synology-mailplus-auth-bypass",

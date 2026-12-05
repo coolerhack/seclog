@@ -51,7 +51,7 @@
 - [x] Linux auth.log 与 systemd journal 的入侵痕迹排查 | 日志分析,Linux,auth.log
 - [ ] 云上日志分析：AWS CloudTrail 与 Azure Activity Log | 日志分析,云安全,CloudTrail
 - [x] 告警降噪一：告警指纹化与去重的实现思路 | 告警降噪,去重,SOC
-- [ ] 告警降噪二：告警聚合与攻击链合并 | 告警降噪,聚合,SOC
+- [x] 告警降噪二：告警聚合与攻击链合并 | 告警降噪,聚合,SOC
 - [ ] 告警降噪三：风险打分模型（资产×漏洞×暴露面×情报） | 告警降噪,风险打分,SOC
 - [ ] 告警降噪四：抑制规则与误报白名单的落地 | 告警降噪,误报,SOC
 - [x] Sigma 规则编写入门：从一条检测需求到可用规则 | Sigma,检测工程,SIEM
@@ -83,7 +83,7 @@
 ## ④ AI 安全（标签：AI安全）
 
 - [x] Prompt 注入全解一：直接注入与指令覆盖 | Prompt注入,LLM,AI安全
-- [ ] Prompt 注入全解二：间接注入（网页/文档藏指令） | Prompt注入,间接注入,AI安全
+- [x] Prompt 注入全解二：间接注入（网页/文档藏指令） | Prompt注入,间接注入,AI安全
 - [ ] Prompt 注入全解三：多轮对话与编码绕过 | Prompt注入,绕过,AI安全
 - [ ] 大模型越狱手法与防护机制的原理 | 越狱,LLM,AI安全
 - [ ] MCP 与 Agent 工具链安全：权限过大与工具投毒 | MCP,Agent,工具链
