@@ -144,3 +144,12 @@
 - 情报来源含 NVD、GitHub 官方发行说明、GitHub Advisory（GHSA-vxjw-gv4f-vq58）、Nokia 官方公告，并检索 GitHub 公开 PoC 索引仓库；全部防御/教学导向，无武器化 EXP。
 - 构建后 manifest 共 411 篇、最大 id 1411，tagGroups 含 CVE分析/漏洞原理/检测运营；Python 示例语法校验通过；冒烟测试 36 通过 / 0 失败。
 - 去重台账已更新，下次从 id 1412 开始。
+
+## 2026-12-06
+- 不按日期跳过，仅做内容去重；周日自由选题；新增 id 1412–1416（3 CVE + 2 栏目），与 manifest 411 篇/320 个历史 CVE 及台账无重复。
+- CVE：CVE-2026-139934（Azure APIM Classic 未授权管理操作，CISA KEV）、CVE-2026-137289（HPE COP API 不安全反序列化认证绕过，GHSA-9mwf-jxpr-w34m）、CVE-2026-142650（Laravel PostgreSQL JSON 路径未转义 SQLi，GHSA-hmj2-jgmw-v4m4）。
+- 栏目：如何验证你的 WAF 真的生效：十个测试用例（工具实战）；云上日志分析：AWS CloudTrail 与 Azure Activity Log（检测运营）。backlog 两条已标记 - [x]。
+- 情报来源含 GitHub Advisory / laravel/framework 官方公告与修复 PR、NVD、HPE HPESBNW05189、MSRC/CISA KEV 转述与安全厂商分析。全部防御导向，含自查命令/检测规则/修复与授权声明，无武器化 EXP。
+- 构建后 manifest 共 416 篇、最大 id 1416，tagGroups 含 CVE分析/工具实战/检测运营；冒烟测试 36 通过 / 0 失败。
+- 已提交 b5aed7a 并推送 GitHub 与 Gitee 双远程，三处 HEAD 一致，工作区干净。
+- 去重台账已更新，下次从 id 1417 开始。
