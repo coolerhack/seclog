@@ -49,7 +49,7 @@
 - [x] Nginx 访问日志分析：从海量请求里揪出扫描与爆破 | 日志分析,Nginx,grep
 - [x] Windows Event ID 溯源：4624/4688/4697 实战解读 | 日志分析,Windows,EventID
 - [x] Linux auth.log 与 systemd journal 的入侵痕迹排查 | 日志分析,Linux,auth.log
-- [ ] 云上日志分析：AWS CloudTrail 与 Azure Activity Log | 日志分析,云安全,CloudTrail
+- [x] 云上日志分析：AWS CloudTrail 与 Azure Activity Log | 日志分析,云安全,CloudTrail
 - [x] 告警降噪一：告警指纹化与去重的实现思路 | 告警降噪,去重,SOC
 - [x] 告警降噪二：告警聚合与攻击链合并 | 告警降噪,聚合,SOC
 - [x] 告警降噪三：风险打分模型（资产×漏洞×暴露面×情报） | 告警降噪,风险打分,SOC
@@ -65,7 +65,7 @@
 ## ③ 工具与实战（标签：工具实战）
 
 - [x] WAF 规则调优：误报处理与虚拟补丁部署 | WAF,规则调优,防护
-- [ ] 如何验证你的 WAF 真的生效：十个测试用例 | WAF,测试,防护
+- [x] 如何验证你的 WAF 真的生效：十个测试用例 | WAF,测试,防护
 - [x] Suricata IDS 部署与规则管理入门 | Suricata,IDS,部署
 - [x] EDR 告警调查：从一条可疑进程告警开始的溯源 | EDR,溯源,终端安全
 - [x] SIEM 告警调查标准流程（SOP） | SIEM,SOC,流程

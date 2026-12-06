@@ -5,6 +5,61 @@
     <description>网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘</description>
     <language>zh-CN</language>
     <item>
+      <title>CVE-2026-139934（Azure API Management）：Classic 实例未授权管理操作与凭据轮换</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1412-cve-2026-139934-azure-apim-auth-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1412-cve-2026-139934-azure-apim-auth-bypass</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>托管服务没有&quot;版本号&quot;可看，但它一样会进 CISA KEV。CVE-2026-139934 影响 Azure API Management（APIM）的 Classic 实例：未经身份验证的远程攻击者可发送构造请求执行管理操作，且范围包含密…</description>
+      <category>CVE分析</category>
+      <category>云基础设施</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-137289（HPE Networking Central On-Premises）：API 不安全反序列化绕过认证的排查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1413-cve-2026-137289-hpe-cop-insecure-deserialization</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1413-cve-2026-137289-hpe-cop-insecure-deserialization</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>网络设备管理平台是典型的&quot;高价值管理面&quot;：它手里握着交换机、AP、网关的实时配置与密钥。HPE Networking Central On-Premises（COP）在 2026-12-01 的安全公告 HPESBNW05189 中一次修复…</description>
+      <category>CVE分析</category>
+      <category>网络设备</category>
+      <category>反序列化</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-142650（Laravel）：PostgreSQL JSON 路径未转义导致 SQL 注入的代码审计与修复</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1414-cve-2026-142650-laravel-postgres-json-path-sqli</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1414-cve-2026-142650-laravel-postgres-json-path-sqli</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>参数绑定用得好，为什么还会 SQL 注入？CVE-2026-142650 给出的答案是：注入点不在&quot;值&quot;，而在标识符/JSON 路径片段。Laravel 的 PostgreSQL 查询语法在编译非原生 Query Builder API 时…</description>
+      <category>CVE分析</category>
+      <category>Laravel</category>
+      <category>SQL注入</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>如何验证你的 WAF 真的生效：十个测试用例</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1415-waf-effectiveness-ten-test-cases</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1415-waf-effectiveness-ten-test-cases</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&quot;WAF 已开启&quot;不等于&quot;WAF 正在生效&quot;。规则处于观察模式、源站 IP 绕过 CDN、日志没开、告警没接线——任意一环掉链子，仪表盘上的绿色都只是错觉。本文给出十个防御验证用例：全部使用无害标记串（如 SECLOG-CANARY），不依…</description>
+      <category>工具实战</category>
+      <category>WAF</category>
+      <category>测试</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>云上日志分析：AWS CloudTrail 与 Azure Activity Log</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1416-cloud-log-analysis-cloudtrail-azure-activity-log</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1416-cloud-log-analysis-cloudtrail-azure-activity-log</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>云上没有 /var/log/auth.log，但这不代表&quot;没有日志&quot;。AWS CloudTrail 记录账号与控制面 API 调用，Azure Activity Log 记录订阅级管理操作；两者都是回答&quot;谁在什么时候改了什么&quot;的第一手证据。…</description>
+      <category>检测运营</category>
+      <category>云日志</category>
+      <category>CloudTrail</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-140406（Ghost）：并发请求绕过暴力破解防护的排查与加固</title>
       <link>https://coolerhack.github.io/seclog/#/post/1402-cve-2026-140406-ghost-brute-force-bypass</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1402-cve-2026-140406-ghost-brute-force-bypass</guid>
@@ -167,61 +222,6 @@
       <category>应急响应</category>
       <category>外联</category>
       <category>溯源</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-125615（Movable Type）：安装向导 mt-wizard.cgi 未授权命令注入排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1392-cve-2026-125615-movable-type-mt-wizard-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1392-cve-2026-125615-movable-type-mt-wizard-rce</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Movable Type 的安装向导脚本 mt-wizard.cgi 在处理特制请求时会把用户输入拼进操作系统命令执行，未登录的远程攻击者即可用它跑命令。Six Apart 于 2026-12-01 发布修复，并明确表示已观察到针对该漏洞的…</description>
-      <category>CVE分析</category>
-      <category>Movable Type</category>
-      <category>命令注入</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-127148（CODESYS Control）：工控运行时未授权越界写 RCE 的排查与隔离</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1393-cve-2026-127148-codesys-control-oob-write</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1393-cve-2026-127148-codesys-control-oob-write</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>CODESYS Control 运行时处理在线服务（online services）报文的两个组件存在越界写漏洞：未经认证的攻击者只要能连上控制器的在线服务端口，就能发送特制报文在运行时进程里执行代码。CVSS 3.1 评分 9.8，影响 …</description>
-      <category>CVE分析</category>
-      <category>CODESYS</category>
-      <category>内存破坏</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-119150（Elasticsearch）：短语建议器递归栈溢出致节点退出的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1394-cve-2026-119150-elasticsearch-stack-overflow-dos</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1394-cve-2026-119150-elasticsearch-stack-overflow-dos</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Elasticsearch 的 phrase suggester（短语建议器）在解析 tokenlimit 时只拒绝了小于等于 0 的取值，未设置上限。拥有读权限的认证用户提交一个超大的 tokenlimit，会让候选评分按 token 数…</description>
-      <category>CVE分析</category>
-      <category>Elasticsearch</category>
-      <category>拒绝服务</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>勒索病毒应急处置与解密可能性评估：从隔离到能否恢复的完整流程</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1395-ransomware-incident-response-and-decryptability</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1395-ransomware-incident-response-and-decryptability</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>勒索事件的处置目标不是&quot;立刻解密&quot;，而是先止血、保证据、判类型，再理性评估恢复路径。本文给出一条可照着做的流程：隔离与遏制 → 现场取证 → 识别家族与判定解密可能性 → 规划恢复 → 根因收敛与复盘，重点讲清楚&quot;什么时候有免费解密、什么时…</description>
-      <category>应急响应</category>
-      <category>勒索病毒</category>
-      <category>取证</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>钓鱼邮件导致账号失陷的处置：从一封邮件到全线收口的流程</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1396-phishing-email-account-compromise-response</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1396-phishing-email-account-compromise-response</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>&quot;同事点了一封邮件&quot;之后，真正的风险往往不是那台电脑，而是那个账号能碰到的一切：邮箱转发规则、OAuth 授权、MFA 设备、同账号登录的其他系统，以及它在内网里的横向位置。本文给出一条可照着做的处置流程：确认邮件与投递面 → 评估账号失陷…</description>
-      <category>应急响应</category>
-      <category>钓鱼邮件</category>
-      <category>账号安全</category>
       <category>2026</category>
     </item>
 </channel></rss>

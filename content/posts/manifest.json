@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T04:54:43.015Z",
-  "count": 411,
+  "generatedAt": "2026-12-06T13:24:47.196Z",
+  "count": 416,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 381
+        "count": 386
       }
     ],
     "其它": [
@@ -39,6 +39,10 @@
       },
       {
         "tag": "ToolJet",
+        "count": 4
+      },
+      {
+        "tag": "WAF",
         "count": 4
       },
       {
@@ -83,10 +87,6 @@
       },
       {
         "tag": "Tenda RX3",
-        "count": 3
-      },
-      {
-        "tag": "WAF",
         "count": 3
       },
       {
@@ -186,6 +186,10 @@
         "count": 2
       },
       {
+        "tag": "测试",
+        "count": 1
+      },
+      {
         "tag": "钓鱼邮件",
         "count": 1
       },
@@ -275,6 +279,10 @@
       },
       {
         "tag": "越界写",
+        "count": 1
+      },
+      {
+        "tag": "云日志",
         "count": 1
       },
       {
@@ -383,6 +391,10 @@
       },
       {
         "tag": "Client",
+        "count": 1
+      },
+      {
+        "tag": "CloudTrail",
         "count": 1
       },
       {
@@ -599,6 +611,10 @@
       },
       {
         "tag": "LaraDashboard",
+        "count": 1
+      },
+      {
+        "tag": "Laravel",
         "count": 1
       },
       {
@@ -1053,7 +1069,7 @@
     "厂商/产品": [
       {
         "tag": "网络设备",
-        "count": 4
+        "count": 5
       },
       {
         "tag": "Node.js",
@@ -1066,6 +1082,10 @@
       {
         "tag": "Windows",
         "count": 3
+      },
+      {
+        "tag": "云基础设施",
+        "count": 2
       },
       {
         "tag": "终端安全",
@@ -1093,10 +1113,6 @@
       },
       {
         "tag": "虚拟化",
-        "count": 1
-      },
-      {
-        "tag": "云基础设施",
         "count": 1
       },
       {
@@ -1135,7 +1151,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 333
+        "count": 336
       },
       {
         "tag": "应急响应",
@@ -1143,7 +1159,7 @@
       },
       {
         "tag": "检测运营",
-        "count": 21
+        "count": 22
       },
       {
         "tag": "漏洞原理",
@@ -1151,7 +1167,7 @@
       },
       {
         "tag": "工具实战",
-        "count": 16
+        "count": 17
       },
       {
         "tag": "AI安全",
@@ -1209,7 +1225,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 36
+        "count": 37
       },
       {
         "tag": "越权访问",
@@ -1225,7 +1241,7 @@
       },
       {
         "tag": "SQL注入",
-        "count": 9
+        "count": 10
       },
       {
         "tag": "SSRF",
@@ -1256,12 +1272,12 @@
         "count": 4
       },
       {
-        "tag": "信息泄露",
+        "tag": "反序列化",
         "count": 3
       },
       {
-        "tag": "反序列化",
-        "count": 2
+        "tag": "信息泄露",
+        "count": 3
       },
       {
         "tag": "密码学",
@@ -1298,6 +1314,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1412,
+      "slug": "1412-cve-2026-139934-azure-apim-auth-bypass",
+      "title": "CVE-2026-139934（Azure API Management）：Classic 实例未授权管理操作与凭据轮换",
+      "date": "2026-12-06",
+      "tags": [
+        "CVE分析",
+        "云基础设施",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "托管服务没有\"版本号\"可看，但它一样会进 CISA KEV。CVE-2026-139934 影响 Azure API Management（APIM）的 Classic 实例：未经身份验证的远程攻击者可发送构造请求执行管理操作，且范围包含密…",
+      "words": 1907,
+      "readingMinutes": 6,
+      "file": "content/posts/1412-cve-2026-139934-azure-apim-auth-bypass.md"
+    },
+    {
+      "id": 1413,
+      "slug": "1413-cve-2026-137289-hpe-cop-insecure-deserialization",
+      "title": "CVE-2026-137289（HPE Networking Central On-Premises）：API 不安全反序列化绕过认证的排查与加固",
+      "date": "2026-12-06",
+      "tags": [
+        "CVE分析",
+        "网络设备",
+        "反序列化",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "网络设备管理平台是典型的\"高价值管理面\"：它手里握着交换机、AP、网关的实时配置与密钥。HPE Networking Central On-Premises（COP）在 2026-12-01 的安全公告 HPESBNW05189 中一次修复…",
+      "words": 1878,
+      "readingMinutes": 6,
+      "file": "content/posts/1413-cve-2026-137289-hpe-cop-insecure-deserialization.md"
+    },
+    {
+      "id": 1414,
+      "slug": "1414-cve-2026-142650-laravel-postgres-json-path-sqli",
+      "title": "CVE-2026-142650（Laravel）：PostgreSQL JSON 路径未转义导致 SQL 注入的代码审计与修复",
+      "date": "2026-12-06",
+      "tags": [
+        "CVE分析",
+        "Laravel",
+        "SQL注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "参数绑定用得好，为什么还会 SQL 注入？CVE-2026-142650 给出的答案是：注入点不在\"值\"，而在标识符/JSON 路径片段。Laravel 的 PostgreSQL 查询语法在编译非原生 Query Builder API 时…",
+      "words": 1764,
+      "readingMinutes": 6,
+      "file": "content/posts/1414-cve-2026-142650-laravel-postgres-json-path-sqli.md"
+    },
+    {
+      "id": 1415,
+      "slug": "1415-waf-effectiveness-ten-test-cases",
+      "title": "如何验证你的 WAF 真的生效：十个测试用例",
+      "date": "2026-12-06",
+      "tags": [
+        "工具实战",
+        "WAF",
+        "测试",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "\"WAF 已开启\"不等于\"WAF 正在生效\"。规则处于观察模式、源站 IP 绕过 CDN、日志没开、告警没接线——任意一环掉链子，仪表盘上的绿色都只是错觉。本文给出十个防御验证用例：全部使用无害标记串（如 SECLOG-CANARY），不依…",
+      "words": 1870,
+      "readingMinutes": 6,
+      "file": "content/posts/1415-waf-effectiveness-ten-test-cases.md"
+    },
+    {
+      "id": 1416,
+      "slug": "1416-cloud-log-analysis-cloudtrail-azure-activity-log",
+      "title": "云上日志分析：AWS CloudTrail 与 Azure Activity Log",
+      "date": "2026-12-06",
+      "tags": [
+        "检测运营",
+        "云日志",
+        "CloudTrail",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "云上没有 /var/log/auth.log，但这不代表\"没有日志\"。AWS CloudTrail 记录账号与控制面 API 调用，Azure Activity Log 记录订阅级管理操作；两者都是回答\"谁在什么时候改了什么\"的第一手证据。…",
+      "words": 1644,
+      "readingMinutes": 5,
+      "file": "content/posts/1416-cloud-log-analysis-cloudtrail-azure-activity-log.md"
+    },
     {
       "id": 1402,
       "slug": "1402-cve-2026-140406-ghost-brute-force-bypass",
