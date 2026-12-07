@@ -60,6 +60,61 @@
       <category>2026</category>
     </item>
     <item>
+      <title>CVE-2026-76092：Docker MCP Gateway 容器模式未安装 Bearer 认证中间件</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1422-cve-2026-76092-mcp-gateway-unauthenticated</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1422-cve-2026-76092-mcp-gateway-unauthenticated</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MCP Gateway 是 Docker 用来运行与代理 MCP（Model Context Protocol）服务器的组件，网关本身承担&quot;谁能调用哪些工具&quot;的关卡职责。CVE-2026-76092 的问题在于：当网关以容器模式运行时，be…</description>
+      <category>CVE分析</category>
+      <category>Docker MCP Gateway</category>
+      <category>认证缺失</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-59378：Spring Boot Actuator 健康端点与 Jersey 资源路径重叠导致认证绕过</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1423-cve-2026-59378-spring-boot-jersey-actuator-auth-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1423-cve-2026-59378-spring-boot-jersey-actuator-auth-bypass</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Spring Boot 的 Actuator 健康端点本意是给探针和运维用的基础设施接口。CVE-2026-59378 的场景很特殊：当应用用 Jersey 而不是 Spring MVC/WebFlux，且把需要认证的 JAX-RS 资源映…</description>
+      <category>CVE分析</category>
+      <category>Spring Boot</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-129715：phpMiniAdmin 非严格比较导致的认证绕过</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1424-cve-2026-129715-phpminiadmin-type-juggling-auth-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1424-cve-2026-129715-phpminiadmin-type-juggling-auth-bypass</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>phpMiniAdmin 是一个用 PHP 写的轻量 MySQL 管理页面，常被单独丢到某个目录下当作&quot;临时运维入口&quot;。CVE-2026-129715 的根因非常典型：登录口令用 PHP 的非严格比较校验，当配置口令会被解释为数值时，远程攻…</description>
+      <category>CVE分析</category>
+      <category>phpMiniAdmin</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>XXE 漏洞：从任意文件读取到 SSRF 打内网的防御视角</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1425-xxe-from-file-read-to-ssrf-defense</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1425-xxe-from-file-read-to-ssrf-defense</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>XML 外部实体（XML External Entity, XXE）是一类&quot;解析器替攻击者做事&quot;的漏洞：应用把用户提交的 XML 交给一个默认允许解析外部实体的 XML 解析器，解析器就会按文档里的声明去读本地文件、访问内部 URL，甚至把…</description>
+      <category>漏洞原理</category>
+      <category>XXE</category>
+      <category>XML解析器</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>OAuth2 授权码流程的三大经典漏洞：state 缺失、redirect_uri 失控与 PKCE 缺席</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1426-oauth2-authorization-code-pitfalls</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1426-oauth2-authorization-code-pitfalls</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>OAuth2 授权码流程本身设计得相当稳健，但实现方常犯的三类错误——state 不与会话绑定、redirecturi 用模糊匹配、公共客户端不做 PKCE——足以把&quot;授权码&quot;变成&quot;账号接管入口&quot;。本文按原理 → 前置条件 → 分步自查与修…</description>
+      <category>漏洞原理</category>
+      <category>OAuth2</category>
+      <category>授权码流程</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-139934（Azure API Management）：Classic 实例未授权管理操作与凭据轮换</title>
       <link>https://coolerhack.github.io/seclog/#/post/1412-cve-2026-139934-azure-apim-auth-bypass</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1412-cve-2026-139934-azure-apim-auth-bypass</guid>
@@ -164,61 +219,6 @@
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1406-alert-correlation-attack-chain</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
       <description>上一篇讲了告警指纹化与去重：同一条规则、同一实体、同一时间窗内的重复事件压成一条。但安全运营真正的痛点往往是另一面——一次攻击会触发几十条不同规则的告警，分散在不同分析员手里，谁都看不出它们属于同一条攻击链。本文给出一套可照着做的聚合方案：…</description>
-      <category>检测运营</category>
-      <category>告警降噪</category>
-      <category>SOC</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-135458（GitHub Enterprise Server）：Git LFS 校验路径穿越到 SSRF 的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1407-cve-2026-135458-ghes-lfs-ssrf</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1407-cve-2026-135458-ghes-lfs-ssrf</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>GitHub Enterprise Server（下称 GHES）把代码、工单、CI 与大量内部服务编排在同一台设备上，因此任何一个&quot;服务器代用户发起请求&quot;的功能都值得重点盯防。2026 年 12 月 4 至 5 日，NVD 收录了 GHE…</description>
-      <category>CVE分析</category>
-      <category>GitHub Enterprise Server</category>
-      <category>SSRF</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-65840（Fider）：多租户验证码密钥绕过导致的跨租户账户接管排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1408-cve-2026-65840-fider-tenant-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1408-cve-2026-65840-fider-tenant-bypass</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>反馈门户（feedback portal）常被企业用来收集用户需求，多租户模式下多个客户/团队共用一套 Fider 实例，租户隔离就是最重要的安全边界。2026 年 12 月 3 日进入 GitHub Advisory Database 的…</description>
-      <category>CVE分析</category>
-      <category>Fider</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-65429（Nokia SR Linux）：SPIFFE-ID 场景下 JSON-RPC 认证绕过的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1409-cve-2026-65429-nokia-sr-linux-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1409-cve-2026-65429-nokia-sr-linux-auth-bypass</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>数据中心的路由/交换机操作系统一旦在管理接口上出现认证绕过，往往意味着攻击者能直接拿到设备的最高权限。2026 年 12 月 1 日，Nokia 公开了 SR Linux 的 CVE-2026-65429：当系统配置了 SPIFFE-ID …</description>
-      <category>CVE分析</category>
-      <category>网络设备</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>文件包含入门：LFI/RFI 的判定与 php://filter 读源码的防御视角</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1410-file-inclusion-lfi-rfi</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1410-file-inclusion-lfi-rfi</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文件包含（File Inclusion）是 PHP 应用里最经典也最容易被忽视的一类问题：开发者把用户输入拼进 include/require 的路径，服务器就把&quot;读哪个文件、执行哪段代码&quot;的决定权交了出去。本文从防守方视角讲清楚 LFI（…</description>
-      <category>漏洞原理</category>
-      <category>文件包含</category>
-      <category>PHP</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>告警降噪三：风险打分模型（资产×漏洞×暴露面×情报）的可落地实现</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1411-alert-risk-scoring-model</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1411-alert-risk-scoring-model</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>告警降噪的前两篇讲了指纹去重（告警降噪一）与聚合/攻击链合并（告警降噪二）。这两步解决的是&quot;把多条重复告警合成一条&quot;，但合成之后仍然要回答一个关键问题：这一条值不值得现在处理？ 风险打分模型就是把&quot;资产重要性、漏洞严重性、暴露程度、外部情报…</description>
       <category>检测运营</category>
       <category>告警降噪</category>
       <category>SOC</category>

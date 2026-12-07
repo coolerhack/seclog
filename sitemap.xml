@@ -55,6 +55,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1422-cve-2026-76092-mcp-gateway-unauthenticated</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1423-cve-2026-59378-spring-boot-jersey-actuator-auth-bypass</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1424-cve-2026-129715-phpminiadmin-type-juggling-auth-bypass</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1425-xxe-from-file-read-to-ssrf-defense</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1426-oauth2-authorization-code-pitfalls</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://coolerhack.github.io/seclog/#/post/1412-cve-2026-139934-azure-apim-auth-bypass</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>

@@ -153,3 +153,12 @@
 - 构建后 manifest 共 416 篇、最大 id 1416，tagGroups 含 CVE分析/工具实战/检测运营；冒烟测试 36 通过 / 0 失败。
 - 已提交 b5aed7a 并推送 GitHub 与 Gitee 双远程，三处 HEAD 一致，工作区干净。
 - 去重台账已更新，下次从 id 1417 开始。
+
+## 2026-12-07
+- 按规则不因当天已触发而跳过，仅做内容去重；周一栏目轮换（漏洞技术深度 / 漏洞原理）；新增 id 1417–1421（3 CVE + 2 栏目），与 manifest 416 篇/323 个历史 CVE 及台账无重复。
+- CVE：CVE-2026-68548（Algernon 大小写不敏感授权绕过，9.4，GHSA-vm84-8c4p-64hx）、CVE-2026-77398（LabelU ORDER BY SQLi，6.5，GHSA-fr7r-f538-v56h）、CVE-2026-129107（METTLER TOLEDO pH 计硬编码凭据，9.8，VDE-2026-172），覆盖 Go Web 服务器、Python AI 数据标注平台、实验室/工控设备三个技术栈。
+- 栏目：SSRF 从原理到云元数据（漏洞原理）/ JWT 常见攻击面：none 算法、密钥混淆与弱密钥（漏洞原理）；backlog 两条已标记 - [x]。
+- 情报来源含 GitHub Advisory、厂商官方公告与修复提交、GitLab Advisory、NVD、CERT@VDE、Tenable 等；全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP。
+- 构建后 manifest 共 421 篇、最大 id 1421，tagGroups 内容类型含 CVE分析/漏洞原理；冒烟测试 36 通过 / 0 失败。
+- 已提交 c610a0c 并推送 GitHub 与 Gitee 双远程，三处 HEAD 一致，工作区干净。
+- 去重台账已更新，下次从 id 1422 开始。

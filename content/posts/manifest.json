@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T10:22:22.626Z",
-  "count": 421,
+  "generatedAt": "2026-12-07T11:13:16.737Z",
+  "count": 426,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 391
+        "count": 396
       }
     ],
     "其它": [
@@ -254,11 +254,19 @@
         "count": 1
       },
       {
+        "tag": "认证缺失",
+        "count": 1
+      },
+      {
         "tag": "沙箱逃逸",
         "count": 1
       },
       {
         "tag": "社会工程",
+        "count": 1
+      },
+      {
+        "tag": "授权码流程",
         "count": 1
       },
       {
@@ -443,6 +451,10 @@
       },
       {
         "tag": "DIGIT Platform",
+        "count": 1
+      },
+      {
+        "tag": "Docker MCP Gateway",
         "count": 1
       },
       {
@@ -762,6 +774,10 @@
         "count": 1
       },
       {
+        "tag": "OAuth2",
+        "count": 1
+      },
+      {
         "tag": "OpenIMIS",
         "count": 1
       },
@@ -791,6 +807,10 @@
       },
       {
         "tag": "PHP",
+        "count": 1
+      },
+      {
+        "tag": "phpMiniAdmin",
         "count": 1
       },
       {
@@ -915,6 +935,10 @@
       },
       {
         "tag": "Sparkle 2 2 0",
+        "count": 1
+      },
+      {
+        "tag": "Spring Boot",
         "count": 1
       },
       {
@@ -1074,6 +1098,10 @@
         "count": 1
       },
       {
+        "tag": "XML解析器",
+        "count": 1
+      },
+      {
         "tag": "Xo Server",
         "count": 1
       },
@@ -1167,7 +1195,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 339
+        "count": 342
       },
       {
         "tag": "应急响应",
@@ -1175,7 +1203,7 @@
       },
       {
         "tag": "漏洞原理",
-        "count": 23
+        "count": 25
       },
       {
         "tag": "检测运营",
@@ -1232,12 +1260,12 @@
         "count": 44
       },
       {
-        "tag": "RCE",
-        "count": 40
+        "tag": "认证绕过",
+        "count": 41
       },
       {
-        "tag": "认证绕过",
-        "count": 39
+        "tag": "RCE",
+        "count": 40
       },
       {
         "tag": "内存破坏",
@@ -1296,15 +1324,15 @@
         "count": 3
       },
       {
+        "tag": "XXE",
+        "count": 3
+      },
+      {
         "tag": "密码学",
         "count": 2
       },
       {
         "tag": "CSRF",
-        "count": 2
-      },
-      {
-        "tag": "XXE",
         "count": 2
       },
       {
@@ -1424,6 +1452,101 @@
       "words": 2016,
       "readingMinutes": 7,
       "file": "content/posts/1421-jwt-attack-surface-defense.md"
+    },
+    {
+      "id": 1422,
+      "slug": "1422-cve-2026-76092-mcp-gateway-unauthenticated",
+      "title": "CVE-2026-76092：Docker MCP Gateway 容器模式未安装 Bearer 认证中间件",
+      "date": "2026-12-07",
+      "tags": [
+        "CVE分析",
+        "Docker MCP Gateway",
+        "认证缺失",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "MCP Gateway 是 Docker 用来运行与代理 MCP（Model Context Protocol）服务器的组件，网关本身承担\"谁能调用哪些工具\"的关卡职责。CVE-2026-76092 的问题在于：当网关以容器模式运行时，be…",
+      "words": 1825,
+      "readingMinutes": 6,
+      "file": "content/posts/1422-cve-2026-76092-mcp-gateway-unauthenticated.md"
+    },
+    {
+      "id": 1423,
+      "slug": "1423-cve-2026-59378-spring-boot-jersey-actuator-auth-bypass",
+      "title": "CVE-2026-59378：Spring Boot Actuator 健康端点与 Jersey 资源路径重叠导致认证绕过",
+      "date": "2026-12-07",
+      "tags": [
+        "CVE分析",
+        "Spring Boot",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Spring Boot 的 Actuator 健康端点本意是给探针和运维用的基础设施接口。CVE-2026-59378 的场景很特殊：当应用用 Jersey 而不是 Spring MVC/WebFlux，且把需要认证的 JAX-RS 资源映…",
+      "words": 1723,
+      "readingMinutes": 6,
+      "file": "content/posts/1423-cve-2026-59378-spring-boot-jersey-actuator-auth-bypass.md"
+    },
+    {
+      "id": 1424,
+      "slug": "1424-cve-2026-129715-phpminiadmin-type-juggling-auth-bypass",
+      "title": "CVE-2026-129715：phpMiniAdmin 非严格比较导致的认证绕过",
+      "date": "2026-12-07",
+      "tags": [
+        "CVE分析",
+        "phpMiniAdmin",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "phpMiniAdmin 是一个用 PHP 写的轻量 MySQL 管理页面，常被单独丢到某个目录下当作\"临时运维入口\"。CVE-2026-129715 的根因非常典型：登录口令用 PHP 的非严格比较校验，当配置口令会被解释为数值时，远程攻…",
+      "words": 1746,
+      "readingMinutes": 6,
+      "file": "content/posts/1424-cve-2026-129715-phpminiadmin-type-juggling-auth-bypass.md"
+    },
+    {
+      "id": 1425,
+      "slug": "1425-xxe-from-file-read-to-ssrf-defense",
+      "title": "XXE 漏洞：从任意文件读取到 SSRF 打内网的防御视角",
+      "date": "2026-12-07",
+      "tags": [
+        "漏洞原理",
+        "XXE",
+        "XML解析器",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "XML 外部实体（XML External Entity, XXE）是一类\"解析器替攻击者做事\"的漏洞：应用把用户提交的 XML 交给一个默认允许解析外部实体的 XML 解析器，解析器就会按文档里的声明去读本地文件、访问内部 URL，甚至把…",
+      "words": 2132,
+      "readingMinutes": 7,
+      "file": "content/posts/1425-xxe-from-file-read-to-ssrf-defense.md"
+    },
+    {
+      "id": 1426,
+      "slug": "1426-oauth2-authorization-code-pitfalls",
+      "title": "OAuth2 授权码流程的三大经典漏洞：state 缺失、redirect_uri 失控与 PKCE 缺席",
+      "date": "2026-12-07",
+      "tags": [
+        "漏洞原理",
+        "OAuth2",
+        "授权码流程",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "OAuth2 授权码流程本身设计得相当稳健，但实现方常犯的三类错误——state 不与会话绑定、redirecturi 用模糊匹配、公共客户端不做 PKCE——足以把\"授权码\"变成\"账号接管入口\"。本文按原理 → 前置条件 → 分步自查与修…",
+      "words": 2161,
+      "readingMinutes": 7,
+      "file": "content/posts/1426-oauth2-authorization-code-pitfalls.md"
     },
     {
       "id": 1412,
