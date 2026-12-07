@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T13:24:47.196Z",
-  "count": 416,
+  "generatedAt": "2026-12-07T10:22:22.626Z",
+  "count": 421,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 386
+        "count": 391
       }
     ],
     "其它": [
@@ -58,6 +58,10 @@
         "count": 3
       },
       {
+        "tag": "云安全",
+        "count": 3
+      },
+      {
         "tag": "Flowise",
         "count": 3
       },
@@ -106,10 +110,6 @@
         "count": 2
       },
       {
-        "tag": "云安全",
-        "count": 2
-      },
-      {
         "tag": "ABB Relion REX610",
         "count": 2
       },
@@ -135,6 +135,10 @@
       },
       {
         "tag": "Handlebars",
+        "count": 2
+      },
+      {
+        "tag": "JWT",
         "count": 2
       },
       {
@@ -246,6 +250,10 @@
         "count": 1
       },
       {
+        "tag": "认证",
+        "count": 1
+      },
+      {
         "tag": "沙箱逃逸",
         "count": 1
       },
@@ -307,6 +315,10 @@
       },
       {
         "tag": "Adobe Campaign Classic",
+        "count": 1
+      },
+      {
+        "tag": "Algernon",
         "count": 1
       },
       {
@@ -594,15 +606,15 @@
         "count": 1
       },
       {
-        "tag": "JWT",
-        "count": 1
-      },
-      {
         "tag": "Kestra",
         "count": 1
       },
       {
         "tag": "Kestra 1 3 24",
+        "count": 1
+      },
+      {
+        "tag": "LabelU",
         "count": 1
       },
       {
@@ -675,6 +687,10 @@
       },
       {
         "tag": "Mendix OIDC Provider",
+        "count": 1
+      },
+      {
+        "tag": "METTLER TOLEDO",
         "count": 1
       },
       {
@@ -1151,19 +1167,19 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 336
+        "count": 339
       },
       {
         "tag": "应急响应",
         "count": 30
       },
       {
-        "tag": "检测运营",
-        "count": 22
+        "tag": "漏洞原理",
+        "count": 23
       },
       {
-        "tag": "漏洞原理",
-        "count": 21
+        "tag": "检测运营",
+        "count": 22
       },
       {
         "tag": "工具实战",
@@ -1220,12 +1236,12 @@
         "count": 40
       },
       {
-        "tag": "内存破坏",
-        "count": 38
+        "tag": "认证绕过",
+        "count": 39
       },
       {
-        "tag": "认证绕过",
-        "count": 37
+        "tag": "内存破坏",
+        "count": 38
       },
       {
         "tag": "越权访问",
@@ -1241,11 +1257,11 @@
       },
       {
         "tag": "SQL注入",
-        "count": 10
+        "count": 11
       },
       {
         "tag": "SSRF",
-        "count": 9
+        "count": 10
       },
       {
         "tag": "Web安全",
@@ -1314,6 +1330,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1417,
+      "slug": "1417-cve-2026-68548-algernon-case-insensitive-auth-bypass",
+      "title": "CVE-2026-68548（Algernon）：大小写不敏感文件系统上的授权绕过自查与加固",
+      "date": "2026-12-07",
+      "tags": [
+        "CVE分析",
+        "Algernon",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "一个 Go 写的 Web 服务器，把\"路径是否受保护\"的判断交给了字符串比较，却把同一个路径原样交给文件系统去解析——当文件系统不区分大小写时，这两次解释就可能得出完全不同的结论。CVE-2026-68548 就是这类\"授权判断与资源解析不…",
+      "words": 1935,
+      "readingMinutes": 6,
+      "file": "content/posts/1417-cve-2026-68548-algernon-case-insensitive-auth-bypass.md"
+    },
+    {
+      "id": 1418,
+      "slug": "1418-cve-2026-77398-labelu-sort-orderby-sqli",
+      "title": "CVE-2026-77398（LabelU）：ORDER BY 排序参数 SQL 注入的代码审计与修复",
+      "date": "2026-12-07",
+      "tags": [
+        "CVE分析",
+        "LabelU",
+        "SQL注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "\"值绑定了，校验也写了，怎么还会注入？\"CVE-2026-77398 给出的答案是：参数进入了 SQL 的结构位置（ORDER BY 子句），而校验用的正则没有锚定，只要求\"包含\"合法片段即可通过。LabelU 是多模态数据标注平台，开放注…",
+      "words": 1829,
+      "readingMinutes": 6,
+      "file": "content/posts/1418-cve-2026-77398-labelu-sort-orderby-sqli.md"
+    },
+    {
+      "id": 1419,
+      "slug": "1419-cve-2026-129107-mettler-sevenexcellence-hardcoded-credentials",
+      "title": "CVE-2026-129107（METTLER TOLEDO）：实验室 pH 计硬编码凭据的设备排查与网络收敛",
+      "date": "2026-12-07",
+      "tags": [
+        "CVE分析",
+        "METTLER TOLEDO",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "不是所有 CVE 都发生在服务器上。一台实验室 pH 计，固件里带着一个固定的远程用户账号，攻击者从设备导出的配置文件里拿到凭据，就能以管理员身份改设置和校准参数——直接影响测量结果的完整性。CVE-2026-129107 就是这样的工控/…",
+      "words": 1925,
+      "readingMinutes": 6,
+      "file": "content/posts/1419-cve-2026-129107-mettler-sevenexcellence-hardcoded-credentials.md"
+    },
+    {
+      "id": 1420,
+      "slug": "1420-ssrf-cloud-metadata-defense",
+      "title": "SSRF 从原理到云元数据：把\"服务器替你发请求\"变成可控边界",
+      "date": "2026-12-07",
+      "tags": [
+        "漏洞原理",
+        "SSRF",
+        "云安全",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "SSRF（Server-Side Request Forgery，服务端请求伪造）的危险之处，在于攻击者不直接访问目标，而是让位于内网、拥有内网身份的服务器替他发请求。当这台服务器能访问云元数据服务时，一次\"看起来只是个 URL 参数\"的问…",
+      "words": 2409,
+      "readingMinutes": 8,
+      "file": "content/posts/1420-ssrf-cloud-metadata-defense.md"
+    },
+    {
+      "id": 1421,
+      "slug": "1421-jwt-attack-surface-defense",
+      "title": "JWT 常见攻击面：none 算法、密钥混淆与弱密钥的防御视角",
+      "date": "2026-12-07",
+      "tags": [
+        "漏洞原理",
+        "JWT",
+        "认证",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "JWT 本身不是漏洞，\"信任了不该信任的头部字段\"才是。把 alg 当成协商参数而不是固定配置、把 kid 当成无害的提示、把签名密钥当成可以随便挑的口令——这三类问题几乎每年都会以不同形式重现。本文按 none 算法、RS256→HS25…",
+      "words": 2016,
+      "readingMinutes": 7,
+      "file": "content/posts/1421-jwt-attack-surface-defense.md"
+    },
     {
       "id": 1412,
       "slug": "1412-cve-2026-139934-azure-apim-auth-bypass",

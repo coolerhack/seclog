@@ -5,6 +5,61 @@
     <description>网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘</description>
     <language>zh-CN</language>
     <item>
+      <title>CVE-2026-68548（Algernon）：大小写不敏感文件系统上的授权绕过自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1417-cve-2026-68548-algernon-case-insensitive-auth-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1417-cve-2026-68548-algernon-case-insensitive-auth-bypass</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>一个 Go 写的 Web 服务器，把&quot;路径是否受保护&quot;的判断交给了字符串比较，却把同一个路径原样交给文件系统去解析——当文件系统不区分大小写时，这两次解释就可能得出完全不同的结论。CVE-2026-68548 就是这类&quot;授权判断与资源解析不…</description>
+      <category>CVE分析</category>
+      <category>Algernon</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-77398（LabelU）：ORDER BY 排序参数 SQL 注入的代码审计与修复</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1418-cve-2026-77398-labelu-sort-orderby-sqli</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1418-cve-2026-77398-labelu-sort-orderby-sqli</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&quot;值绑定了，校验也写了，怎么还会注入？&quot;CVE-2026-77398 给出的答案是：参数进入了 SQL 的结构位置（ORDER BY 子句），而校验用的正则没有锚定，只要求&quot;包含&quot;合法片段即可通过。LabelU 是多模态数据标注平台，开放注…</description>
+      <category>CVE分析</category>
+      <category>LabelU</category>
+      <category>SQL注入</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-129107（METTLER TOLEDO）：实验室 pH 计硬编码凭据的设备排查与网络收敛</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1419-cve-2026-129107-mettler-sevenexcellence-hardcoded-credentials</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1419-cve-2026-129107-mettler-sevenexcellence-hardcoded-credentials</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>不是所有 CVE 都发生在服务器上。一台实验室 pH 计，固件里带着一个固定的远程用户账号，攻击者从设备导出的配置文件里拿到凭据，就能以管理员身份改设置和校准参数——直接影响测量结果的完整性。CVE-2026-129107 就是这样的工控/…</description>
+      <category>CVE分析</category>
+      <category>METTLER TOLEDO</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>SSRF 从原理到云元数据：把&quot;服务器替你发请求&quot;变成可控边界</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1420-ssrf-cloud-metadata-defense</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1420-ssrf-cloud-metadata-defense</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>SSRF（Server-Side Request Forgery，服务端请求伪造）的危险之处，在于攻击者不直接访问目标，而是让位于内网、拥有内网身份的服务器替他发请求。当这台服务器能访问云元数据服务时，一次&quot;看起来只是个 URL 参数&quot;的问…</description>
+      <category>漏洞原理</category>
+      <category>SSRF</category>
+      <category>云安全</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>JWT 常见攻击面：none 算法、密钥混淆与弱密钥的防御视角</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1421-jwt-attack-surface-defense</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1421-jwt-attack-surface-defense</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>JWT 本身不是漏洞，&quot;信任了不该信任的头部字段&quot;才是。把 alg 当成协商参数而不是固定配置、把 kid 当成无害的提示、把签名密钥当成可以随便挑的口令——这三类问题几乎每年都会以不同形式重现。本文按 none 算法、RS256→HS25…</description>
+      <category>漏洞原理</category>
+      <category>JWT</category>
+      <category>认证</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-139934（Azure API Management）：Classic 实例未授权管理操作与凭据轮换</title>
       <link>https://coolerhack.github.io/seclog/#/post/1412-cve-2026-139934-azure-apim-auth-bypass</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1412-cve-2026-139934-azure-apim-auth-bypass</guid>
@@ -167,61 +222,6 @@
       <category>检测运营</category>
       <category>告警降噪</category>
       <category>SOC</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-13136（Synology MailPlus Server）：未授权任意文件读写的版本核对与暴露收敛</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1387-cve-2026-13136-synology-mailplus-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1387-cve-2026-13136-synology-mailplus-auth-bypass</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Synology MailPlus Server 是运行在 DSM 上的自建邮件套件，常被中小企业直接暴露到公网。CVE-2026-13136 指出其远程服务存在授权校验错误（CWE-863）：未认证攻击者可通过网络读写 DSM 上的任意文…</description>
-      <category>CVE分析</category>
-      <category>Synology MailPlus Server</category>
-      <category>越权访问</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-115550（IBM Langflow OSS）：AST 过滤器绕过导致进程内沙箱逃逸的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1388-cve-2026-115550-langflow-sandbox-escape</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1388-cve-2026-115550-langflow-sandbox-escape</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>IBM Langflow OSS 是可视化编排 LLM 应用的开源工具，自定义组件代码会在服务端进程内运行——这意味着“能编辑流程”在很多部署里等价于“能让服务器执行代码”。CVE-2026-115550（GitHub Advisory G…</description>
-      <category>CVE分析</category>
-      <category>Langflow</category>
-      <category>RCE</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-125160（TYPO3 CMS）：表单上传路径泄露的在野漏洞排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1389-cve-2026-125160-typo3-form-upload-path-leak</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1389-cve-2026-125160-typo3-form-upload-path-leak</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>TYPO3 CMS 的 Form Framework（ext:form）在文件上传失败时会把原始错误信息返回给前端用户，而错误信息里包含本应不可猜测的会话上传目录和服务器临时目录。攻击者据此可以确定自己上传文件的公网 URL；若表单允许上传…</description>
-      <category>CVE分析</category>
-      <category>TYPO3 CMS</category>
-      <category>信息泄露</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>Webshell 入侵的排查与清理：从可疑文件到入口收敛的完整流程</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1390-webshell-incident-response</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1390-webshell-incident-response</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Webshell 事件最忌讳“找到文件就删”。删除只能让告警消失，不能回答“怎么进来的、还留了什么、凭据有没有泄露”。本文给出一套在授权 Linux Web 服务器上可照着执行的排查流程：先保证据、再定范围、后找入口、最后清理与验证，配套可…</description>
-      <category>应急响应</category>
-      <category>Webshell</category>
-      <category>取证</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>服务器异常外联的溯源与阻断：从一条连接告警到闭环处置</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1391-egress-trace-and-block</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1391-egress-trace-and-block</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>“服务器在往外连一个陌生 IP”是 SOC 里最常见的告警之一，也是最容易被误处置的一类：直接封 IP 看似解决了问题，实际上既不知道是谁在连、也不知道连了什么，几分钟后换个地址就回来了。本文给出一条可照着做的流程：确认连接真实性 → 定位…</description>
-      <category>应急响应</category>
-      <category>外联</category>
-      <category>溯源</category>
       <category>2026</category>
     </item>
 </channel></rss>

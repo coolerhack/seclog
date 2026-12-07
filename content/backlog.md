@@ -36,12 +36,12 @@
 - [ ] 反序列化一：PHP __wakeup 绕过与 POP 链构造 | 反序列化,PHP,POP链
 - [ ] 反序列化二：Java CommonsCollections gadget 链逐层拆解 | 反序列化,Java,gadget
 - [ ] 反序列化三：Python pickle 与 .NET ViewState 反序列化的坑 | 反序列化,Python,.NET
-- [ ] SSRF 从原理到云元数据窃取 | SSRF,云安全,元数据
+- [x] SSRF 从原理到云元数据窃取 | SSRF,云安全,元数据
 - [ ] XXE 漏洞：从任意文件读取到 SSRF 打内网 | XXE,XML,SSRF
 - [ ] CRLF 注入与 HTTP 请求走私的原理差异 | CRLF,请求走私,HTTP
 - [ ] 二进制漏洞入门：栈溢出与 ret2libc | 二进制,栈溢出,ret2libc
 - [ ] 二进制进阶：ROP 链构造与 UAF 利用 | 二进制,ROP,UAF
-- [ ] JWT 常见攻击面：none 算法、密钥混淆与弱密钥 | JWT,认证,Web安全
+- [x] JWT 常见攻击面：none 算法、密钥混淆与弱密钥 | JWT,认证,Web安全
 - [ ] OAuth2 授权码流程的三大经典漏洞 | OAuth2,认证,授权
 
 ## ② 检测与运营（标签：检测运营）
