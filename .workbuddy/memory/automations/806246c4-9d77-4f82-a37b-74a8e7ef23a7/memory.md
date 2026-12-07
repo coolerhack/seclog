@@ -162,3 +162,11 @@
 - 构建后 manifest 共 421 篇、最大 id 1421，tagGroups 内容类型含 CVE分析/漏洞原理；冒烟测试 36 通过 / 0 失败。
 - 已提交 c610a0c 并推送 GitHub 与 Gitee 双远程，三处 HEAD 一致，工作区干净。
 - 去重台账已更新，下次从 id 1422 开始。
+
+## 2026-12-07（当日再次触发·内容去重后增稿）
+- 不按日期跳过，仅做内容去重；周一栏目轮换（漏洞技术深度 / 漏洞原理）；新增 id 1422–1426（3 CVE + 2 栏目），与 manifest 421 篇及台账无重复。
+- CVE：CVE-2026-76092（Docker MCP Gateway 容器模式未认证，CVSS 4.0 9.2）、CVE-2026-59378（Spring Boot Actuator/Jersey 路径重叠认证绕过，CVSS 3.1 8.2）、CVE-2026-129715（phpMiniAdmin 隐式类型转换认证绕过，CVSS 4.0 9.5），覆盖 AI 工具链/容器、Java 框架、PHP 数据库管理工具三个技术栈。
+- 栏目：XXE 漏洞：从任意文件读取到 SSRF 打内网的防御视角 / OAuth2 授权码流程的三大经典漏洞：state 缺失、redirect_uri 失控与 PKCE 缺席；backlog 两条已标记 - [x]。
+- 情报经 CVE Program、GitHub Advisory（GHSA-g879-4j4f-6vj7、GHSA-9m37-9wc3-36wj、GHSA-cxfv-gxq5-fcqw）、厂商公告/仓库修复提交与 NVD 交叉验证；全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP。
+- 构建后 manifest 共 426 篇、最大 id 1426，tagGroups 内容类型含 CVE分析/漏洞原理；冒烟测试 36 通过 / 0 失败。
+- 已提交 9fc6af6 并推送 GitHub 与 Gitee 双远程，工作区干净；去重台账已更新，下次从 id 1427 开始。
