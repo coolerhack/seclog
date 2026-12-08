@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T11:13:16.737Z",
-  "count": 426,
+  "generatedAt": "2026-12-08T02:51:33.088Z",
+  "count": 431,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 396
+        "count": 401
       }
     ],
     "其它": [
@@ -26,6 +26,10 @@
         "count": 5
       },
       {
+        "tag": "告警降噪",
+        "count": 4
+      },
+      {
         "tag": "日志分析",
         "count": 4
       },
@@ -44,10 +48,6 @@
       {
         "tag": "WAF",
         "count": 4
-      },
-      {
-        "tag": "告警降噪",
-        "count": 3
       },
       {
         "tag": "路径遍历组件",
@@ -95,6 +95,14 @@
       },
       {
         "tag": "反序列化RCE",
+        "count": 2
+      },
+      {
+        "tag": "检测工程",
+        "count": 2
+      },
+      {
+        "tag": "拒绝服务",
         "count": 2
       },
       {
@@ -182,6 +190,10 @@
         "count": 2
       },
       {
+        "tag": "Suricata",
+        "count": 2
+      },
+      {
         "tag": "Tastyigniter",
         "count": 2
       },
@@ -199,14 +211,6 @@
       },
       {
         "tag": "后门",
-        "count": 1
-      },
-      {
-        "tag": "检测工程",
-        "count": 1
-      },
-      {
-        "tag": "拒绝服务",
         "count": 1
       },
       {
@@ -287,6 +291,10 @@
       },
       {
         "tag": "网络安全",
+        "count": 1
+      },
+      {
+        "tag": "误报",
         "count": 1
       },
       {
@@ -778,6 +786,10 @@
         "count": 1
       },
       {
+        "tag": "Obot",
+        "count": 1
+      },
+      {
         "tag": "OpenIMIS",
         "count": 1
       },
@@ -827,6 +839,10 @@
       },
       {
         "tag": "Plugin Scaffolder Backend",
+        "count": 1
+      },
+      {
+        "tag": "pnpm",
         "count": 1
       },
       {
@@ -938,6 +954,10 @@
         "count": 1
       },
       {
+        "tag": "Spring",
+        "count": 1
+      },
+      {
         "tag": "Spring Boot",
         "count": 1
       },
@@ -959,10 +979,6 @@
       },
       {
         "tag": "Super Magic PHPSandbox",
-        "count": 1
-      },
-      {
-        "tag": "Suricata",
         "count": 1
       },
       {
@@ -1195,7 +1211,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 342
+        "count": 345
       },
       {
         "tag": "应急响应",
@@ -1207,7 +1223,7 @@
       },
       {
         "tag": "检测运营",
-        "count": 22
+        "count": 24
       },
       {
         "tag": "工具实战",
@@ -1273,7 +1289,7 @@
       },
       {
         "tag": "越权访问",
-        "count": 25
+        "count": 26
       },
       {
         "tag": "命令注入",
@@ -1281,7 +1297,7 @@
       },
       {
         "tag": "路径穿越",
-        "count": 11
+        "count": 12
       },
       {
         "tag": "SQL注入",
@@ -1358,6 +1374,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1427,
+      "slug": "1427-cve-2026-145650-pnpm-global-virtual-store-traversal",
+      "title": "CVE-2026-145650：pnpm 全局虚拟存储的路径穿越与安装期文件写入",
+      "date": "2026-12-08",
+      "tags": [
+        "CVE分析",
+        "pnpm",
+        "路径穿越",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "包管理器的\"缓存目录\"通常被视为可以信任的内部区域，但 CVE-2026-145650 说明：只要路径的一段来自攻击者可控的依赖元数据，这个区域就会变成任意文件写入的入口。该问题出现在 pnpm v12 的 Rust 安装路径上，触发条件是…",
+      "words": 1975,
+      "readingMinutes": 7,
+      "file": "content/posts/1427-cve-2026-145650-pnpm-global-virtual-store-traversal.md"
+    },
+    {
+      "id": 1428,
+      "slug": "1428-cve-2026-59398-spring-content-negotiation-dos",
+      "title": "CVE-2026-59398：Spring 参数化内容协商的无界缓存与拒绝服务",
+      "date": "2026-12-08",
+      "tags": [
+        "CVE分析",
+        "Spring",
+        "拒绝服务",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "DoS 类漏洞往往不如 RCE 吸睛，但\"每个请求都往一个永不清理的 Map 里塞一条攻击者可控的键\"这种设计，足以让一个中等严重度的问题长期消耗堆内存。CVE-2026-59398 就属于这一类：它影响启用参数化内容协商的 Spring …",
+      "words": 1861,
+      "readingMinutes": 6,
+      "file": "content/posts/1428-cve-2026-59398-spring-content-negotiation-dos.md"
+    },
+    {
+      "id": 1429,
+      "slug": "1429-cve-2026-145654-obot-mcp-auth-bypass",
+      "title": "CVE-2026-145654：Obot 把用户名当认证状态导致的 MCP 越权",
+      "date": "2026-12-08",
+      "tags": [
+        "CVE分析",
+        "Obot",
+        "越权访问",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "\"用户能否改自己的用户名\"看起来是个产品体验问题，但当授权判断把某个用户名当作\"未登录\"的标志时，它就成了越权入口。CVE-2026-145654 影响 Obot 0.21.1 至 0.28.1：登录用户可以把自己改名为 anonymous…",
+      "words": 1822,
+      "readingMinutes": 6,
+      "file": "content/posts/1429-cve-2026-145654-obot-mcp-auth-bypass.md"
+    },
+    {
+      "id": 1430,
+      "slug": "1430-suppression-and-false-positive-whitelist-in-practice",
+      "title": "告警降噪四：抑制规则与误报白名单的落地",
+      "date": "2026-12-08",
+      "tags": [
+        "检测运营",
+        "告警降噪",
+        "误报",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "前面几篇讲了指纹化、聚合与风险打分，但 SOC 里最容易被\"用坏\"的手段恰恰是抑制（suppression）和白名单（whitelist）：它们见效最快，也最容易把真实攻击一起吞掉。本文给出一套可执行的落地方法——先分清两者的语义，再给出带…",
+      "words": 2230,
+      "readingMinutes": 7,
+      "file": "content/posts/1430-suppression-and-false-positive-whitelist-in-practice.md"
+    },
+    {
+      "id": 1431,
+      "slug": "1431-suricata-rule-for-cve-detection-in-practice",
+      "title": "Suricata 规则实战：为一条 CVE 写出可上线的检测规则",
+      "date": "2026-12-08",
+      "tags": [
+        "检测运营",
+        "Suricata",
+        "检测工程",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "很多人写 Suricata 规则停在\"能告警\"，但真正上线还要过三关：语法能通过 -T 校验、误报在可接受范围、性能不会拖垮抓包线程。本文以 CVE-2026-59398（Spring 参数化内容协商 format 参数高基数导致内存增长）…",
+      "words": 2065,
+      "readingMinutes": 7,
+      "file": "content/posts/1431-suricata-rule-for-cve-detection-in-practice.md"
+    },
     {
       "id": 1417,
       "slug": "1417-cve-2026-68548-algernon-case-insensitive-auth-bypass",

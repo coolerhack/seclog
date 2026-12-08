@@ -170,3 +170,11 @@
 - 情报经 CVE Program、GitHub Advisory（GHSA-g879-4j4f-6vj7、GHSA-9m37-9wc3-36wj、GHSA-cxfv-gxq5-fcqw）、厂商公告/仓库修复提交与 NVD 交叉验证；全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP。
 - 构建后 manifest 共 426 篇、最大 id 1426，tagGroups 内容类型含 CVE分析/漏洞原理；冒烟测试 36 通过 / 0 失败。
 - 已提交 9fc6af6 并推送 GitHub 与 Gitee 双远程，工作区干净；去重台账已更新，下次从 id 1427 开始。
+
+## 2026-12-08
+- 按规则不因当天已触发而跳过，仅做内容去重；周二栏目轮换（检测与运营 / 检测运营）；新增 id 1427–1431（3 CVE + 2 栏目），与 manifest 426 篇及台账无重复。
+- CVE：CVE-2026-145650（pnpm GVS 路径穿越，CVSS 4.0 10.0）、CVE-2026-59398（Spring 参数化内容协商无界缓存 DoS，CVSS 3.1 5.3）、CVE-2026-145654（Obot anonymous 用户名跳过 MCP 授权，CVSS 4.0 9.3），覆盖 Node.js 包管理器、Java Web 框架、AI/MCP 平台三个技术栈；经 cve.org / NVD / GitHub Advisory / 厂商公告交叉验证。
+- 栏目：告警降噪四：抑制规则与误报白名单的落地 / Suricata 规则实战：为一条 CVE 写出可上线的检测规则；backlog 两条已标记 - [x]。
+- 全部防御/教学导向，含自查命令、检测规则与修复建议，无武器化 EXP；Python 示例语法校验通过。
+- 构建后 manifest 共 431 篇、最大 id 1431，tagGroups 含 CVE分析/检测运营；冒烟测试 36 通过 / 0 失败。
+- 去重台账已更新，下次从 id 1432 开始。
