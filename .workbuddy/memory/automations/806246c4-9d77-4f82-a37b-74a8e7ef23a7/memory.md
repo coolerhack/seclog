@@ -178,3 +178,11 @@
 - 全部防御/教学导向，含自查命令、检测规则与修复建议，无武器化 EXP；Python 示例语法校验通过。
 - 构建后 manifest 共 431 篇、最大 id 1431，tagGroups 含 CVE分析/检测运营；冒烟测试 36 通过 / 0 失败。
 - 去重台账已更新，下次从 id 1432 开始。
+
+## 2026-12-09
+- 按规则不因当天已触发而跳过，仅做内容去重；周三栏目轮换（工具与实战 / 工具实战）；新增 id 1432–1436（3 CVE + 2 栏目），与 manifest 431 篇及台账无重复。
+- CVE：CVE-2026-145810（NebulaGraph metad 用户管理 RPC 缺少认证）、CVE-2026-147502（NFS-Ganesha SETACL 堆溢出）、CVE-2026-137187（mcp-gitlab 项目白名单 fail-open），覆盖图数据库、网络文件存储/中间件、AI/MCP 工具链三个技术栈。
+- 栏目：Burp Suite 进阶一（宏与会话处理）/ 进阶二（Intruder payload 构造技巧），backlog ③ 两条已标记 - [x]。
+- 情报来源含 GitHub Advisory（GHSA-5xhm-p3jx-2fmc）、cve.org/NVD、VulnCheck、NFS-Ganesha 上游 Gerrit/GitHub 源码，全部防御/教学导向，无武器化 EXP。
+- 构建后 manifest 共 436 篇、最大 id 1436，tagGroups 内容类型含 CVE分析/工具实战；冒烟测试 36 通过 / 0 失败。
+- 已提交 029a7e5，GitHub 与 Gitee 双远程均推送成功，三处 HEAD 一致，工作区干净；去重台账已更新，下次从 id 1437 开始。
