@@ -5,6 +5,61 @@
     <description>网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘</description>
     <language>zh-CN</language>
     <item>
+      <title>CVE-2026-145810：NebulaGraph metad 未授权用户管理 RPC 可接管整个图集群</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1432-nebulagraph-metad-missing-auth-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1432-nebulagraph-metad-missing-auth-rce</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图数据库的元数据服务（metad）掌握着账号、权限与全部分区拓扑，本应是集群里最需要authentication的部分。CVE-2026-145810 却显示：NebulaGraph 3.8.0 及更早版本的 metad Thrift Me…</description>
+      <category>CVE分析</category>
+      <category>NebulaGraph</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-147502：NFS-Ganesha SETACL 请求数量校验缺失导致堆溢出</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1433-nfs-ganesha-setacl-heap-overflow</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1433-nfs-ganesha-setacl-heap-overflow</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>NFS-Ganesha 是把 NFS 协议带到用户态的文件服务器，常见于科研存储、HPC 与容器化 NAS 场景。CVE-2026-147502 影响 V4.0 至 V15.14：其 XDR 解码函数 xdrsetaclargs 在解析 N…</description>
+      <category>CVE分析</category>
+      <category>NFS-Ganesha</category>
+      <category>内存破坏</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-137187：mcp-gitlab 项目白名单对无项目 ID 的路径静默放行</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1434-mcp-gitlab-allowlist-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1434-mcp-gitlab-allowlist-bypass</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MCP 服务器正在把各种外部 API 包装成“工具”交给 AI Agent 调用，权限边界一旦画错，Agent 就会拿着你以为被限制的能力到处访问。CVE-2026-137187 影响 @zereight/mcp-gitlab 2.2.5 …</description>
+      <category>CVE分析</category>
+      <category>MCP工具链</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>Burp Suite 进阶一：宏与会话处理让授权测试不再被登录态打断</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1435-burp-macro-session-handling</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1435-burp-macro-session-handling</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>做授权测试或自家应用的回归验证时，最耗时的往往不是找漏洞，而是“测着测着登录态掉了”：CSRF token 每次刷新、会话过期、请求里带一次性 nonce。Burp Suite 的宏（Macro） + 会话处理规则（Session Hand…</description>
+      <category>工具实战</category>
+      <category>会话处理</category>
+      <category>Burp Suite</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>Burp Suite 进阶二：Intruder payload 构造技巧与误报规避</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1436-burp-intruder-payloads</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1436-burp-intruder-payloads</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Intruder 是 Burp 里最容易被“跑出满屏误报”的模块：默认 payload 一股脑打出去，状态码 200 一多就以为全是漏洞，其实大半是应用统一返回的成功页。真正用好 Intruder 的关键，是按测试目的选 payload 类…</description>
+      <category>工具实战</category>
+      <category>模糊测试</category>
+      <category>Burp Suite</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-145650：pnpm 全局虚拟存储的路径穿越与安装期文件写入</title>
       <link>https://coolerhack.github.io/seclog/#/post/1427-cve-2026-145650-pnpm-global-virtual-store-traversal</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1427-cve-2026-145650-pnpm-global-virtual-store-traversal</guid>
@@ -167,61 +222,6 @@
       <category>漏洞原理</category>
       <category>OAuth2</category>
       <category>授权码流程</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-139934（Azure API Management）：Classic 实例未授权管理操作与凭据轮换</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1412-cve-2026-139934-azure-apim-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1412-cve-2026-139934-azure-apim-auth-bypass</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>托管服务没有&quot;版本号&quot;可看，但它一样会进 CISA KEV。CVE-2026-139934 影响 Azure API Management（APIM）的 Classic 实例：未经身份验证的远程攻击者可发送构造请求执行管理操作，且范围包含密…</description>
-      <category>CVE分析</category>
-      <category>云基础设施</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-137289（HPE Networking Central On-Premises）：API 不安全反序列化绕过认证的排查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1413-cve-2026-137289-hpe-cop-insecure-deserialization</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1413-cve-2026-137289-hpe-cop-insecure-deserialization</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>网络设备管理平台是典型的&quot;高价值管理面&quot;：它手里握着交换机、AP、网关的实时配置与密钥。HPE Networking Central On-Premises（COP）在 2026-12-01 的安全公告 HPESBNW05189 中一次修复…</description>
-      <category>CVE分析</category>
-      <category>网络设备</category>
-      <category>反序列化</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-142650（Laravel）：PostgreSQL JSON 路径未转义导致 SQL 注入的代码审计与修复</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1414-cve-2026-142650-laravel-postgres-json-path-sqli</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1414-cve-2026-142650-laravel-postgres-json-path-sqli</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>参数绑定用得好，为什么还会 SQL 注入？CVE-2026-142650 给出的答案是：注入点不在&quot;值&quot;，而在标识符/JSON 路径片段。Laravel 的 PostgreSQL 查询语法在编译非原生 Query Builder API 时…</description>
-      <category>CVE分析</category>
-      <category>Laravel</category>
-      <category>SQL注入</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>如何验证你的 WAF 真的生效：十个测试用例</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1415-waf-effectiveness-ten-test-cases</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1415-waf-effectiveness-ten-test-cases</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>&quot;WAF 已开启&quot;不等于&quot;WAF 正在生效&quot;。规则处于观察模式、源站 IP 绕过 CDN、日志没开、告警没接线——任意一环掉链子，仪表盘上的绿色都只是错觉。本文给出十个防御验证用例：全部使用无害标记串（如 SECLOG-CANARY），不依…</description>
-      <category>工具实战</category>
-      <category>WAF</category>
-      <category>测试</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>云上日志分析：AWS CloudTrail 与 Azure Activity Log</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1416-cloud-log-analysis-cloudtrail-azure-activity-log</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1416-cloud-log-analysis-cloudtrail-azure-activity-log</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>云上没有 /var/log/auth.log，但这不代表&quot;没有日志&quot;。AWS CloudTrail 记录账号与控制面 API 调用，Azure Activity Log 记录订阅级管理操作；两者都是回答&quot;谁在什么时候改了什么&quot;的第一手证据。…</description>
-      <category>检测运营</category>
-      <category>云日志</category>
-      <category>CloudTrail</category>
       <category>2026</category>
     </item>
 </channel></rss>

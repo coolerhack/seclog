@@ -69,8 +69,8 @@
 - [x] Suricata IDS 部署与规则管理入门 | Suricata,IDS,部署
 - [x] EDR 告警调查：从一条可疑进程告警开始的溯源 | EDR,溯源,终端安全
 - [x] SIEM 告警调查标准流程（SOP） | SIEM,SOC,流程
-- [ ] Burp Suite 进阶一：宏与会话处理 | Burp,工具,Web安全
-- [ ] Burp Suite 进阶二：Intruder payload 构造技巧 | Burp,工具,模糊测试
+- [x] Burp Suite 进阶一：宏与会话处理 | Burp,工具,Web安全
+- [x] Burp Suite 进阶二：Intruder payload 构造技巧 | Burp,工具,模糊测试
 - [x] OWASP ZAP 自动化扫描与 API 集成 | ZAP,工具,自动化扫描
 - [ ] sqlmap 实战参数速查与误报规避 | sqlmap,工具,SQL注入
 - [ ] 用 Docker 搭建漏洞靶场：vulhub 使用指南 | 靶场,Docker,vulhub

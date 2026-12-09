@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T02:51:33.088Z",
-  "count": 431,
+  "generatedAt": "2026-12-09T00:36:55.416Z",
+  "count": 436,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 401
+        "count": 406
       }
     ],
     "其它": [
@@ -138,6 +138,10 @@
         "count": 2
       },
       {
+        "tag": "Burp Suite",
+        "count": 2
+      },
+      {
         "tag": "Elo",
         "count": 2
       },
@@ -214,6 +218,10 @@
         "count": 1
       },
       {
+        "tag": "会话处理",
+        "count": 1
+      },
+      {
         "tag": "勒索病毒",
         "count": 1
       },
@@ -227,6 +235,10 @@
       },
       {
         "tag": "蜜罐",
+        "count": 1
+      },
+      {
+        "tag": "模糊测试",
         "count": 1
       },
       {
@@ -686,6 +698,10 @@
         "count": 1
       },
       {
+        "tag": "MCP工具链",
+        "count": 1
+      },
+      {
         "tag": "MediaWiki Echo Extension",
         "count": 1
       },
@@ -746,11 +762,19 @@
         "count": 1
       },
       {
+        "tag": "NebulaGraph",
+        "count": 1
+      },
+      {
         "tag": "Netis WF2409E",
         "count": 1
       },
       {
         "tag": "Nextjs",
+        "count": 1
+      },
+      {
+        "tag": "NFS-Ganesha",
         "count": 1
       },
       {
@@ -1211,7 +1235,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 345
+        "count": 348
       },
       {
         "tag": "应急响应",
@@ -1227,7 +1251,7 @@
       },
       {
         "tag": "工具实战",
-        "count": 17
+        "count": 19
       },
       {
         "tag": "AI安全",
@@ -1277,7 +1301,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 41
+        "count": 43
       },
       {
         "tag": "RCE",
@@ -1285,7 +1309,7 @@
       },
       {
         "tag": "内存破坏",
-        "count": 38
+        "count": 39
       },
       {
         "tag": "越权访问",
@@ -1374,6 +1398,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1432,
+      "slug": "1432-nebulagraph-metad-missing-auth-rce",
+      "title": "CVE-2026-145810：NebulaGraph metad 未授权用户管理 RPC 可接管整个图集群",
+      "date": "2026-12-09",
+      "tags": [
+        "CVE分析",
+        "NebulaGraph",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "图数据库的元数据服务（metad）掌握着账号、权限与全部分区拓扑，本应是集群里最需要authentication的部分。CVE-2026-145810 却显示：NebulaGraph 3.8.0 及更早版本的 metad Thrift Me…",
+      "words": 2139,
+      "readingMinutes": 7,
+      "file": "content/posts/1432-nebulagraph-metad-missing-auth-rce.md"
+    },
+    {
+      "id": 1433,
+      "slug": "1433-nfs-ganesha-setacl-heap-overflow",
+      "title": "CVE-2026-147502：NFS-Ganesha SETACL 请求数量校验缺失导致堆溢出",
+      "date": "2026-12-09",
+      "tags": [
+        "CVE分析",
+        "NFS-Ganesha",
+        "内存破坏",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "NFS-Ganesha 是把 NFS 协议带到用户态的文件服务器，常见于科研存储、HPC 与容器化 NAS 场景。CVE-2026-147502 影响 V4.0 至 V15.14：其 XDR 解码函数 xdrsetaclargs 在解析 N…",
+      "words": 2005,
+      "readingMinutes": 7,
+      "file": "content/posts/1433-nfs-ganesha-setacl-heap-overflow.md"
+    },
+    {
+      "id": 1434,
+      "slug": "1434-mcp-gitlab-allowlist-bypass",
+      "title": "CVE-2026-137187：mcp-gitlab 项目白名单对无项目 ID 的路径静默放行",
+      "date": "2026-12-09",
+      "tags": [
+        "CVE分析",
+        "MCP工具链",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "MCP 服务器正在把各种外部 API 包装成“工具”交给 AI Agent 调用，权限边界一旦画错，Agent 就会拿着你以为被限制的能力到处访问。CVE-2026-137187 影响 @zereight/mcp-gitlab 2.2.5 …",
+      "words": 1861,
+      "readingMinutes": 6,
+      "file": "content/posts/1434-mcp-gitlab-allowlist-bypass.md"
+    },
+    {
+      "id": 1435,
+      "slug": "1435-burp-macro-session-handling",
+      "title": "Burp Suite 进阶一：宏与会话处理让授权测试不再被登录态打断",
+      "date": "2026-12-09",
+      "tags": [
+        "工具实战",
+        "会话处理",
+        "Burp Suite",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "做授权测试或自家应用的回归验证时，最耗时的往往不是找漏洞，而是“测着测着登录态掉了”：CSRF token 每次刷新、会话过期、请求里带一次性 nonce。Burp Suite 的宏（Macro） + 会话处理规则（Session Hand…",
+      "words": 2046,
+      "readingMinutes": 7,
+      "file": "content/posts/1435-burp-macro-session-handling.md"
+    },
+    {
+      "id": 1436,
+      "slug": "1436-burp-intruder-payloads",
+      "title": "Burp Suite 进阶二：Intruder payload 构造技巧与误报规避",
+      "date": "2026-12-09",
+      "tags": [
+        "工具实战",
+        "模糊测试",
+        "Burp Suite",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Intruder 是 Burp 里最容易被“跑出满屏误报”的模块：默认 payload 一股脑打出去，状态码 200 一多就以为全是漏洞，其实大半是应用统一返回的成功页。真正用好 Intruder 的关键，是按测试目的选 payload 类…",
+      "words": 1812,
+      "readingMinutes": 6,
+      "file": "content/posts/1436-burp-intruder-payloads.md"
+    },
     {
       "id": 1427,
       "slug": "1427-cve-2026-145650-pnpm-global-virtual-store-traversal",
