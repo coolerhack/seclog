@@ -55,6 +55,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1437-php-session-file-rce</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1438-wrenam-jato-deserialization</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1439-ibm-aix-command-injection</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1440-sqlmap-practical-parameters</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://coolerhack.github.io/seclog/#/post/1441-vulhub-docker-lab-guide</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://coolerhack.github.io/seclog/#/post/1427-cve-2026-145650-pnpm-global-virtual-store-traversal</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>

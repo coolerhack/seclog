@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T00:36:55.416Z",
-  "count": 436,
+  "generatedAt": "2026-12-09T01:09:26.815Z",
+  "count": 441,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 406
+        "count": 411
       }
     ],
     "其它": [
@@ -170,6 +170,10 @@
         "count": 2
       },
       {
+        "tag": "PHP",
+        "count": 2
+      },
+      {
         "tag": "Prompt注入",
         "count": 2
       },
@@ -204,6 +208,10 @@
       {
         "tag": "Tinypool",
         "count": 2
+      },
+      {
+        "tag": "靶场",
+        "count": 1
       },
       {
         "tag": "测试",
@@ -474,6 +482,10 @@
         "count": 1
       },
       {
+        "tag": "Docker",
+        "count": 1
+      },
+      {
         "tag": "Docker MCP Gateway",
         "count": 1
       },
@@ -615,6 +627,10 @@
       },
       {
         "tag": "HyperSpy From 1 4",
+        "count": 1
+      },
+      {
+        "tag": "IBM AIX",
         "count": 1
       },
       {
@@ -842,10 +858,6 @@
         "count": 1
       },
       {
-        "tag": "PHP",
-        "count": 1
-      },
-      {
         "tag": "phpMiniAdmin",
         "count": 1
       },
@@ -983,6 +995,10 @@
       },
       {
         "tag": "Spring Boot",
+        "count": 1
+      },
+      {
+        "tag": "sqlmap",
         "count": 1
       },
       {
@@ -1138,6 +1154,10 @@
         "count": 1
       },
       {
+        "tag": "Wren:AM",
+        "count": 1
+      },
+      {
         "tag": "XML解析器",
         "count": 1
       },
@@ -1235,7 +1255,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 348
+        "count": 351
       },
       {
         "tag": "应急响应",
@@ -1251,7 +1271,7 @@
       },
       {
         "tag": "工具实战",
-        "count": 19
+        "count": 21
       },
       {
         "tag": "AI安全",
@@ -1317,7 +1337,7 @@
       },
       {
         "tag": "命令注入",
-        "count": 17
+        "count": 18
       },
       {
         "tag": "路径穿越",
@@ -1325,7 +1345,7 @@
       },
       {
         "tag": "SQL注入",
-        "count": 11
+        "count": 12
       },
       {
         "tag": "SSRF",
@@ -1348,16 +1368,16 @@
         "count": 6
       },
       {
+        "tag": "反序列化",
+        "count": 5
+      },
+      {
         "tag": "数据库安全",
         "count": 5
       },
       {
         "tag": "身份认证",
         "count": 4
-      },
-      {
-        "tag": "反序列化",
-        "count": 3
       },
       {
         "tag": "信息泄露",
@@ -1492,6 +1512,101 @@
       "words": 1812,
       "readingMinutes": 6,
       "file": "content/posts/1436-burp-intruder-payloads.md"
+    },
+    {
+      "id": 1437,
+      "slug": "1437-php-session-file-rce",
+      "title": "CVE-2026-126714（phpAfterShell）：PHP 文件型会话写入被打断导致的反序列化 RCE",
+      "date": "2026-12-09",
+      "tags": [
+        "CVE分析",
+        "PHP",
+        "反序列化",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "PHP 的会话（session）默认是写进文件的：session.savehandler=files，数据落在 session.savepath 目录里。CVE-2026-126714（社区命名 phpAfterShell）正是出在这条最默…",
+      "words": 2757,
+      "readingMinutes": 9,
+      "file": "content/posts/1437-php-session-file-rce.md"
+    },
+    {
+      "id": 1438,
+      "slug": "1438-wrenam-jato-deserialization",
+      "title": "CVE-2026-142005：Wren:AM 旧版 JATO 界面未授权 Java 反序列化可致 RCE",
+      "date": "2026-12-09",
+      "tags": [
+        "CVE分析",
+        "Wren:AM",
+        "反序列化",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Wren:AM 是 Wren Security 维护的开源身份与访问管理（IAM）产品，前身是 OpenAM。CVE-2026-142005 出在它的旧版 JATO 用户界面上：服务端会反序列化请求参数 jato.clientSession…",
+      "words": 2139,
+      "readingMinutes": 7,
+      "file": "content/posts/1438-wrenam-jato-deserialization.md"
+    },
+    {
+      "id": 1439,
+      "slug": "1439-ibm-aix-command-injection",
+      "title": "CVE-2026-121835：IBM AIX / PowerVM VIOS OS 命令注入远程执行（CVSS 9.8）",
+      "date": "2026-12-09",
+      "tags": [
+        "CVE分析",
+        "IBM AIX",
+        "命令注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "IBM 在 2026-11-30 发布的安全公告（node/7298611）中，一次性披露了影响 AIX 7.2/7.3 与 PowerVM VIOS 4.1 的 20 个漏洞。其中 CVE-2026-121835 最为严重：由于对 OS …",
+      "words": 2303,
+      "readingMinutes": 8,
+      "file": "content/posts/1439-ibm-aix-command-injection.md"
+    },
+    {
+      "id": 1440,
+      "slug": "1440-sqlmap-practical-parameters",
+      "title": "sqlmap 实战参数速查与误报规避：把“跑出结果”变成“跑对结果”",
+      "date": "2026-12-09",
+      "tags": [
+        "工具实战",
+        "SQL注入",
+        "sqlmap",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "sqlmap 是授权渗透测试里最常用的 SQL 注入检测工具，但它也是最容易“跑出一堆看起来像漏洞、实际是误报”的工具。很多人把 -u <url 一丢就开跑，看到 is vulnerable 就写进报告，结果被复测打脸——可能是 WAF 投…",
+      "words": 2312,
+      "readingMinutes": 8,
+      "file": "content/posts/1440-sqlmap-practical-parameters.md"
+    },
+    {
+      "id": 1441,
+      "slug": "1441-vulhub-docker-lab-guide",
+      "title": "用 Docker 搭建漏洞靶场：vulhub 使用指南与网络隔离实践",
+      "date": "2026-12-09",
+      "tags": [
+        "工具实战",
+        "靶场",
+        "Docker",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "想学 Web 漏洞复现，最省事的方式是 vulhub：它把带着已知漏洞的旧版应用打包成 Docker Compose，一条命令就能拉起一个可复现的环境。但“能跑起来”和“跑得安全”是两回事——很多人把靶场端口直接映射到 0.0.0.0、用 …",
+      "words": 2007,
+      "readingMinutes": 7,
+      "file": "content/posts/1441-vulhub-docker-lab-guide.md"
     },
     {
       "id": 1427,

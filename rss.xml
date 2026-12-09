@@ -60,6 +60,61 @@
       <category>2026</category>
     </item>
     <item>
+      <title>CVE-2026-126714（phpAfterShell）：PHP 文件型会话写入被打断导致的反序列化 RCE</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1437-php-session-file-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1437-php-session-file-rce</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>PHP 的会话（session）默认是写进文件的：session.savehandler=files，数据落在 session.savepath 目录里。CVE-2026-126714（社区命名 phpAfterShell）正是出在这条最默…</description>
+      <category>CVE分析</category>
+      <category>PHP</category>
+      <category>反序列化</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-142005：Wren:AM 旧版 JATO 界面未授权 Java 反序列化可致 RCE</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1438-wrenam-jato-deserialization</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1438-wrenam-jato-deserialization</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Wren:AM 是 Wren Security 维护的开源身份与访问管理（IAM）产品，前身是 OpenAM。CVE-2026-142005 出在它的旧版 JATO 用户界面上：服务端会反序列化请求参数 jato.clientSession…</description>
+      <category>CVE分析</category>
+      <category>Wren:AM</category>
+      <category>反序列化</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-121835：IBM AIX / PowerVM VIOS OS 命令注入远程执行（CVSS 9.8）</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1439-ibm-aix-command-injection</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1439-ibm-aix-command-injection</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>IBM 在 2026-11-30 发布的安全公告（node/7298611）中，一次性披露了影响 AIX 7.2/7.3 与 PowerVM VIOS 4.1 的 20 个漏洞。其中 CVE-2026-121835 最为严重：由于对 OS …</description>
+      <category>CVE分析</category>
+      <category>IBM AIX</category>
+      <category>命令注入</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>sqlmap 实战参数速查与误报规避：把“跑出结果”变成“跑对结果”</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1440-sqlmap-practical-parameters</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1440-sqlmap-practical-parameters</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>sqlmap 是授权渗透测试里最常用的 SQL 注入检测工具，但它也是最容易“跑出一堆看起来像漏洞、实际是误报”的工具。很多人把 -u &lt;url 一丢就开跑，看到 is vulnerable 就写进报告，结果被复测打脸——可能是 WAF 投…</description>
+      <category>工具实战</category>
+      <category>SQL注入</category>
+      <category>sqlmap</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>用 Docker 搭建漏洞靶场：vulhub 使用指南与网络隔离实践</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1441-vulhub-docker-lab-guide</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1441-vulhub-docker-lab-guide</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>想学 Web 漏洞复现，最省事的方式是 vulhub：它把带着已知漏洞的旧版应用打包成 Docker Compose，一条命令就能拉起一个可复现的环境。但“能跑起来”和“跑得安全”是两回事——很多人把靶场端口直接映射到 0.0.0.0、用 …</description>
+      <category>工具实战</category>
+      <category>靶场</category>
+      <category>Docker</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-145650：pnpm 全局虚拟存储的路径穿越与安装期文件写入</title>
       <link>https://coolerhack.github.io/seclog/#/post/1427-cve-2026-145650-pnpm-global-virtual-store-traversal</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1427-cve-2026-145650-pnpm-global-virtual-store-traversal</guid>
@@ -167,61 +222,6 @@
       <category>漏洞原理</category>
       <category>JWT</category>
       <category>认证</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-76092：Docker MCP Gateway 容器模式未安装 Bearer 认证中间件</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1422-cve-2026-76092-mcp-gateway-unauthenticated</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1422-cve-2026-76092-mcp-gateway-unauthenticated</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>MCP Gateway 是 Docker 用来运行与代理 MCP（Model Context Protocol）服务器的组件，网关本身承担&quot;谁能调用哪些工具&quot;的关卡职责。CVE-2026-76092 的问题在于：当网关以容器模式运行时，be…</description>
-      <category>CVE分析</category>
-      <category>Docker MCP Gateway</category>
-      <category>认证缺失</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-59378：Spring Boot Actuator 健康端点与 Jersey 资源路径重叠导致认证绕过</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1423-cve-2026-59378-spring-boot-jersey-actuator-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1423-cve-2026-59378-spring-boot-jersey-actuator-auth-bypass</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Spring Boot 的 Actuator 健康端点本意是给探针和运维用的基础设施接口。CVE-2026-59378 的场景很特殊：当应用用 Jersey 而不是 Spring MVC/WebFlux，且把需要认证的 JAX-RS 资源映…</description>
-      <category>CVE分析</category>
-      <category>Spring Boot</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-129715：phpMiniAdmin 非严格比较导致的认证绕过</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1424-cve-2026-129715-phpminiadmin-type-juggling-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1424-cve-2026-129715-phpminiadmin-type-juggling-auth-bypass</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>phpMiniAdmin 是一个用 PHP 写的轻量 MySQL 管理页面，常被单独丢到某个目录下当作&quot;临时运维入口&quot;。CVE-2026-129715 的根因非常典型：登录口令用 PHP 的非严格比较校验，当配置口令会被解释为数值时，远程攻…</description>
-      <category>CVE分析</category>
-      <category>phpMiniAdmin</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>XXE 漏洞：从任意文件读取到 SSRF 打内网的防御视角</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1425-xxe-from-file-read-to-ssrf-defense</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1425-xxe-from-file-read-to-ssrf-defense</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>XML 外部实体（XML External Entity, XXE）是一类&quot;解析器替攻击者做事&quot;的漏洞：应用把用户提交的 XML 交给一个默认允许解析外部实体的 XML 解析器，解析器就会按文档里的声明去读本地文件、访问内部 URL，甚至把…</description>
-      <category>漏洞原理</category>
-      <category>XXE</category>
-      <category>XML解析器</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>OAuth2 授权码流程的三大经典漏洞：state 缺失、redirect_uri 失控与 PKCE 缺席</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1426-oauth2-authorization-code-pitfalls</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1426-oauth2-authorization-code-pitfalls</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>OAuth2 授权码流程本身设计得相当稳健，但实现方常犯的三类错误——state 不与会话绑定、redirecturi 用模糊匹配、公共客户端不做 PKCE——足以把&quot;授权码&quot;变成&quot;账号接管入口&quot;。本文按原理 → 前置条件 → 分步自查与修…</description>
-      <category>漏洞原理</category>
-      <category>OAuth2</category>
-      <category>授权码流程</category>
       <category>2026</category>
     </item>
 </channel></rss>
