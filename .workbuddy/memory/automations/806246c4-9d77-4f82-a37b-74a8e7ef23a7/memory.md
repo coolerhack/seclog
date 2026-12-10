@@ -186,3 +186,20 @@
 - 情报来源含 GitHub Advisory（GHSA-5xhm-p3jx-2fmc）、cve.org/NVD、VulnCheck、NFS-Ganesha 上游 Gerrit/GitHub 源码，全部防御/教学导向，无武器化 EXP。
 - 构建后 manifest 共 436 篇、最大 id 1436，tagGroups 内容类型含 CVE分析/工具实战；冒烟测试 36 通过 / 0 失败。
 - 已提交 029a7e5，GitHub 与 Gitee 双远程均推送成功，三处 HEAD 一致，工作区干净；去重台账已更新，下次从 id 1437 开始。
+
+## 2026-12-09（当日再次触发·内容去重后增稿）
+- 不按日期跳过，仅内容去重；周三栏目轮换（工具与实战 / 工具实战）；新增 id 1437–1441（3 CVE + 2 栏目），与 manifest 436 篇及台账无重复。
+- CVE：CVE-2026-126714（PHP phpAfterShell 文件型 session 非原子写反序列化 RCE，CVSS 4.0 9.2）、CVE-2026-142005（Wren:AM 旧版 JATO 未授权 Java 反序列化 RCE，CVSS 3.1 9.8）、CVE-2026-121835（IBM AIX/VIOS OS 命令注入 RCE，CVSS 3.1 9.8），覆盖 PHP 运行时、Java IAM、Unix 操作系统三个技术栈。
+- 栏目：sqlmap 实战参数速查与误报规避 / 用 Docker 搭建漏洞靶场：vulhub 使用指南与网络隔离实践（backlog ③ 两条已标记 - [x]）。
+- 情报经 GitHub Advisory、IBM 官方公告、NVD/CVE Program、PHP 官方安全更新、DepthFirst 研究交叉验证；全部防御/教学导向，无武器化 EXP。
+- 构建后 manifest 共 441 篇，tagGroups 内容类型含 CVE分析/工具实战；冒烟测试 36 通过 / 0 失败。
+- 已提交 312afc9，GitHub 与 Gitee 双远程均推送成功，三处 HEAD 一致，工作区干净；去重台账已更新，下次从 1442 开始。
+
+## 2026-12-10
+- 不按日期跳过，仅做内容去重；周四栏目轮换（AI 安全 / AI安全）；新增 id 1442–1446（3 CVE + 2 栏目），与 manifest 441 篇及台账无重复。
+- CVE：CVE-2026-96784（MaxKey passkey 预认证管理员接管，GHSA-q2xr-792r-2r22）、CVE-2026-140281（GPT-SoVITS /set_model 不安全反序列化 RCE，VulnCheck）、CVE-2026-140102（http-proxy-middleware Upgrade+RST 网关崩溃 DoS，GHSA-hvp5-3mrg-q5hg）；覆盖 IAM/AI-ML/Node.js 中间件三个技术栈。
+- 栏目：Prompt 注入全解三：多轮对话与编码绕过 / RAG 知识库投毒：让 AI 检索到恶意内容（backlog ④ 两条已标记 - [x]）。
+- CubeCart 6.8.7 因无 CVE 编号被排除，避免编造编号。
+- 全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP；Python/JS 示例语法校验通过。
+- 构建后 manifest 共 446 篇、最大 id 1446，tagGroups 含 CVE分析(354)/AI安全(7)；冒烟测试 36 通过 / 0 失败。
+- 去重台账已更新，下次从 1447 开始。

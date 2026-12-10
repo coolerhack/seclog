@@ -5,6 +5,61 @@
     <description>网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘</description>
     <language>zh-CN</language>
     <item>
+      <title>CVE-2026-96784：MaxKey Passkey 注册未校验身份导致管理员预认证接管（CVSS 10.0）</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1442-maxkey-passkey-auth-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1442-maxkey-passkey-auth-bypass</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MaxKey 是国内团队 Dromara 社区开源的单点登录（SSO）与身份访问管理（IAM）系统，支持 OAuth 2.x、OIDC、SAML 2.0、CAS、JWT、SCIM 等协议，常被当作企业统一登录入口。2026 年 12 月，其…</description>
+      <category>CVE分析</category>
+      <category>MaxKey</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-140281：GPT-SoVITS /set_model 不安全反序列化远程代码执行（CVSS 9.2）</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1443-gpt-sovits-deserialization-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1443-gpt-sovits-deserialization-rce</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>GPT-SoVITS 是一款流行的开源语音合成/声音克隆项目（基于 RVC-Boss/GPT-SoVITS，bilibili 社区维护分支），常以 WebUI/API 形式部署在研究、教育甚至部分生产环境。2026-11-30，VulnCh…</description>
+      <category>CVE分析</category>
+      <category>GPT-SoVITS</category>
+      <category>反序列化RCE</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-140102：http-proxy-middleware 未处理 Upgrade 异常导致网关进程崩溃（CVSS 7.5）</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1444-http-proxy-middleware-dos</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1444-http-proxy-middleware-dos</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>http-proxy-middleware 是 Node.js 生态里 extremely 常用的 HTTP 代理中间件，被大量开发服务器、API 网关与前端工具链（webpack-dev-server、Vite 插件、各类 BFF 层）间…</description>
+      <category>CVE分析</category>
+      <category>http-proxy-middleware</category>
+      <category>拒绝服务</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>Prompt 注入全解三：多轮对话与编码绕过——让恶意指令&quot;绕过护栏&quot;的机理与防御</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1445-prompt-injection-multiturn-encoding</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1445-prompt-injection-multiturn-encoding</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>前两篇我们讲了直接注入（用户把&quot;忽略以上指令&quot;塞进输入）和间接注入（恶意指令藏在网页、文档、邮件里被 RAG/工具读进来）。这一篇进入更难防的一类：多轮对话与编码绕过。攻击者不再把攻击载荷写成一眼可见的自然语言，而是把它拆散到多轮对话里逐步…</description>
+      <category>AI安全</category>
+      <category>Prompt注入</category>
+      <category>LLM</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>RAG 知识库投毒：让 AI 检索到恶意内容的原理与防御</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1446-rag-knowledge-poisoning</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1446-rag-knowledge-poisoning</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>RAG（Retrieval-Augmented Generation，检索增强生成）已经成为企业知识库问答、智能客服、代码助手的标配：先从向量库里检索相关文档，再把命中片段塞进提示词让大模型作答。这套架构带来一个容易被忽视的新攻击面——知识…</description>
+      <category>AI安全</category>
+      <category>RAG投毒</category>
+      <category>LLM</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-145810：NebulaGraph metad 未授权用户管理 RPC 可接管整个图集群</title>
       <link>https://coolerhack.github.io/seclog/#/post/1432-nebulagraph-metad-missing-auth-rce</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1432-nebulagraph-metad-missing-auth-rce</guid>
@@ -167,61 +222,6 @@
       <category>检测运营</category>
       <category>Suricata</category>
       <category>检测工程</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-68548（Algernon）：大小写不敏感文件系统上的授权绕过自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1417-cve-2026-68548-algernon-case-insensitive-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1417-cve-2026-68548-algernon-case-insensitive-auth-bypass</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>一个 Go 写的 Web 服务器，把&quot;路径是否受保护&quot;的判断交给了字符串比较，却把同一个路径原样交给文件系统去解析——当文件系统不区分大小写时，这两次解释就可能得出完全不同的结论。CVE-2026-68548 就是这类&quot;授权判断与资源解析不…</description>
-      <category>CVE分析</category>
-      <category>Algernon</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-77398（LabelU）：ORDER BY 排序参数 SQL 注入的代码审计与修复</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1418-cve-2026-77398-labelu-sort-orderby-sqli</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1418-cve-2026-77398-labelu-sort-orderby-sqli</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>&quot;值绑定了，校验也写了，怎么还会注入？&quot;CVE-2026-77398 给出的答案是：参数进入了 SQL 的结构位置（ORDER BY 子句），而校验用的正则没有锚定，只要求&quot;包含&quot;合法片段即可通过。LabelU 是多模态数据标注平台，开放注…</description>
-      <category>CVE分析</category>
-      <category>LabelU</category>
-      <category>SQL注入</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-129107（METTLER TOLEDO）：实验室 pH 计硬编码凭据的设备排查与网络收敛</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1419-cve-2026-129107-mettler-sevenexcellence-hardcoded-credentials</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1419-cve-2026-129107-mettler-sevenexcellence-hardcoded-credentials</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>不是所有 CVE 都发生在服务器上。一台实验室 pH 计，固件里带着一个固定的远程用户账号，攻击者从设备导出的配置文件里拿到凭据，就能以管理员身份改设置和校准参数——直接影响测量结果的完整性。CVE-2026-129107 就是这样的工控/…</description>
-      <category>CVE分析</category>
-      <category>METTLER TOLEDO</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>SSRF 从原理到云元数据：把&quot;服务器替你发请求&quot;变成可控边界</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1420-ssrf-cloud-metadata-defense</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1420-ssrf-cloud-metadata-defense</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>SSRF（Server-Side Request Forgery，服务端请求伪造）的危险之处，在于攻击者不直接访问目标，而是让位于内网、拥有内网身份的服务器替他发请求。当这台服务器能访问云元数据服务时，一次&quot;看起来只是个 URL 参数&quot;的问…</description>
-      <category>漏洞原理</category>
-      <category>SSRF</category>
-      <category>云安全</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>JWT 常见攻击面：none 算法、密钥混淆与弱密钥的防御视角</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1421-jwt-attack-surface-defense</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1421-jwt-attack-surface-defense</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>JWT 本身不是漏洞，&quot;信任了不该信任的头部字段&quot;才是。把 alg 当成协商参数而不是固定配置、把 kid 当成无害的提示、把签名密钥当成可以随便挑的口令——这三类问题几乎每年都会以不同形式重现。本文按 none 算法、RS256→HS25…</description>
-      <category>漏洞原理</category>
-      <category>JWT</category>
-      <category>认证</category>
       <category>2026</category>
     </item>
 </channel></rss>

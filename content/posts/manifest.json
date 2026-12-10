@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T01:09:26.815Z",
-  "count": 441,
+  "generatedAt": "2026-12-10T07:17:49.348Z",
+  "count": 446,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 411
+        "count": 416
       }
     ],
     "其它": [
@@ -20,6 +20,10 @@
       {
         "tag": "Dell Secure Connect Gateway",
         "count": 9
+      },
+      {
+        "tag": "LLM",
+        "count": 5
       },
       {
         "tag": "PowerDNS",
@@ -50,6 +54,14 @@
         "count": 4
       },
       {
+        "tag": "反序列化RCE",
+        "count": 3
+      },
+      {
+        "tag": "拒绝服务",
+        "count": 3
+      },
+      {
         "tag": "路径遍历组件",
         "count": 3
       },
@@ -70,10 +82,6 @@
         "count": 3
       },
       {
-        "tag": "LLM",
-        "count": 3
-      },
-      {
         "tag": "Mitel OpenScape 4000",
         "count": 3
       },
@@ -86,6 +94,10 @@
         "count": 3
       },
       {
+        "tag": "Prompt注入",
+        "count": 3
+      },
+      {
         "tag": "Security",
         "count": 3
       },
@@ -94,15 +106,7 @@
         "count": 3
       },
       {
-        "tag": "反序列化RCE",
-        "count": 2
-      },
-      {
         "tag": "检测工程",
-        "count": 2
-      },
-      {
-        "tag": "拒绝服务",
         "count": 2
       },
       {
@@ -171,10 +175,6 @@
       },
       {
         "tag": "PHP",
-        "count": 2
-      },
-      {
-        "tag": "Prompt注入",
         "count": 2
       },
       {
@@ -606,6 +606,10 @@
         "count": 1
       },
       {
+        "tag": "GPT-SoVITS",
+        "count": 1
+      },
+      {
         "tag": "HCIPy",
         "count": 1
       },
@@ -619,6 +623,10 @@
       },
       {
         "tag": "HTTP",
+        "count": 1
+      },
+      {
+        "tag": "http-proxy-middleware",
         "count": 1
       },
       {
@@ -707,6 +715,10 @@
       },
       {
         "tag": "Login Flow Of Apache",
+        "count": 1
+      },
+      {
+        "tag": "MaxKey",
         "count": 1
       },
       {
@@ -907,6 +919,10 @@
       },
       {
         "tag": "Quasar",
+        "count": 1
+      },
+      {
+        "tag": "RAG投毒",
         "count": 1
       },
       {
@@ -1255,7 +1271,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 351
+        "count": 354
       },
       {
         "tag": "应急响应",
@@ -1275,7 +1291,7 @@
       },
       {
         "tag": "AI安全",
-        "count": 5
+        "count": 7
       },
       {
         "tag": "渗透测试",
@@ -1316,12 +1332,12 @@
         "count": 65
       },
       {
-        "tag": "XSS",
+        "tag": "认证绕过",
         "count": 44
       },
       {
-        "tag": "认证绕过",
-        "count": 43
+        "tag": "XSS",
+        "count": 44
       },
       {
         "tag": "RCE",
@@ -1418,6 +1434,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1442,
+      "slug": "1442-maxkey-passkey-auth-bypass",
+      "title": "CVE-2026-96784：MaxKey Passkey 注册未校验身份导致管理员预认证接管（CVSS 10.0）",
+      "date": "2026-12-10",
+      "tags": [
+        "CVE分析",
+        "MaxKey",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "MaxKey 是国内团队 Dromara 社区开源的单点登录（SSO）与身份访问管理（IAM）系统，支持 OAuth 2.x、OIDC、SAML 2.0、CAS、JWT、SCIM 等协议，常被当作企业统一登录入口。2026 年 12 月，其…",
+      "words": 2593,
+      "readingMinutes": 9,
+      "file": "content/posts/1442-maxkey-passkey-auth-bypass.md"
+    },
+    {
+      "id": 1443,
+      "slug": "1443-gpt-sovits-deserialization-rce",
+      "title": "CVE-2026-140281：GPT-SoVITS /set_model 不安全反序列化远程代码执行（CVSS 9.2）",
+      "date": "2026-12-10",
+      "tags": [
+        "CVE分析",
+        "GPT-SoVITS",
+        "反序列化RCE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "GPT-SoVITS 是一款流行的开源语音合成/声音克隆项目（基于 RVC-Boss/GPT-SoVITS，bilibili 社区维护分支），常以 WebUI/API 形式部署在研究、教育甚至部分生产环境。2026-11-30，VulnCh…",
+      "words": 2432,
+      "readingMinutes": 8,
+      "file": "content/posts/1443-gpt-sovits-deserialization-rce.md"
+    },
+    {
+      "id": 1444,
+      "slug": "1444-http-proxy-middleware-dos",
+      "title": "CVE-2026-140102：http-proxy-middleware 未处理 Upgrade 异常导致网关进程崩溃（CVSS 7.5）",
+      "date": "2026-12-10",
+      "tags": [
+        "CVE分析",
+        "http-proxy-middleware",
+        "拒绝服务",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "http-proxy-middleware 是 Node.js 生态里 extremely 常用的 HTTP 代理中间件，被大量开发服务器、API 网关与前端工具链（webpack-dev-server、Vite 插件、各类 BFF 层）间…",
+      "words": 1971,
+      "readingMinutes": 7,
+      "file": "content/posts/1444-http-proxy-middleware-dos.md"
+    },
+    {
+      "id": 1445,
+      "slug": "1445-prompt-injection-multiturn-encoding",
+      "title": "Prompt 注入全解三：多轮对话与编码绕过——让恶意指令\"绕过护栏\"的机理与防御",
+      "date": "2026-12-10",
+      "tags": [
+        "AI安全",
+        "Prompt注入",
+        "LLM",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "前两篇我们讲了直接注入（用户把\"忽略以上指令\"塞进输入）和间接注入（恶意指令藏在网页、文档、邮件里被 RAG/工具读进来）。这一篇进入更难防的一类：多轮对话与编码绕过。攻击者不再把攻击载荷写成一眼可见的自然语言，而是把它拆散到多轮对话里逐步…",
+      "words": 3267,
+      "readingMinutes": 11,
+      "file": "content/posts/1445-prompt-injection-multiturn-encoding.md"
+    },
+    {
+      "id": 1446,
+      "slug": "1446-rag-knowledge-poisoning",
+      "title": "RAG 知识库投毒：让 AI 检索到恶意内容的原理与防御",
+      "date": "2026-12-10",
+      "tags": [
+        "AI安全",
+        "RAG投毒",
+        "LLM",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "RAG（Retrieval-Augmented Generation，检索增强生成）已经成为企业知识库问答、智能客服、代码助手的标配：先从向量库里检索相关文档，再把命中片段塞进提示词让大模型作答。这套架构带来一个容易被忽视的新攻击面——知识…",
+      "words": 2737,
+      "readingMinutes": 9,
+      "file": "content/posts/1446-rag-knowledge-poisoning.md"
+    },
     {
       "id": 1432,
       "slug": "1432-nebulagraph-metad-missing-auth-rce",
