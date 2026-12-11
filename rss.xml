@@ -5,6 +5,61 @@
     <description>网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘</description>
     <language>zh-CN</language>
     <item>
+      <title>CVE-2026-142748（NemesIIS）：经典 ASP.NET 代码注入未授权 RCE 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1447-cve-2026-142748-nemesiis-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1447-cve-2026-142748-nemesiis-rce</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-08 微软随当月 .NET Framework 累积更新修复了一个影响经典 ASP.NET（运行于 IIS 之上）的代码注入漏洞 CVE-2026-142748，研究者命名为 NemesIIS。它可以用单个精心构造的 HTT…</description>
+      <category>CVE分析</category>
+      <category>Microsoft .NET</category>
+      <category>RCE</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-135389：Pion DTLS 会话缓存提前落盘导致客户端证书认证绕过</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1448-cve-2026-135389-pion-dtls-auth-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1448-cve-2026-135389-pion-dtls-auth-bypass</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>github.com/pion/dtls 是 Go 生态里广泛使用的纯 Go DTLS 实现，被大量实时通信、IoT 与自建安全通道项目依赖。GitHub Advisory GHSA-hhpj-h56m-9f2p 披露 CVE-2026-1…</description>
+      <category>CVE分析</category>
+      <category>Pion DTLS</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-146998：MISP simdjson_plus 扩展越界写未授权 RCE 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1449-cve-2026-146998-misp-oob-write</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1449-cve-2026-146998-misp-oob-write</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MISP（Malware Information Sharing Platform）是威胁情报社区广泛使用的开源情报共享平台。2026-12-08，MISP 披露了三个严重漏洞，其中最危险的是 CVE-2026-146998：一个位于 MI…</description>
+      <category>CVE分析</category>
+      <category>MISP</category>
+      <category>越界写</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>一次供应链投毒事件的应急响应：从可疑依赖到全线收口</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1450-supply-chain-poisoning-incident-response</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1450-supply-chain-poisoning-incident-response</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>供应链投毒不同于单点入侵：恶意代码随着一次看似正常的 npm install、pip install 或容器镜像拉取进入你的构建流水线与生产环境，影响范围可能是所有引用了该依赖的服务。处置时最忌讳&quot;删掉那个包就完事&quot;——真正的难点在于确认投…</description>
+      <category>应急响应</category>
+      <category>供应链</category>
+      <category>取证</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>日志被清除后的痕迹恢复：从&quot;一片空白&quot;里重建时间线</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1451-log-wiping-forensic-recovery</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1451-log-wiping-forensic-recovery</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>攻击者入侵后的标准动作之一就是清除日志：&amp; /var/log/auth.log、:  access.log、wevtutil cl System、删除 journal、清空 shell history。当你接手一台&quot;日志一片空白&quot;的主机时，…</description>
+      <category>应急响应</category>
+      <category>取证</category>
+      <category>日志恢复</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-96784：MaxKey Passkey 注册未校验身份导致管理员预认证接管（CVSS 10.0）</title>
       <link>https://coolerhack.github.io/seclog/#/post/1442-maxkey-passkey-auth-bypass</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1442-maxkey-passkey-auth-bypass</guid>
@@ -167,61 +222,6 @@
       <category>工具实战</category>
       <category>靶场</category>
       <category>Docker</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-145650：pnpm 全局虚拟存储的路径穿越与安装期文件写入</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1427-cve-2026-145650-pnpm-global-virtual-store-traversal</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1427-cve-2026-145650-pnpm-global-virtual-store-traversal</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>包管理器的&quot;缓存目录&quot;通常被视为可以信任的内部区域，但 CVE-2026-145650 说明：只要路径的一段来自攻击者可控的依赖元数据，这个区域就会变成任意文件写入的入口。该问题出现在 pnpm v12 的 Rust 安装路径上，触发条件是…</description>
-      <category>CVE分析</category>
-      <category>pnpm</category>
-      <category>路径穿越</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-59398：Spring 参数化内容协商的无界缓存与拒绝服务</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1428-cve-2026-59398-spring-content-negotiation-dos</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1428-cve-2026-59398-spring-content-negotiation-dos</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>DoS 类漏洞往往不如 RCE 吸睛，但&quot;每个请求都往一个永不清理的 Map 里塞一条攻击者可控的键&quot;这种设计，足以让一个中等严重度的问题长期消耗堆内存。CVE-2026-59398 就属于这一类：它影响启用参数化内容协商的 Spring …</description>
-      <category>CVE分析</category>
-      <category>Spring</category>
-      <category>拒绝服务</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-145654：Obot 把用户名当认证状态导致的 MCP 越权</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1429-cve-2026-145654-obot-mcp-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1429-cve-2026-145654-obot-mcp-auth-bypass</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>&quot;用户能否改自己的用户名&quot;看起来是个产品体验问题，但当授权判断把某个用户名当作&quot;未登录&quot;的标志时，它就成了越权入口。CVE-2026-145654 影响 Obot 0.21.1 至 0.28.1：登录用户可以把自己改名为 anonymous…</description>
-      <category>CVE分析</category>
-      <category>Obot</category>
-      <category>越权访问</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>告警降噪四：抑制规则与误报白名单的落地</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1430-suppression-and-false-positive-whitelist-in-practice</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1430-suppression-and-false-positive-whitelist-in-practice</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>前面几篇讲了指纹化、聚合与风险打分，但 SOC 里最容易被&quot;用坏&quot;的手段恰恰是抑制（suppression）和白名单（whitelist）：它们见效最快，也最容易把真实攻击一起吞掉。本文给出一套可执行的落地方法——先分清两者的语义，再给出带…</description>
-      <category>检测运营</category>
-      <category>告警降噪</category>
-      <category>误报</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>Suricata 规则实战：为一条 CVE 写出可上线的检测规则</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1431-suricata-rule-for-cve-detection-in-practice</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1431-suricata-rule-for-cve-detection-in-practice</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>很多人写 Suricata 规则停在&quot;能告警&quot;，但真正上线还要过三关：语法能通过 -T 校验、误报在可接受范围、性能不会拖垮抓包线程。本文以 CVE-2026-59398（Spring 参数化内容协商 format 参数高基数导致内存增长）…</description>
-      <category>检测运营</category>
-      <category>Suricata</category>
-      <category>检测工程</category>
       <category>2026</category>
     </item>
 </channel></rss>

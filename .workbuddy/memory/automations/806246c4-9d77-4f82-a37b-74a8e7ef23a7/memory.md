@@ -203,3 +203,11 @@
 - 全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP；Python/JS 示例语法校验通过。
 - 构建后 manifest 共 446 篇、最大 id 1446，tagGroups 含 CVE分析(354)/AI安全(7)；冒烟测试 36 通过 / 0 失败。
 - 去重台账已更新，下次从 1447 开始。
+
+## 2026-12-11
+- 不因当天已触发而跳过，仅做内容去重；周五栏目轮换（应急响应案例 / 应急响应）；新增 id 1447–1451（3 CVE + 2 栏目），与 manifest 446 篇历史及台账无重复。
+- CVE：CVE-2026-142748（NemesIIS，.NET Framework 经典 ASP.NET 未授权 RCE，CISA KEV）、CVE-2026-135389（Pion DTLS 会话缓存认证绕过，GHSA-hhpj-h56m-9f2p）、CVE-2026-146998（MISP simdjson_plus 越界写 RCE），覆盖 Web 服务器运行时 / Go 网络加密库 / 威胁情报平台三个技术栈。
+- 栏目：一次供应链投毒事件的应急响应 / 日志被清除后的痕迹恢复（backlog ⑤ 两条已标记 - [x]）。
+- 情报经 GitHub Advisory、CISA/KEV、MSRC、CNVD、NVD、Tenable、CCB Belgium 等交叉验证；全部防御/教学导向，含自查命令/检测规则/修复与授权声明，无武器化 EXP。
+- 构建后 manifest 共 451 篇、最大 id 1451，tagGroups 含 CVE分析(357)/应急响应(32)；冒烟测试 36 通过 / 0 失败。
+- 去重台账已更新，下次从 1452 开始。

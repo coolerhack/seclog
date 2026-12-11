@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T07:17:49.348Z",
-  "count": 446,
+  "generatedAt": "2026-12-11T12:37:44.489Z",
+  "count": 451,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 416
+        "count": 421
       }
     ],
     "其它": [
@@ -20,6 +20,10 @@
       {
         "tag": "Dell Secure Connect Gateway",
         "count": 9
+      },
+      {
+        "tag": "取证",
+        "count": 5
       },
       {
         "tag": "LLM",
@@ -63,10 +67,6 @@
       },
       {
         "tag": "路径遍历组件",
-        "count": 3
-      },
-      {
-        "tag": "取证",
         "count": 3
       },
       {
@@ -119,6 +119,10 @@
       },
       {
         "tag": "信息收集",
+        "count": 2
+      },
+      {
+        "tag": "越界写",
         "count": 2
       },
       {
@@ -282,6 +286,10 @@
         "count": 1
       },
       {
+        "tag": "日志恢复",
+        "count": 1
+      },
+      {
         "tag": "沙箱逃逸",
         "count": 1
       },
@@ -319,10 +327,6 @@
       },
       {
         "tag": "业务逻辑",
-        "count": 1
-      },
-      {
-        "tag": "越界写",
         "count": 1
       },
       {
@@ -758,11 +762,19 @@
         "count": 1
       },
       {
+        "tag": "Microsoft .NET",
+        "count": 1
+      },
+      {
         "tag": "Microsoft Office Visio",
         "count": 1
       },
       {
         "tag": "Mirth Connect",
+        "count": 1
+      },
+      {
+        "tag": "MISP",
         "count": 1
       },
       {
@@ -871,6 +883,10 @@
       },
       {
         "tag": "phpMiniAdmin",
+        "count": 1
+      },
+      {
+        "tag": "Pion DTLS",
         "count": 1
       },
       {
@@ -1271,11 +1287,11 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 354
+        "count": 357
       },
       {
         "tag": "应急响应",
-        "count": 30
+        "count": 32
       },
       {
         "tag": "漏洞原理",
@@ -1333,7 +1349,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 44
+        "count": 45
       },
       {
         "tag": "XSS",
@@ -1341,7 +1357,7 @@
       },
       {
         "tag": "RCE",
-        "count": 40
+        "count": 41
       },
       {
         "tag": "内存破坏",
@@ -1372,16 +1388,16 @@
         "count": 8
       },
       {
+        "tag": "供应链",
+        "count": 7
+      },
+      {
         "tag": "权限治理",
         "count": 7
       },
       {
         "tag": "文件上传",
         "count": 7
-      },
-      {
-        "tag": "供应链",
-        "count": 6
       },
       {
         "tag": "反序列化",
@@ -1434,6 +1450,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1447,
+      "slug": "1447-cve-2026-142748-nemesiis-rce",
+      "title": "CVE-2026-142748（NemesIIS）：经典 ASP.NET 代码注入未授权 RCE 的自查与加固",
+      "date": "2026-12-11",
+      "tags": [
+        "CVE分析",
+        "Microsoft .NET",
+        "RCE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-08 微软随当月 .NET Framework 累积更新修复了一个影响经典 ASP.NET（运行于 IIS 之上）的代码注入漏洞 CVE-2026-142748，研究者命名为 NemesIIS。它可以用单个精心构造的 HTT…",
+      "words": 2173,
+      "readingMinutes": 7,
+      "file": "content/posts/1447-cve-2026-142748-nemesiis-rce.md"
+    },
+    {
+      "id": 1448,
+      "slug": "1448-cve-2026-135389-pion-dtls-auth-bypass",
+      "title": "CVE-2026-135389：Pion DTLS 会话缓存提前落盘导致客户端证书认证绕过",
+      "date": "2026-12-11",
+      "tags": [
+        "CVE分析",
+        "Pion DTLS",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "github.com/pion/dtls 是 Go 生态里广泛使用的纯 Go DTLS 实现，被大量实时通信、IoT 与自建安全通道项目依赖。GitHub Advisory GHSA-hhpj-h56m-9f2p 披露 CVE-2026-1…",
+      "words": 1998,
+      "readingMinutes": 7,
+      "file": "content/posts/1448-cve-2026-135389-pion-dtls-auth-bypass.md"
+    },
+    {
+      "id": 1449,
+      "slug": "1449-cve-2026-146998-misp-oob-write",
+      "title": "CVE-2026-146998：MISP simdjson_plus 扩展越界写未授权 RCE 的自查与加固",
+      "date": "2026-12-11",
+      "tags": [
+        "CVE分析",
+        "MISP",
+        "越界写",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "MISP（Malware Information Sharing Platform）是威胁情报社区广泛使用的开源情报共享平台。2026-12-08，MISP 披露了三个严重漏洞，其中最危险的是 CVE-2026-146998：一个位于 MI…",
+      "words": 1890,
+      "readingMinutes": 6,
+      "file": "content/posts/1449-cve-2026-146998-misp-oob-write.md"
+    },
+    {
+      "id": 1450,
+      "slug": "1450-supply-chain-poisoning-incident-response",
+      "title": "一次供应链投毒事件的应急响应：从可疑依赖到全线收口",
+      "date": "2026-12-11",
+      "tags": [
+        "应急响应",
+        "供应链",
+        "取证",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "供应链投毒不同于单点入侵：恶意代码随着一次看似正常的 npm install、pip install 或容器镜像拉取进入你的构建流水线与生产环境，影响范围可能是所有引用了该依赖的服务。处置时最忌讳\"删掉那个包就完事\"——真正的难点在于确认投…",
+      "words": 2213,
+      "readingMinutes": 7,
+      "file": "content/posts/1450-supply-chain-poisoning-incident-response.md"
+    },
+    {
+      "id": 1451,
+      "slug": "1451-log-wiping-forensic-recovery",
+      "title": "日志被清除后的痕迹恢复：从\"一片空白\"里重建时间线",
+      "date": "2026-12-11",
+      "tags": [
+        "应急响应",
+        "取证",
+        "日志恢复",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "攻击者入侵后的标准动作之一就是清除日志：& /var/log/auth.log、:  access.log、wevtutil cl System、删除 journal、清空 shell history。当你接手一台\"日志一片空白\"的主机时，…",
+      "words": 2368,
+      "readingMinutes": 8,
+      "file": "content/posts/1451-log-wiping-forensic-recovery.md"
+    },
     {
       "id": 1442,
       "slug": "1442-maxkey-passkey-auth-bypass",
