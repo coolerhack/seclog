@@ -220,3 +220,11 @@
 - 构建后 manifest 共 456 篇、最大 id 1456，tagGroups 内容类型含 CVE分析/检测运营/AI安全；冒烟测试 36 通过 / 0 失败。
 - 已提交 78f70d0（增稿）与 7eaa31f（台账），GitHub 与 Gitee 双远程均首次推送成功，三处 HEAD 一致，工作区干净。
 - 去重台账已更新，下次从 1457 开始。
+
+## 2026-12-13（当日再次触发·内容去重后增稿）
+- 不因当天已触发而跳过，仅做内容去重；周日自由选题；新增 id 1457–1461（3 CVE + 2 栏目），与 manifest 456 篇/347 个历史 CVE 及台账无重复。
+- CVE：CVE-2026-145359（MCPJungle `/init` 未授权初始化 RCE，CVSS 4.0 9.2，GHSA-cmc5-fj2v-47vr）、CVE-2026-139922（.NET MsQuic 接收路径 UAF，CVSS 3.1 8.1，GHSA-g8h8-gjm6-rcx9）、CVE-2026-141170（Magnolia CMS FreeMarker SSTI 未授权 RCE，CVSS 3.1 9.8，ENISA EUVD-2026-153848），覆盖 AI/MCP 工具链、运行时/QUIC 协议栈、Web/CMS 三个技术栈。
+- 栏目：MCP 与 Agent 工具链安全：权限过大与工具投毒（AI安全）/ 威胁狩猎实战：用查询发现隐藏的横向移动（检测运营）；backlog ④ ② 两条已标记 - [x]。
+- 情报含 GitHub Advisory（必需来源）、VulnCheck、NVD、MSRC、ENISA EUVD、厂商发行说明与公开 PoC 仓库；全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP。
+- 构建后 manifest 共 461 篇、最大 id 1461，tagGroups 含 CVE分析/AI安全/检测运营；Python 示例语法校验通过；冒烟测试 36 通过 / 0 失败。
+- 已提交 dc4a776（增稿），GitHub 与 Gitee 双远程首次推送即成功，三处 HEAD 一致，工作区干净；台账 `.workbuddy-ai/memory/automations/daily-cve-articles.md` 已更新，下次从 1462 开始。
