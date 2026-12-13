@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T12:37:44.489Z",
-  "count": 451,
+  "generatedAt": "2026-12-13T06:39:21.222Z",
+  "count": 456,
   "tagGroups": {
     "年份": [
       {
         "tag": "2026",
-        "count": 421
+        "count": 426
       }
     ],
     "其它": [
@@ -22,11 +22,11 @@
         "count": 9
       },
       {
-        "tag": "取证",
-        "count": 5
+        "tag": "LLM",
+        "count": 6
       },
       {
-        "tag": "LLM",
+        "tag": "取证",
         "count": 5
       },
       {
@@ -222,7 +222,15 @@
         "count": 1
       },
       {
+        "tag": "代码注入",
+        "count": 1
+      },
+      {
         "tag": "钓鱼邮件",
+        "count": 1
+      },
+      {
+        "tag": "恶意样本",
         "count": 1
       },
       {
@@ -327,6 +335,10 @@
       },
       {
         "tag": "业务逻辑",
+        "count": 1
+      },
+      {
+        "tag": "越狱",
         "count": 1
       },
       {
@@ -622,6 +634,10 @@
         "count": 1
       },
       {
+        "tag": "Hitachi",
+        "count": 1
+      },
+      {
         "tag": "HKUDS Nanobot From 0",
         "count": 1
       },
@@ -647,6 +663,10 @@
       },
       {
         "tag": "IDS",
+        "count": 1
+      },
+      {
+        "tag": "Incus",
         "count": 1
       },
       {
@@ -715,6 +735,10 @@
       },
       {
         "tag": "Llama Cpp B11450",
+        "count": 1
+      },
+      {
+        "tag": "LM Studio",
         "count": 1
       },
       {
@@ -1198,6 +1222,10 @@
         "count": 1
       },
       {
+        "tag": "YARA",
+        "count": 1
+      },
+      {
         "tag": "ZITADEL",
         "count": 1
       }
@@ -1287,19 +1315,19 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 357
+        "count": 360
       },
       {
         "tag": "应急响应",
         "count": 32
       },
       {
-        "tag": "漏洞原理",
+        "tag": "检测运营",
         "count": 25
       },
       {
-        "tag": "检测运营",
-        "count": 24
+        "tag": "漏洞原理",
+        "count": 25
       },
       {
         "tag": "工具实战",
@@ -1307,7 +1335,7 @@
       },
       {
         "tag": "AI安全",
-        "count": 7
+        "count": 8
       },
       {
         "tag": "渗透测试",
@@ -1349,7 +1377,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 45
+        "count": 47
       },
       {
         "tag": "XSS",
@@ -1450,6 +1478,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1452,
+      "slug": "1452-cve-2026-150682-incus-tls-auth-bypass",
+      "title": "CVE-2026-150682：Incus 受限 TLS 证书授权绕过的自查与加固",
+      "date": "2026-12-13",
+      "tags": [
+        "CVE分析",
+        "Incus",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Incus 是 Linux 上广泛使用的系统容器与虚拟机管理器（Canonical LXD 的社区分支），大量私有云与开发平台用它编排工作负载。2026-12-12，NVD 收录了 CVE-2026-150682：持有受限 TLS 证书的客…",
+      "words": 2413,
+      "readingMinutes": 8,
+      "file": "content/posts/1452-cve-2026-150682-incus-tls-auth-bypass.md"
+    },
+    {
+      "id": 1453,
+      "slug": "1453-cve-2026-114771-hitachi-adb-auth-bypass",
+      "title": "CVE-2026-114771：Hitachi Advanced Database 认证绕过的自查与加固",
+      "date": "2026-12-13",
+      "tags": [
+        "CVE分析",
+        "Hitachi",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Hitachi Advanced Database（HADB，日立高级数据库）及其数据绑定组件 Advanced Data Binder 主要面向日本政企与关键行业的核心业务系统。2026-12-08，日立发布安全公告 hitachi-se…",
+      "words": 2336,
+      "readingMinutes": 8,
+      "file": "content/posts/1453-cve-2026-114771-hitachi-adb-auth-bypass.md"
+    },
+    {
+      "id": 1454,
+      "slug": "1454-cve-2026-133995-lmstudio-mcp-code-injection",
+      "title": "CVE-2026-133995：LM Studio MCP 工具 Schema 代码注入 RCE 的自查与加固",
+      "date": "2026-12-13",
+      "tags": [
+        "CVE分析",
+        "LM Studio",
+        "代码注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "LM Studio 是流行的本地大模型桌面运行环境，越来越多人用它挂载 MCP（Model Context Protocol）工具，让模型调用本地脚本、文件与外部服务。2026-11-24，趋势科技 ZDI 披露 ZDI-26-1121（C…",
+      "words": 1958,
+      "readingMinutes": 7,
+      "file": "content/posts/1454-cve-2026-133995-lmstudio-mcp-code-injection.md"
+    },
+    {
+      "id": 1455,
+      "slug": "1455-yara-malware-identification",
+      "title": "YARA 规则在恶意样本识别中的应用：从一条规则到批量检测",
+      "date": "2026-12-13",
+      "tags": [
+        "检测运营",
+        "YARA",
+        "恶意样本",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "YARA 是威胁情报与恶意样本分析的事实标准：它用\"字符串 + 条件表达式\"描述样本特征，一条规则就能在一大堆文件里精准命中某一家族或某一类可疑样本。对 SOC 与检测工程师而言，YARA 的价值在于把分析师的研判结论固化成可复用、可批量执…",
+      "words": 2225,
+      "readingMinutes": 7,
+      "file": "content/posts/1455-yara-malware-identification.md"
+    },
+    {
+      "id": 1456,
+      "slug": "1456-llm-jailbreak-defense",
+      "title": "大模型越狱手法与防护机制的原理：防守方的分类、检测与加固",
+      "date": "2026-12-13",
+      "tags": [
+        "AI安全",
+        "越狱",
+        "LLM",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "\"越狱（Jailbreak）\"指绕过大模型的安全对齐，让模型输出其本应拒绝的内容或执行被禁止的行为。对防守方而言，研究越狱不是为了拿到好用的人质话术，而是为了理解对齐为什么会被绕过、如何在输入/输出/系统三个层面检测与加固。本文从防御视角梳…",
+      "words": 2618,
+      "readingMinutes": 9,
+      "file": "content/posts/1456-llm-jailbreak-defense.md"
+    },
     {
       "id": 1447,
       "slug": "1447-cve-2026-142748-nemesiis-rce",

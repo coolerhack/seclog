@@ -5,6 +5,61 @@
     <description>网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘</description>
     <language>zh-CN</language>
     <item>
+      <title>CVE-2026-150682：Incus 受限 TLS 证书授权绕过的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1452-cve-2026-150682-incus-tls-auth-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1452-cve-2026-150682-incus-tls-auth-bypass</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Incus 是 Linux 上广泛使用的系统容器与虚拟机管理器（Canonical LXD 的社区分支），大量私有云与开发平台用它编排工作负载。2026-12-12，NVD 收录了 CVE-2026-150682：持有受限 TLS 证书的客…</description>
+      <category>CVE分析</category>
+      <category>Incus</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-114771：Hitachi Advanced Database 认证绕过的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1453-cve-2026-114771-hitachi-adb-auth-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1453-cve-2026-114771-hitachi-adb-auth-bypass</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Hitachi Advanced Database（HADB，日立高级数据库）及其数据绑定组件 Advanced Data Binder 主要面向日本政企与关键行业的核心业务系统。2026-12-08，日立发布安全公告 hitachi-se…</description>
+      <category>CVE分析</category>
+      <category>Hitachi</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-133995：LM Studio MCP 工具 Schema 代码注入 RCE 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1454-cve-2026-133995-lmstudio-mcp-code-injection</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1454-cve-2026-133995-lmstudio-mcp-code-injection</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LM Studio 是流行的本地大模型桌面运行环境，越来越多人用它挂载 MCP（Model Context Protocol）工具，让模型调用本地脚本、文件与外部服务。2026-11-24，趋势科技 ZDI 披露 ZDI-26-1121（C…</description>
+      <category>CVE分析</category>
+      <category>LM Studio</category>
+      <category>代码注入</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>YARA 规则在恶意样本识别中的应用：从一条规则到批量检测</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1455-yara-malware-identification</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1455-yara-malware-identification</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>YARA 是威胁情报与恶意样本分析的事实标准：它用&quot;字符串 + 条件表达式&quot;描述样本特征，一条规则就能在一大堆文件里精准命中某一家族或某一类可疑样本。对 SOC 与检测工程师而言，YARA 的价值在于把分析师的研判结论固化成可复用、可批量执…</description>
+      <category>检测运营</category>
+      <category>YARA</category>
+      <category>恶意样本</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>大模型越狱手法与防护机制的原理：防守方的分类、检测与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1456-llm-jailbreak-defense</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1456-llm-jailbreak-defense</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&quot;越狱（Jailbreak）&quot;指绕过大模型的安全对齐，让模型输出其本应拒绝的内容或执行被禁止的行为。对防守方而言，研究越狱不是为了拿到好用的人质话术，而是为了理解对齐为什么会被绕过、如何在输入/输出/系统三个层面检测与加固。本文从防御视角梳…</description>
+      <category>AI安全</category>
+      <category>越狱</category>
+      <category>LLM</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-142748（NemesIIS）：经典 ASP.NET 代码注入未授权 RCE 的自查与加固</title>
       <link>https://coolerhack.github.io/seclog/#/post/1447-cve-2026-142748-nemesiis-rce</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1447-cve-2026-142748-nemesiis-rce</guid>
@@ -167,61 +222,6 @@
       <category>工具实战</category>
       <category>模糊测试</category>
       <category>Burp Suite</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-126714（phpAfterShell）：PHP 文件型会话写入被打断导致的反序列化 RCE</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1437-php-session-file-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1437-php-session-file-rce</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>PHP 的会话（session）默认是写进文件的：session.savehandler=files，数据落在 session.savepath 目录里。CVE-2026-126714（社区命名 phpAfterShell）正是出在这条最默…</description>
-      <category>CVE分析</category>
-      <category>PHP</category>
-      <category>反序列化</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-142005：Wren:AM 旧版 JATO 界面未授权 Java 反序列化可致 RCE</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1438-wrenam-jato-deserialization</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1438-wrenam-jato-deserialization</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Wren:AM 是 Wren Security 维护的开源身份与访问管理（IAM）产品，前身是 OpenAM。CVE-2026-142005 出在它的旧版 JATO 用户界面上：服务端会反序列化请求参数 jato.clientSession…</description>
-      <category>CVE分析</category>
-      <category>Wren:AM</category>
-      <category>反序列化</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-121835：IBM AIX / PowerVM VIOS OS 命令注入远程执行（CVSS 9.8）</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1439-ibm-aix-command-injection</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1439-ibm-aix-command-injection</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>IBM 在 2026-11-30 发布的安全公告（node/7298611）中，一次性披露了影响 AIX 7.2/7.3 与 PowerVM VIOS 4.1 的 20 个漏洞。其中 CVE-2026-121835 最为严重：由于对 OS …</description>
-      <category>CVE分析</category>
-      <category>IBM AIX</category>
-      <category>命令注入</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>sqlmap 实战参数速查与误报规避：把“跑出结果”变成“跑对结果”</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1440-sqlmap-practical-parameters</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1440-sqlmap-practical-parameters</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>sqlmap 是授权渗透测试里最常用的 SQL 注入检测工具，但它也是最容易“跑出一堆看起来像漏洞、实际是误报”的工具。很多人把 -u &lt;url 一丢就开跑，看到 is vulnerable 就写进报告，结果被复测打脸——可能是 WAF 投…</description>
-      <category>工具实战</category>
-      <category>SQL注入</category>
-      <category>sqlmap</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>用 Docker 搭建漏洞靶场：vulhub 使用指南与网络隔离实践</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1441-vulhub-docker-lab-guide</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1441-vulhub-docker-lab-guide</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>想学 Web 漏洞复现，最省事的方式是 vulhub：它把带着已知漏洞的旧版应用打包成 Docker Compose，一条命令就能拉起一个可复现的环境。但“能跑起来”和“跑得安全”是两回事——很多人把靶场端口直接映射到 0.0.0.0、用 …</description>
-      <category>工具实战</category>
-      <category>靶场</category>
-      <category>Docker</category>
       <category>2026</category>
     </item>
 </channel></rss>
