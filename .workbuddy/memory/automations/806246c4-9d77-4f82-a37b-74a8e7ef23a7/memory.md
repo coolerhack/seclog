@@ -211,3 +211,12 @@
 - 情报经 GitHub Advisory、CISA/KEV、MSRC、CNVD、NVD、Tenable、CCB Belgium 等交叉验证；全部防御/教学导向，含自查命令/检测规则/修复与授权声明，无武器化 EXP。
 - 构建后 manifest 共 451 篇、最大 id 1451，tagGroups 含 CVE分析(357)/应急响应(32)；冒烟测试 36 通过 / 0 失败。
 - 去重台账已更新，下次从 1452 开始。
+
+## 2026-12-13
+- 按规则不因当天已触发而跳过，仅做内容去重；周日自由选题；新增 id 1452–1456（3 CVE + 2 栏目），与 manifest 451 篇/344 个历史 CVE 及台账无重复。
+- CVE：CVE-2026-150682（Incus 受限 TLS 证书授权绕过，虚拟化）、CVE-2026-114771（Hitachi Advanced Database 认证绕过，数据库）、CVE-2026-133995（LM Studio MCP 工具 schema 代码注入 RCE，AI 工具链）；经 GitHub Advisory / 厂商公告 / ZDI / NVD 交叉验证。
+- 栏目：YARA 规则在恶意样本识别中的应用（检测运营）、大模型越狱手法与防护机制的原理（AI安全）；backlog ② ④ 两条已标记 - [x]。自由选题轮换，栏目标签为 检测运营 / AI安全。
+- 全部防御/教学导向，含自查命令、检测规则、修复建议与授权声明，无武器化 EXP；标签四段式，Python 示例语法校验通过。
+- 构建后 manifest 共 456 篇、最大 id 1456，tagGroups 内容类型含 CVE分析/检测运营/AI安全；冒烟测试 36 通过 / 0 失败。
+- 已提交 78f70d0（增稿）与 7eaa31f（台账），GitHub 与 Gitee 双远程均首次推送成功，三处 HEAD 一致，工作区干净。
+- 去重台账已更新，下次从 1457 开始。
