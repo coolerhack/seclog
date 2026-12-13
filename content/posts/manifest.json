@@ -1,13 +1,7 @@
 {
-  "generatedAt": "2026-12-13T06:39:21.222Z",
-  "count": 456,
+  "generatedAt": "2026-12-13T06:48:35.060Z",
+  "count": 461,
   "tagGroups": {
-    "年份": [
-      {
-        "tag": "2026",
-        "count": 426
-      }
-    ],
     "其它": [
       {
         "tag": "未标注产品",
@@ -214,6 +208,10 @@
         "count": 2
       },
       {
+        "tag": ".NET",
+        "count": 1
+      },
+      {
         "tag": "靶场",
         "count": 1
       },
@@ -231,6 +229,10 @@
       },
       {
         "tag": "恶意样本",
+        "count": 1
+      },
+      {
+        "tag": "横向移动",
         "count": 1
       },
       {
@@ -330,6 +332,10 @@
         "count": 1
       },
       {
+        "tag": "威胁狩猎",
+        "count": 1
+      },
+      {
         "tag": "误报",
         "count": 1
       },
@@ -367,6 +373,10 @@
       },
       {
         "tag": "Adobe Campaign Classic",
+        "count": 1
+      },
+      {
+        "tag": "Agent",
         "count": 1
       },
       {
@@ -746,7 +756,15 @@
         "count": 1
       },
       {
+        "tag": "Magnolia",
+        "count": 1
+      },
+      {
         "tag": "MaxKey",
+        "count": 1
+      },
+      {
+        "tag": "MCP",
         "count": 1
       },
       {
@@ -755,6 +773,10 @@
       },
       {
         "tag": "MCP工具链",
+        "count": 1
+      },
+      {
+        "tag": "MCPJungle",
         "count": 1
       },
       {
@@ -1062,6 +1084,10 @@
         "count": 1
       },
       {
+        "tag": "SSTI",
+        "count": 1
+      },
+      {
         "tag": "Start Server Core",
         "count": 1
       },
@@ -1143,6 +1169,10 @@
       },
       {
         "tag": "TYPO3 CMS",
+        "count": 1
+      },
+      {
+        "tag": "UAF",
         "count": 1
       },
       {
@@ -1230,6 +1260,12 @@
         "count": 1
       }
     ],
+    "年份": [
+      {
+        "tag": "2026",
+        "count": 431
+      }
+    ],
     "厂商/产品": [
       {
         "tag": "网络设备",
@@ -1315,7 +1351,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 360
+        "count": 363
       },
       {
         "tag": "应急响应",
@@ -1323,7 +1359,7 @@
       },
       {
         "tag": "检测运营",
-        "count": 25
+        "count": 26
       },
       {
         "tag": "漏洞原理",
@@ -1335,7 +1371,7 @@
       },
       {
         "tag": "AI安全",
-        "count": 8
+        "count": 9
       },
       {
         "tag": "渗透测试",
@@ -1377,7 +1413,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 47
+        "count": 48
       },
       {
         "tag": "XSS",
@@ -1572,6 +1608,101 @@
       "words": 2618,
       "readingMinutes": 9,
       "file": "content/posts/1456-llm-jailbreak-defense.md"
+    },
+    {
+      "id": 1457,
+      "slug": "1457-cve-2026-145359-mcpjungle-init-auth-bypass",
+      "title": "CVE-2026-145359：MCPJungle `/init` 未授权初始化导致 RCE 的自查与加固",
+      "date": "2026-12-13",
+      "tags": [
+        "CVE分析",
+        "MCPJungle",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "MCPJungle 是一款用于集中登记、代理与统一暴露 MCP（Model Context Protocol）服务器的网关，很多团队用它把内部工具安全地接给 AI Agent。2026-12-04，NVD 收录了 CVE-2026-1453…",
+      "words": 2275,
+      "readingMinutes": 8,
+      "file": "content/posts/1457-cve-2026-145359-mcpjungle-init-auth-bypass.md"
+    },
+    {
+      "id": 1458,
+      "slug": "1458-cve-2026-139922-msquic-uaf",
+      "title": "CVE-2026-139922：.NET MsQuic 接收路径 Use-After-Free 的自查与加固",
+      "date": "2026-12-13",
+      "tags": [
+        "CVE分析",
+        ".NET",
+        "UAF",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "QUIC 与 HTTP/3 正在成为新的默认传输层，Windows 上终止 QUIC/HTTP/3 流量的服务（Kestrel、网关、CDN 边缘节点）大量直接依赖 MsQuic。2026-12-08，微软发布安全公告 CVE-2026-1…",
+      "words": 2121,
+      "readingMinutes": 7,
+      "file": "content/posts/1458-cve-2026-139922-msquic-uaf.md"
+    },
+    {
+      "id": 1459,
+      "slug": "1459-cve-2026-141170-magnolia-ssti",
+      "title": "CVE-2026-141170：Magnolia CMS 邮件渲染 SSTI 未授权 RCE 的自查与加固",
+      "date": "2026-12-13",
+      "tags": [
+        "CVE分析",
+        "Magnolia",
+        "SSTI",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Magnolia 是欧美政企与大型企业广泛使用的内容管理平台（DX Core 与 CMS Community Edition）。2026-12-11，ENISA 作为 CNA 收录了 CVE-2026-141170：Magnolia 基于 …",
+      "words": 2168,
+      "readingMinutes": 7,
+      "file": "content/posts/1459-cve-2026-141170-magnolia-ssti.md"
+    },
+    {
+      "id": 1460,
+      "slug": "1460-mcp-agent-toolchain-security",
+      "title": "MCP 与 Agent 工具链安全：权限过大与工具投毒的识别与隔离",
+      "date": "2026-12-13",
+      "tags": [
+        "AI安全",
+        "MCP",
+        "Agent",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "MCP（Model Context Protocol）已经成为 LLM 应用调用外部工具的默认协议：一个 Agent 挂载文件读写、数据库查询、Shell 执行、HTTP 请求等 MCP server，就能「替用户干活」。但能力越强，风险越…",
+      "words": 2335,
+      "readingMinutes": 8,
+      "file": "content/posts/1460-mcp-agent-toolchain-security.md"
+    },
+    {
+      "id": 1461,
+      "slug": "1461-threat-hunting-lateral-movement",
+      "title": "威胁狩猎实战：用查询发现隐藏的横向移动",
+      "date": "2026-12-13",
+      "tags": [
+        "检测运营",
+        "威胁狩猎",
+        "横向移动",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "攻击者拿到一台主机后，极少停在原地——他们会枚举域内用户、探测内网端口、用窃取的凭据登录其它机器，最终摸到域控或核心数据。这些「横向移动」行为在单点告警里往往不显眼（一次成功的登录、一次正常的 SMB 连接），但把多台主机、多个日志源串起来…",
+      "words": 1817,
+      "readingMinutes": 6,
+      "file": "content/posts/1461-threat-hunting-lateral-movement.md"
     },
     {
       "id": 1447,

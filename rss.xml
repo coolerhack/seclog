@@ -60,6 +60,61 @@
       <category>2026</category>
     </item>
     <item>
+      <title>CVE-2026-145359：MCPJungle `/init` 未授权初始化导致 RCE 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1457-cve-2026-145359-mcpjungle-init-auth-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1457-cve-2026-145359-mcpjungle-init-auth-bypass</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MCPJungle 是一款用于集中登记、代理与统一暴露 MCP（Model Context Protocol）服务器的网关，很多团队用它把内部工具安全地接给 AI Agent。2026-12-04，NVD 收录了 CVE-2026-1453…</description>
+      <category>CVE分析</category>
+      <category>MCPJungle</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-139922：.NET MsQuic 接收路径 Use-After-Free 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1458-cve-2026-139922-msquic-uaf</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1458-cve-2026-139922-msquic-uaf</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>QUIC 与 HTTP/3 正在成为新的默认传输层，Windows 上终止 QUIC/HTTP/3 流量的服务（Kestrel、网关、CDN 边缘节点）大量直接依赖 MsQuic。2026-12-08，微软发布安全公告 CVE-2026-1…</description>
+      <category>CVE分析</category>
+      <category>.NET</category>
+      <category>UAF</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-141170：Magnolia CMS 邮件渲染 SSTI 未授权 RCE 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1459-cve-2026-141170-magnolia-ssti</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1459-cve-2026-141170-magnolia-ssti</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Magnolia 是欧美政企与大型企业广泛使用的内容管理平台（DX Core 与 CMS Community Edition）。2026-12-11，ENISA 作为 CNA 收录了 CVE-2026-141170：Magnolia 基于 …</description>
+      <category>CVE分析</category>
+      <category>Magnolia</category>
+      <category>SSTI</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>MCP 与 Agent 工具链安全：权限过大与工具投毒的识别与隔离</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1460-mcp-agent-toolchain-security</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1460-mcp-agent-toolchain-security</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MCP（Model Context Protocol）已经成为 LLM 应用调用外部工具的默认协议：一个 Agent 挂载文件读写、数据库查询、Shell 执行、HTTP 请求等 MCP server，就能「替用户干活」。但能力越强，风险越…</description>
+      <category>AI安全</category>
+      <category>MCP</category>
+      <category>Agent</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>威胁狩猎实战：用查询发现隐藏的横向移动</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1461-threat-hunting-lateral-movement</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1461-threat-hunting-lateral-movement</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>攻击者拿到一台主机后，极少停在原地——他们会枚举域内用户、探测内网端口、用窃取的凭据登录其它机器，最终摸到域控或核心数据。这些「横向移动」行为在单点告警里往往不显眼（一次成功的登录、一次正常的 SMB 连接），但把多台主机、多个日志源串起来…</description>
+      <category>检测运营</category>
+      <category>威胁狩猎</category>
+      <category>横向移动</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-142748（NemesIIS）：经典 ASP.NET 代码注入未授权 RCE 的自查与加固</title>
       <link>https://coolerhack.github.io/seclog/#/post/1447-cve-2026-142748-nemesiis-rce</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1447-cve-2026-142748-nemesiis-rce</guid>
@@ -167,61 +222,6 @@
       <category>AI安全</category>
       <category>RAG投毒</category>
       <category>LLM</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-145810：NebulaGraph metad 未授权用户管理 RPC 可接管整个图集群</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1432-nebulagraph-metad-missing-auth-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1432-nebulagraph-metad-missing-auth-rce</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图数据库的元数据服务（metad）掌握着账号、权限与全部分区拓扑，本应是集群里最需要authentication的部分。CVE-2026-145810 却显示：NebulaGraph 3.8.0 及更早版本的 metad Thrift Me…</description>
-      <category>CVE分析</category>
-      <category>NebulaGraph</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-147502：NFS-Ganesha SETACL 请求数量校验缺失导致堆溢出</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1433-nfs-ganesha-setacl-heap-overflow</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1433-nfs-ganesha-setacl-heap-overflow</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>NFS-Ganesha 是把 NFS 协议带到用户态的文件服务器，常见于科研存储、HPC 与容器化 NAS 场景。CVE-2026-147502 影响 V4.0 至 V15.14：其 XDR 解码函数 xdrsetaclargs 在解析 N…</description>
-      <category>CVE分析</category>
-      <category>NFS-Ganesha</category>
-      <category>内存破坏</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-137187：mcp-gitlab 项目白名单对无项目 ID 的路径静默放行</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1434-mcp-gitlab-allowlist-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1434-mcp-gitlab-allowlist-bypass</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>MCP 服务器正在把各种外部 API 包装成“工具”交给 AI Agent 调用，权限边界一旦画错，Agent 就会拿着你以为被限制的能力到处访问。CVE-2026-137187 影响 @zereight/mcp-gitlab 2.2.5 …</description>
-      <category>CVE分析</category>
-      <category>MCP工具链</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>Burp Suite 进阶一：宏与会话处理让授权测试不再被登录态打断</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1435-burp-macro-session-handling</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1435-burp-macro-session-handling</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>做授权测试或自家应用的回归验证时，最耗时的往往不是找漏洞，而是“测着测着登录态掉了”：CSRF token 每次刷新、会话过期、请求里带一次性 nonce。Burp Suite 的宏（Macro） + 会话处理规则（Session Hand…</description>
-      <category>工具实战</category>
-      <category>会话处理</category>
-      <category>Burp Suite</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>Burp Suite 进阶二：Intruder payload 构造技巧与误报规避</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1436-burp-intruder-payloads</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1436-burp-intruder-payloads</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Intruder 是 Burp 里最容易被“跑出满屏误报”的模块：默认 payload 一股脑打出去，状态码 200 一多就以为全是漏洞，其实大半是应用统一返回的成功页。真正用好 Intruder 的关键，是按测试目的选 payload 类…</description>
-      <category>工具实战</category>
-      <category>模糊测试</category>
-      <category>Burp Suite</category>
       <category>2026</category>
     </item>
 </channel></rss>
