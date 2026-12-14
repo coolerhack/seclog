@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T06:48:35.060Z",
-  "count": 461,
+  "generatedAt": "2026-12-14T07:13:30.766Z",
+  "count": 466,
   "tagGroups": {
     "其它": [
       {
@@ -64,6 +64,10 @@
         "count": 3
       },
       {
+        "tag": "文件包含",
+        "count": 3
+      },
+      {
         "tag": "云安全",
         "count": 3
       },
@@ -88,6 +92,10 @@
         "count": 3
       },
       {
+        "tag": "PHP",
+        "count": 3
+      },
+      {
         "tag": "Prompt注入",
         "count": 3
       },
@@ -105,10 +113,6 @@
       },
       {
         "tag": "溯源",
-        "count": 2
-      },
-      {
-        "tag": "文件包含",
         "count": 2
       },
       {
@@ -152,6 +156,10 @@
         "count": 2
       },
       {
+        "tag": "HTTP",
+        "count": 2
+      },
+      {
         "tag": "JWT",
         "count": 2
       },
@@ -169,10 +177,6 @@
       },
       {
         "tag": "Obsidian Tc",
-        "count": 2
-      },
-      {
-        "tag": "PHP",
         "count": 2
       },
       {
@@ -281,6 +285,10 @@
       },
       {
         "tag": "内网安全",
+        "count": 1
+      },
+      {
+        "tag": "请求走私",
         "count": 1
       },
       {
@@ -636,6 +644,10 @@
         "count": 1
       },
       {
+        "tag": "HAProxy",
+        "count": 1
+      },
+      {
         "tag": "HCIPy",
         "count": 1
       },
@@ -649,10 +661,6 @@
       },
       {
         "tag": "HKUDS Nanobot From 0",
-        "count": 1
-      },
-      {
-        "tag": "HTTP",
         "count": 1
       },
       {
@@ -1100,6 +1108,10 @@
         "count": 1
       },
       {
+        "tag": "Supabase",
+        "count": 1
+      },
+      {
         "tag": "Super Magic PHPSandbox",
         "count": 1
       },
@@ -1153,6 +1165,10 @@
       },
       {
         "tag": "Todoist Mcp",
+        "count": 1
+      },
+      {
+        "tag": "Trick",
         "count": 1
       },
       {
@@ -1263,7 +1279,7 @@
     "年份": [
       {
         "tag": "2026",
-        "count": 431
+        "count": 436
       }
     ],
     "厂商/产品": [
@@ -1351,19 +1367,19 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 363
+        "count": 366
       },
       {
         "tag": "应急响应",
         "count": 32
       },
       {
-        "tag": "检测运营",
-        "count": 26
+        "tag": "漏洞原理",
+        "count": 27
       },
       {
-        "tag": "漏洞原理",
-        "count": 25
+        "tag": "检测运营",
+        "count": 26
       },
       {
         "tag": "工具实战",
@@ -1413,7 +1429,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 48
+        "count": 49
       },
       {
         "tag": "XSS",
@@ -1433,14 +1449,14 @@
       },
       {
         "tag": "命令注入",
-        "count": 18
-      },
-      {
-        "tag": "路径穿越",
-        "count": 12
+        "count": 19
       },
       {
         "tag": "SQL注入",
+        "count": 13
+      },
+      {
+        "tag": "路径穿越",
         "count": 12
       },
       {
@@ -1514,6 +1530,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1462,
+      "slug": "1462-cve-2026-93415-haproxy-openmanager-rce",
+      "title": "CVE-2026-93415：HAProxy OpenManager 脚本模板投毒导致节点 root 命令执行的自查与加固",
+      "date": "2026-12-14",
+      "tags": [
+        "CVE分析",
+        "HAProxy",
+        "命令注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "HAProxy OpenManager 是一个用于集中管理和监控 HAProxy 环境的 Web 平台。2026-12-11，NVD 收录了 CVE-2026-93415：该平台在 1.8.10 之前，POST /api/agents/sc…",
+      "words": 2083,
+      "readingMinutes": 7,
+      "file": "content/posts/1462-cve-2026-93415-haproxy-openmanager-rce.md"
+    },
+    {
+      "id": 1463,
+      "slug": "1463-cve-2026-141353-nasa-trick-rce",
+      "title": "CVE-2026-141353：NASA Trick 仿真环境变量服务器未认证 RCE 的自查与加固",
+      "date": "2026-12-14",
+      "tags": [
+        "CVE分析",
+        "Trick",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "NASA Trick 是航空航天与科研领域广泛使用的仿真环境框架。2026-12-02，NVD 与 GitHub Advisory 收录了 CVE-2026-141353：Trick 在 25.1.0 之前默认启用「变量服务器（variab…",
+      "words": 2097,
+      "readingMinutes": 7,
+      "file": "content/posts/1463-cve-2026-141353-nasa-trick-rce.md"
+    },
+    {
+      "id": 1464,
+      "slug": "1464-cve-2026-144665-supabase-studio-sqli",
+      "title": "CVE-2026-144665：Supabase Studio 表编辑器过滤器 SQL 注入的自查与加固",
+      "date": "2026-12-14",
+      "tags": [
+        "CVE分析",
+        "Supabase",
+        "SQL注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Supabase Studio 是 Supabase 自托管栈的可视化管理控制台，其中 Table Editor（表编辑器）用于对数据库表进行增删改查。2026-12-04，GitHub Advisory 与 NVD 收录了 CVE-202…",
+      "words": 1910,
+      "readingMinutes": 6,
+      "file": "content/posts/1464-cve-2026-144665-supabase-studio-sqli.md"
+    },
+    {
+      "id": 1465,
+      "slug": "1465-file-inclusion-advanced",
+      "title": "文件包含进阶：日志投毒、Session 包含与截断绕过（防御视角）",
+      "date": "2026-12-14",
+      "tags": [
+        "漏洞原理",
+        "文件包含",
+        "PHP",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "文件包含（LFI/RFI）的入门篇文章通常止步于 php://filter 读源码、读取 /etc/passwd。但在真实攻防中，攻击者往往用三种「进阶手法」把只读的文件包含升级为代码执行：日志投毒（把 PHP 代码写进可被包含的日志）、S…",
+      "words": 2102,
+      "readingMinutes": 7,
+      "file": "content/posts/1465-file-inclusion-advanced.md"
+    },
+    {
+      "id": 1466,
+      "slug": "1466-crlf-http-request-smuggling",
+      "title": "CRLF 注入与 HTTP 请求走私的原理差异：防守方的识别与加固",
+      "date": "2026-12-14",
+      "tags": [
+        "漏洞原理",
+        "请求走私",
+        "HTTP",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "CRLF 注入（\\r\\n，即回车换行）与 HTTP 请求走私（HTTP Request Smuggling）经常被混为一谈：前者是「往协议里塞换行」的注入原语，后者是「前后端对请求边界理解不一致」导致的协议层攻击。二者有交集（走私常借助 C…",
+      "words": 2200,
+      "readingMinutes": 7,
+      "file": "content/posts/1466-crlf-http-request-smuggling.md"
+    },
     {
       "id": 1452,
       "slug": "1452-cve-2026-150682-incus-tls-auth-bypass",
