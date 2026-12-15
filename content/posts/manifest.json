@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:13:30.766Z",
-  "count": 466,
+  "generatedAt": "2026-12-15T08:54:00.780Z",
+  "count": 471,
   "tagGroups": {
     "其它": [
       {
@@ -112,7 +112,15 @@
         "count": 2
       },
       {
+        "tag": "沙箱逃逸",
+        "count": 2
+      },
+      {
         "tag": "溯源",
+        "count": 2
+      },
+      {
+        "tag": "威胁狩猎",
         "count": 2
       },
       {
@@ -188,6 +196,10 @@
         "count": 2
       },
       {
+        "tag": "SIEM",
+        "count": 2
+      },
+      {
         "tag": "Sigma",
         "count": 2
       },
@@ -209,6 +221,10 @@
       },
       {
         "tag": "Tinypool",
+        "count": 2
+      },
+      {
+        "tag": "Webmin",
         "count": 2
       },
       {
@@ -308,10 +324,6 @@
         "count": 1
       },
       {
-        "tag": "沙箱逃逸",
-        "count": 1
-      },
-      {
         "tag": "社会工程",
         "count": 1
       },
@@ -337,10 +349,6 @@
       },
       {
         "tag": "网络安全",
-        "count": 1
-      },
-      {
-        "tag": "威胁狩猎",
         "count": 1
       },
       {
@@ -384,6 +392,10 @@
         "count": 1
       },
       {
+        "tag": "Aerospike",
+        "count": 1
+      },
+      {
         "tag": "Agent",
         "count": 1
       },
@@ -417,6 +429,10 @@
       },
       {
         "tag": "ASSA ABLOY Seawing SC-1000",
+        "count": 1
+      },
+      {
+        "tag": "ATT&CK",
         "count": 1
       },
       {
@@ -545,6 +561,10 @@
       },
       {
         "tag": "Elixir",
+        "count": 1
+      },
+      {
+        "tag": "ELK",
         "count": 1
       },
       {
@@ -896,6 +916,10 @@
         "count": 1
       },
       {
+        "tag": "NVIDIA",
+        "count": 1
+      },
+      {
         "tag": "OAuth",
         "count": 1
       },
@@ -1029,10 +1053,6 @@
       },
       {
         "tag": "Shell Quote",
-        "count": 1
-      },
-      {
-        "tag": "SIEM",
         "count": 1
       },
       {
@@ -1228,10 +1248,6 @@
         "count": 1
       },
       {
-        "tag": "Webmin",
-        "count": 1
-      },
-      {
         "tag": "Webshell",
         "count": 1
       },
@@ -1279,7 +1295,7 @@
     "年份": [
       {
         "tag": "2026",
-        "count": 436
+        "count": 441
       }
     ],
     "厂商/产品": [
@@ -1367,19 +1383,19 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 366
+        "count": 369
       },
       {
         "tag": "应急响应",
         "count": 32
       },
       {
-        "tag": "漏洞原理",
-        "count": 27
+        "tag": "检测运营",
+        "count": 28
       },
       {
-        "tag": "检测运营",
-        "count": 26
+        "tag": "漏洞原理",
+        "count": 27
       },
       {
         "tag": "工具实战",
@@ -1429,7 +1445,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 49
+        "count": 50
       },
       {
         "tag": "XSS",
@@ -1449,7 +1465,7 @@
       },
       {
         "tag": "命令注入",
-        "count": 19
+        "count": 20
       },
       {
         "tag": "SQL注入",
@@ -1530,6 +1546,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1467,
+      "slug": "1467-cve-2026-24224-cuda-quantum-command-injection",
+      "title": "CVE-2026-24224：NVIDIA CUDA-Quantum 命令注入的自查与加固",
+      "date": "2026-12-15",
+      "tags": [
+        "CVE分析",
+        "NVIDIA",
+        "命令注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-08，NVIDIA 发布安全公告 5934，修复 CUDA-Quantum（CUDA-Q）量子计算开发平台中的操作系统命令注入漏洞 CVE-2026-24224。CVSS v3.1 9.8（AV:N/AC:L/PR:N/UI…",
+      "words": 1911,
+      "readingMinutes": 6,
+      "file": "content/posts/1467-cve-2026-24224-cuda-quantum-command-injection.md"
+    },
+    {
+      "id": 1468,
+      "slug": "1468-cve-2026-55756-aerospike-lua-udf-rce",
+      "title": "CVE-2026-55756：Aerospike Lua UDF 沙箱逃逸的自查与加固",
+      "date": "2026-12-15",
+      "tags": [
+        "CVE分析",
+        "Aerospike",
+        "沙箱逃逸",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-10，Aerospike 发布安全公告 AS-2026-005，GitHub Advisory 同步公开 GHSA-6xcw-p55g-prjw：Aerospike Database Server 的 Lua UDF 子系统…",
+      "words": 1843,
+      "readingMinutes": 6,
+      "file": "content/posts/1468-cve-2026-55756-aerospike-lua-udf-rce.md"
+    },
+    {
+      "id": 1469,
+      "slug": "1469-cve-2026-149213-webmin-extauth-auth-bypass",
+      "title": "CVE-2026-149213：Webmin/Usermin 外部认证换行注入的自查与加固",
+      "date": "2026-12-15",
+      "tags": [
+        "CVE分析",
+        "Webmin",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-10，研究者公开了 CVE-2026-149213 的技术细节：启用外部认证（extauth）的 Webmin < 2.680、Usermin < 2.580，其 validateexternaluser() 在共享 hel…",
+      "words": 1948,
+      "readingMinutes": 6,
+      "file": "content/posts/1469-cve-2026-149213-webmin-extauth-auth-bypass.md"
+    },
+    {
+      "id": 1470,
+      "slug": "1470-attack-tactic-mapping-detection",
+      "title": "ATT&CK 战术映射：把告警翻译成攻击链",
+      "date": "2026-12-15",
+      "tags": [
+        "检测运营",
+        "ATT&CK",
+        "威胁狩猎",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "SOC 里最常见的困境是：告警一条条来了，每条都有名字，却看不出「这是一次入侵」。ATT&CK 战术映射就是把单条告警翻译成「攻击者在第几步、用的什么手法」，再按资产与时间拼回攻击链。本文给出一套只用 Python 标准库即可跑通的最小实现…",
+      "words": 2107,
+      "readingMinutes": 7,
+      "file": "content/posts/1470-attack-tactic-mapping-detection.md"
+    },
+    {
+      "id": 1471,
+      "slug": "1471-elk-security-log-platform",
+      "title": "ELK Stack 搭建安全日志分析平台：从零跑通一条 SSH 爆破检测",
+      "date": "2026-12-15",
+      "tags": [
+        "检测运营",
+        "ELK",
+        "SIEM",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "很多团队买了 SIEM，却连「SSH 爆破告警怎么从日志里跑出来」都要靠人工 grep。本文用 Docker Compose 在隔离实验环境里搭一套最小 ELK（Elasticsearch + Kibana + Logstash + Fil…",
+      "words": 1876,
+      "readingMinutes": 6,
+      "file": "content/posts/1471-elk-security-log-platform.md"
+    },
     {
       "id": 1462,
       "slug": "1462-cve-2026-93415-haproxy-openmanager-rce",

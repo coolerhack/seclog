@@ -228,3 +228,19 @@
 - 情报含 GitHub Advisory（必需来源）、VulnCheck、NVD、MSRC、ENISA EUVD、厂商发行说明与公开 PoC 仓库；全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP。
 - 构建后 manifest 共 461 篇、最大 id 1461，tagGroups 含 CVE分析/AI安全/检测运营；Python 示例语法校验通过；冒烟测试 36 通过 / 0 失败。
 - 已提交 dc4a776（增稿），GitHub 与 Gitee 双远程首次推送即成功，三处 HEAD 一致，工作区干净；台账 `.workbuddy-ai/memory/automations/daily-cve-articles.md` 已更新，下次从 1462 开始。
+
+## 2026-12-14
+- 按规则不因当天已触发而跳过，仅做内容去重；周一栏目轮换（漏洞技术深度 / 漏洞原理）；新增 id 1462–1466（3 CVE + 2 栏目），与 manifest 461 篇/351 个历史 CVE 及台账无重复。
+- CVE：CVE-2026-93415（HAProxy OpenManager 脚本模板越权投毒致节点 root RCE）、CVE-2026-141353（NASA Trick 仿真 variable server 未认证 RCE）、CVE-2026-144665（Supabase Studio 表编辑器过滤器 SQL 注入）；经 GitHub Advisory（GHSA-7rhv-c5pc-69r8 / GHSA-jqq7-cwx5-2gf9 / GHSA-q7jx-87x5-376f，必需来源）、NVD、厂商上游 PR/commit 交叉验证，覆盖负载均衡管理平台、科研仿真运行时、数据库开发工具三个技术栈。
+- 栏目：文件包含进阶（日志投毒/Session 包含/截断绕过）、CRLF 注入与 HTTP 请求走私的原理差异，均取自 backlog ① 漏洞技术深度，两条已标记 - [x]。
+- 全部防御/教学导向，含自查命令、检测规则、修复建议与授权声明，无武器化 EXP；Python 示例语法校验通过；标签四段式，首标签为枚举值。
+- 构建后 manifest 共 466 篇、最大 id 1466，tagGroups 内容类型含 CVE分析(366)/漏洞原理(27)；冒烟测试 36 通过 / 0 失败。
+- 已提交 9ab7a44，GitHub 与 Gitee 双远程首次推送即成功，三处 HEAD 一致，工作区干净。
+- 去重台账 `.workbuddy-ai/memory/automations/daily-cve-articles.md` 已更新，下次从 1467 开始。
+
+## 2026-12-15
+- 按规则不因当天已触发而跳过，仅做内容去重；周二栏目轮换（检测与运营 / 检测运营）；新增 id 1467–1471（3 CVE + 2 栏目），与 manifest 466 篇/353 个历史 CVE 及台账无重复。
+- CVE：CVE-2026-24224（NVIDIA CUDA-Quantum OS 命令注入，9.8，AI/量子开发平台）、CVE-2026-55756（Aerospike Lua UDF 沙箱逃逸 RCE，9.3，数据库）、CVE-2026-149213（Webmin/Usermin extauth CRLF 认证绕过，9.2，服务器管理面板）。
+- 栏目：ATT&CK 战术映射：把告警翻译成攻击链 / ELK Stack 搭建安全日志分析平台（backlog ② 两条已标记 - [x]）。
+- 情报来源含 GitHub Advisory（GHSA-4x7v-43rq-2jq6、GHSA-6xcw-p55g-prjw）、GitHub 公开研究仓库、厂商公告与 NVD；全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP；Python 示例语法校验通过。
+- 构建后 manifest 共 471 篇、最大 id 1471，tagGroups 含 CVE分析(369)/检测运营(28)；冒烟测试 36 通过 / 0 失败。

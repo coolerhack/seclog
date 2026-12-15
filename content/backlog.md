@@ -57,9 +57,9 @@
 - [x] Sigma 规则编写入门：从一条检测需求到可用规则 | Sigma,检测工程,SIEM
 - [x] Suricata 规则实战：写一条完整的 CVE 检测规则 | Suricata,IDS,检测工程
 - [x] YARA 规则在恶意样本识别中的应用 | YARA,恶意样本,检测工程
-- [ ] ATT&CK 战术映射：把告警翻译成攻击链 | ATT&CK,威胁狩猎,检测工程
+- [x] ATT&CK 战术映射：把告警翻译成攻击链 | ATT&CK,威胁狩猎,检测工程
 - [x] 威胁狩猎实战：用查询发现隐藏的横向移动 | 威胁狩猎,横向移动,SIEM
-- [ ] ELK Stack 搭建安全日志分析平台 | ELK,SIEM,日志分析
+- [x] ELK Stack 搭建安全日志分析平台 | ELK,SIEM,日志分析
 - [ ] Splunk SPL 安全分析常用语句速查 | Splunk,SPL,SIEM
 
 ## ③ 工具与实战（标签：工具实战）
