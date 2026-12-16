@@ -244,3 +244,11 @@
 - 栏目：ATT&CK 战术映射：把告警翻译成攻击链 / ELK Stack 搭建安全日志分析平台（backlog ② 两条已标记 - [x]）。
 - 情报来源含 GitHub Advisory（GHSA-4x7v-43rq-2jq6、GHSA-6xcw-p55g-prjw）、GitHub 公开研究仓库、厂商公告与 NVD；全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP；Python 示例语法校验通过。
 - 构建后 manifest 共 471 篇、最大 id 1471，tagGroups 含 CVE分析(369)/检测运营(28)；冒烟测试 36 通过 / 0 失败。
+
+## 2026-12-16
+- 按规则不因当天已触发而跳过，仅做内容去重；周三栏目轮换（工具与实战 / 工具实战）；新增 id 1472–1476（3 CVE + 2 栏目），与 manifest 471 篇/357 个历史 CVE 及台账无重复。
+- CVE：CVE-2026-126124（Ivanti ITSM 反序列化未授权 RCE，CVSS 3.1 10.0，GHSA-4c65-v2g7-669x，企业 ITSM）、CVE-2026-144879（Payara 管理控制台 gadget EL 注入 RCE，9.6，GHSA-782q-j36f-f24v，Java 应用服务器）、CVE-2026-149408（Dockhand ≤1.0.58 备份 helper 镜像越权致宿主机 RCE，CVSS 4.0 9.0，GHSA-v84w-wfwr-xv8p，容器管理面板）；三个技术栈互不相同。
+- 栏目：Nmap 在授权测试中的高级用法 / 靶机网络隔离：用 VirtualBox-VMware 搭建安全实验环境（backlog ③ 两条已标记 - [x]）。
+- 情报来源含 GitHub Advisory（GHSA-4c65-v2g7-669x、GHSA-782q-j36f-f24v、GHSA-xmf7-82qw-4rgv）、NVD、CVE Program、VulnCheck、Ivanti/Payara 厂商公告与修复清单；全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP。
+- 构建后 manifest 共 476 篇、最大 id 1476，tagGroups 内容类型含 CVE分析(372)/工具实战(23)；冒烟测试 36 通过 / 0 失败。
+- 已提交 f8461db（增稿）与 19ec442（台账），GitHub 与 Gitee 双远程均推送成功，三处 HEAD 一致，工作区干净。台账 `.workbuddy-ai/memory/automations/daily-cve-articles.md` 已更新，下次从 id 1477 开始。
