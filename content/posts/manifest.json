@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:54:00.780Z",
-  "count": 471,
+  "generatedAt": "2026-12-16T04:54:28.335Z",
+  "count": 476,
   "tagGroups": {
     "其它": [
       {
@@ -28,6 +28,10 @@
         "count": 5
       },
       {
+        "tag": "反序列化RCE",
+        "count": 4
+      },
+      {
         "tag": "告警降噪",
         "count": 4
       },
@@ -52,10 +56,6 @@
         "count": 4
       },
       {
-        "tag": "反序列化RCE",
-        "count": 3
-      },
-      {
         "tag": "拒绝服务",
         "count": 3
       },
@@ -65,6 +65,10 @@
       },
       {
         "tag": "文件包含",
+        "count": 3
+      },
+      {
+        "tag": "信息收集",
         "count": 3
       },
       {
@@ -92,6 +96,10 @@
         "count": 3
       },
       {
+        "tag": "Nmap",
+        "count": 3
+      },
+      {
         "tag": "PHP",
         "count": 3
       },
@@ -108,6 +116,10 @@
         "count": 3
       },
       {
+        "tag": "靶场",
+        "count": 2
+      },
+      {
         "tag": "检测工程",
         "count": 2
       },
@@ -121,10 +133,6 @@
       },
       {
         "tag": "威胁狩猎",
-        "count": 2
-      },
-      {
-        "tag": "信息收集",
         "count": 2
       },
       {
@@ -180,10 +188,6 @@
         "count": 2
       },
       {
-        "tag": "Nmap",
-        "count": 2
-      },
-      {
         "tag": "Obsidian Tc",
         "count": 2
       },
@@ -232,7 +236,7 @@
         "count": 1
       },
       {
-        "tag": "靶场",
+        "tag": "表达式注入",
         "count": 1
       },
       {
@@ -352,11 +356,19 @@
         "count": 1
       },
       {
+        "tag": "网络隔离",
+        "count": 1
+      },
+      {
         "tag": "误报",
         "count": 1
       },
       {
         "tag": "业务逻辑",
+        "count": 1
+      },
+      {
+        "tag": "越权RCE",
         "count": 1
       },
       {
@@ -540,6 +552,10 @@
         "count": 1
       },
       {
+        "tag": "Dockhand",
+        "count": 1
+      },
+      {
         "tag": "DOMPurify",
         "count": 1
       },
@@ -705,6 +721,10 @@
       },
       {
         "tag": "Incus",
+        "count": 1
+      },
+      {
+        "tag": "Ivanti",
         "count": 1
       },
       {
@@ -953,6 +973,10 @@
       },
       {
         "tag": "Parse 3 10 0",
+        "count": 1
+      },
+      {
+        "tag": "Payara",
         "count": 1
       },
       {
@@ -1295,7 +1319,7 @@
     "年份": [
       {
         "tag": "2026",
-        "count": 441
+        "count": 446
       }
     ],
     "厂商/产品": [
@@ -1383,7 +1407,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 369
+        "count": 372
       },
       {
         "tag": "应急响应",
@@ -1399,7 +1423,7 @@
       },
       {
         "tag": "工具实战",
-        "count": 21
+        "count": 23
       },
       {
         "tag": "AI安全",
@@ -1546,6 +1570,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1472,
+      "slug": "1472-cve-2026-126124-ivanti-itsm-deserialization-rce",
+      "title": "CVE-2026-126124：Ivanti ITSM 反序列化未授权 RCE 的自查与加固",
+      "date": "2026-12-16",
+      "tags": [
+        "CVE分析",
+        "Ivanti",
+        "反序列化RCE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-08，NVD 收录 CVE-2026-126124，GitHub Advisory 同步公开 GHSA-4c65-v2g7-669x：Ivanti IT Service Management（ITSM）在处理不受信数据时存在…",
+      "words": 1864,
+      "readingMinutes": 6,
+      "file": "content/posts/1472-cve-2026-126124-ivanti-itsm-deserialization-rce.md"
+    },
+    {
+      "id": 1473,
+      "slug": "1473-cve-2026-144879-payara-gadget-el-injection-rce",
+      "title": "CVE-2026-144879：Payara 管理控制台 Gadget EL 注入 RCE 的自查与加固",
+      "date": "2026-12-16",
+      "tags": [
+        "CVE分析",
+        "Payara",
+        "表达式注入",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-10，NVD 与 GitHub Advisory 公开 CVE-2026-144879 / GHSA-782q-j36f-f24v：Azul Payara（Java EE / Jakarta EE 应用服务器）管理控制台的 …",
+      "words": 1836,
+      "readingMinutes": 6,
+      "file": "content/posts/1473-cve-2026-144879-payara-gadget-el-injection-rce.md"
+    },
+    {
+      "id": 1474,
+      "slug": "1474-cve-2026-149408-dockhand-helper-image-rce",
+      "title": "CVE-2026-149408：Dockhand 备份镜像越权致宿主机 RCE 的自查与加固",
+      "date": "2026-12-16",
+      "tags": [
+        "CVE分析",
+        "Dockhand",
+        "越权RCE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-10，NVD/CVE Program 收录 CVE-2026-149408，GitHub Advisory 同步公开 GHSA-xmf7-82qw-4rgv（厂商原始公告 GHSA-v84w-wfwr-xv8p）：Dockh…",
+      "words": 1962,
+      "readingMinutes": 7,
+      "file": "content/posts/1474-cve-2026-149408-dockhand-helper-image-rce.md"
+    },
+    {
+      "id": 1475,
+      "slug": "1475-nmap-authorized-testing-advanced",
+      "title": "Nmap 在授权测试中的高级用法：从发现到可验证的证据链",
+      "date": "2026-12-16",
+      "tags": [
+        "工具实战",
+        "Nmap",
+        "信息收集",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Nmap 几乎是每个安全从业者的第一个工具，但很多人只会 nmap -sS -sV target。本文聚焦「授权测试里怎么把 Nmap 用得准、用得稳、能用产出说话」：脚本引擎（NSE）的正确打开方式、时序与防火墙规避的边界、结果的结构化保…",
+      "words": 1929,
+      "readingMinutes": 6,
+      "file": "content/posts/1475-nmap-authorized-testing-advanced.md"
+    },
+    {
+      "id": 1476,
+      "slug": "1476-lab-network-isolation-virtualbox-vmware",
+      "title": "靶机网络隔离：用 VirtualBox/VMware 搭建安全实验环境",
+      "date": "2026-12-16",
+      "tags": [
+        "工具实战",
+        "靶场",
+        "网络隔离",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "做漏洞复现、恶意样本分析或渗透学习，第一原则不是「工具装齐」，而是「实验环境绝不能连到生产网络」。一旦靶机桥接到办公网，勒索样本或反弹 Shell 就可能横向感染真实资产。本文给出用 VirtualBox 与 VMware 搭建网络隔离靶场…",
+      "words": 1998,
+      "readingMinutes": 7,
+      "file": "content/posts/1476-lab-network-isolation-virtualbox-vmware.md"
+    },
     {
       "id": 1467,
       "slug": "1467-cve-2026-24224-cuda-quantum-command-injection",

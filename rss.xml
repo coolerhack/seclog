@@ -5,6 +5,61 @@
     <description>网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘</description>
     <language>zh-CN</language>
     <item>
+      <title>CVE-2026-126124：Ivanti ITSM 反序列化未授权 RCE 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1472-cve-2026-126124-ivanti-itsm-deserialization-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1472-cve-2026-126124-ivanti-itsm-deserialization-rce</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-08，NVD 收录 CVE-2026-126124，GitHub Advisory 同步公开 GHSA-4c65-v2g7-669x：Ivanti IT Service Management（ITSM）在处理不受信数据时存在…</description>
+      <category>CVE分析</category>
+      <category>Ivanti</category>
+      <category>反序列化RCE</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-144879：Payara 管理控制台 Gadget EL 注入 RCE 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1473-cve-2026-144879-payara-gadget-el-injection-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1473-cve-2026-144879-payara-gadget-el-injection-rce</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-10，NVD 与 GitHub Advisory 公开 CVE-2026-144879 / GHSA-782q-j36f-f24v：Azul Payara（Java EE / Jakarta EE 应用服务器）管理控制台的 …</description>
+      <category>CVE分析</category>
+      <category>Payara</category>
+      <category>表达式注入</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-149408：Dockhand 备份镜像越权致宿主机 RCE 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1474-cve-2026-149408-dockhand-helper-image-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1474-cve-2026-149408-dockhand-helper-image-rce</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-10，NVD/CVE Program 收录 CVE-2026-149408，GitHub Advisory 同步公开 GHSA-xmf7-82qw-4rgv（厂商原始公告 GHSA-v84w-wfwr-xv8p）：Dockh…</description>
+      <category>CVE分析</category>
+      <category>Dockhand</category>
+      <category>越权RCE</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>Nmap 在授权测试中的高级用法：从发现到可验证的证据链</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1475-nmap-authorized-testing-advanced</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1475-nmap-authorized-testing-advanced</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Nmap 几乎是每个安全从业者的第一个工具，但很多人只会 nmap -sS -sV target。本文聚焦「授权测试里怎么把 Nmap 用得准、用得稳、能用产出说话」：脚本引擎（NSE）的正确打开方式、时序与防火墙规避的边界、结果的结构化保…</description>
+      <category>工具实战</category>
+      <category>Nmap</category>
+      <category>信息收集</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>靶机网络隔离：用 VirtualBox/VMware 搭建安全实验环境</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1476-lab-network-isolation-virtualbox-vmware</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1476-lab-network-isolation-virtualbox-vmware</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>做漏洞复现、恶意样本分析或渗透学习，第一原则不是「工具装齐」，而是「实验环境绝不能连到生产网络」。一旦靶机桥接到办公网，勒索样本或反弹 Shell 就可能横向感染真实资产。本文给出用 VirtualBox 与 VMware 搭建网络隔离靶场…</description>
+      <category>工具实战</category>
+      <category>靶场</category>
+      <category>网络隔离</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-24224：NVIDIA CUDA-Quantum 命令注入的自查与加固</title>
       <link>https://coolerhack.github.io/seclog/#/post/1467-cve-2026-24224-cuda-quantum-command-injection</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1467-cve-2026-24224-cuda-quantum-command-injection</guid>
@@ -167,61 +222,6 @@
       <category>AI安全</category>
       <category>越狱</category>
       <category>LLM</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-145359：MCPJungle `/init` 未授权初始化导致 RCE 的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1457-cve-2026-145359-mcpjungle-init-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1457-cve-2026-145359-mcpjungle-init-auth-bypass</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>MCPJungle 是一款用于集中登记、代理与统一暴露 MCP（Model Context Protocol）服务器的网关，很多团队用它把内部工具安全地接给 AI Agent。2026-12-04，NVD 收录了 CVE-2026-1453…</description>
-      <category>CVE分析</category>
-      <category>MCPJungle</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-139922：.NET MsQuic 接收路径 Use-After-Free 的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1458-cve-2026-139922-msquic-uaf</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1458-cve-2026-139922-msquic-uaf</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>QUIC 与 HTTP/3 正在成为新的默认传输层，Windows 上终止 QUIC/HTTP/3 流量的服务（Kestrel、网关、CDN 边缘节点）大量直接依赖 MsQuic。2026-12-08，微软发布安全公告 CVE-2026-1…</description>
-      <category>CVE分析</category>
-      <category>.NET</category>
-      <category>UAF</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-141170：Magnolia CMS 邮件渲染 SSTI 未授权 RCE 的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1459-cve-2026-141170-magnolia-ssti</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1459-cve-2026-141170-magnolia-ssti</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Magnolia 是欧美政企与大型企业广泛使用的内容管理平台（DX Core 与 CMS Community Edition）。2026-12-11，ENISA 作为 CNA 收录了 CVE-2026-141170：Magnolia 基于 …</description>
-      <category>CVE分析</category>
-      <category>Magnolia</category>
-      <category>SSTI</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>MCP 与 Agent 工具链安全：权限过大与工具投毒的识别与隔离</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1460-mcp-agent-toolchain-security</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1460-mcp-agent-toolchain-security</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>MCP（Model Context Protocol）已经成为 LLM 应用调用外部工具的默认协议：一个 Agent 挂载文件读写、数据库查询、Shell 执行、HTTP 请求等 MCP server，就能「替用户干活」。但能力越强，风险越…</description>
-      <category>AI安全</category>
-      <category>MCP</category>
-      <category>Agent</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>威胁狩猎实战：用查询发现隐藏的横向移动</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1461-threat-hunting-lateral-movement</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1461-threat-hunting-lateral-movement</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>攻击者拿到一台主机后，极少停在原地——他们会枚举域内用户、探测内网端口、用窃取的凭据登录其它机器，最终摸到域控或核心数据。这些「横向移动」行为在单点告警里往往不显眼（一次成功的登录、一次正常的 SMB 连接），但把多台主机、多个日志源串起来…</description>
-      <category>检测运营</category>
-      <category>威胁狩猎</category>
-      <category>横向移动</category>
       <category>2026</category>
     </item>
 </channel></rss>
