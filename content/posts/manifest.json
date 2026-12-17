@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T04:54:28.335Z",
-  "count": 476,
+  "generatedAt": "2026-12-17T01:19:46.249Z",
+  "count": 481,
   "tagGroups": {
     "其它": [
       {
@@ -256,11 +256,19 @@
         "count": 1
       },
       {
+        "tag": "工具投毒",
+        "count": 1
+      },
+      {
         "tag": "横向移动",
         "count": 1
       },
       {
         "tag": "后门",
+        "count": 1
+      },
+      {
+        "tag": "后门触发词",
         "count": 1
       },
       {
@@ -289,6 +297,10 @@
       },
       {
         "tag": "模型安全",
+        "count": 1
+      },
+      {
+        "tag": "模型供应链",
         "count": 1
       },
       {
@@ -365,6 +377,10 @@
       },
       {
         "tag": "业务逻辑",
+        "count": 1
+      },
+      {
+        "tag": "越权",
         "count": 1
       },
       {
@@ -493,6 +509,10 @@
       },
       {
         "tag": "ChronoForms",
+        "count": 1
+      },
+      {
+        "tag": "CircleCI",
         "count": 1
       },
       {
@@ -824,6 +844,10 @@
         "count": 1
       },
       {
+        "tag": "MCP供应链",
+        "count": 1
+      },
+      {
         "tag": "MCPJungle",
         "count": 1
       },
@@ -857,6 +881,10 @@
       },
       {
         "tag": "Microsoft .NET",
+        "count": 1
+      },
+      {
+        "tag": "Microsoft Exchange",
         "count": 1
       },
       {
@@ -1104,6 +1132,10 @@
         "count": 1
       },
       {
+        "tag": "Snipe-IT",
+        "count": 1
+      },
+      {
         "tag": "SOC流程",
         "count": 1
       },
@@ -1236,6 +1268,10 @@
         "count": 1
       },
       {
+        "tag": "UAF-RCE",
+        "count": 1
+      },
+      {
         "tag": "Ultimate Member",
         "count": 1
       },
@@ -1319,7 +1355,7 @@
     "年份": [
       {
         "tag": "2026",
-        "count": 446
+        "count": 451
       }
     ],
     "厂商/产品": [
@@ -1407,7 +1443,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 372
+        "count": 375
       },
       {
         "tag": "应急响应",
@@ -1427,7 +1463,7 @@
       },
       {
         "tag": "AI安全",
-        "count": 9
+        "count": 11
       },
       {
         "tag": "渗透测试",
@@ -1469,7 +1505,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 50
+        "count": 51
       },
       {
         "tag": "XSS",
@@ -1570,6 +1606,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1477,
+      "slug": "1477-cve-2026-95858-circleci-mcp-unauth-access",
+      "title": "CVE-2026-95858：CircleCI MCP Server 共享令牌模式未认证远程调用的自查与加固",
+      "date": "2026-12-17",
+      "tags": [
+        "CVE分析",
+        "CircleCI",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-09，NVD 收录 CVE-2026-95858；GitHub Advisory 同步公开 GHSA-xv5j-cwgj-22r4（Reviewed，2026-12-11 更新）：@circleci/mcp-server-c…",
+      "words": 2419,
+      "readingMinutes": 8,
+      "file": "content/posts/1477-cve-2026-95858-circleci-mcp-unauth-access.md"
+    },
+    {
+      "id": 1478,
+      "slug": "1478-cve-2026-118158-exchange-uaf-rce",
+      "title": "CVE-2026-118158：Microsoft Exchange Server 释放后使用未授权 RCE 的自查与加固",
+      "date": "2026-12-17",
+      "tags": [
+        "CVE分析",
+        "Microsoft Exchange",
+        "UAF-RCE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-08（12 月补丁星期二），NVD 收录 CVE-2026-118158：Microsoft Exchange Server 存在释放后使用（Use-After-Free，UAF）缺陷，未经授权的远程攻击者可借此在网络上执行…",
+      "words": 2165,
+      "readingMinutes": 7,
+      "file": "content/posts/1478-cve-2026-118158-exchange-uaf-rce.md"
+    },
+    {
+      "id": 1479,
+      "slug": "1479-cve-2026-130175-snipeit-fmcs-tenant-bypass",
+      "title": "CVE-2026-130175：Snipe-IT FMCS 租户隔离绕过的自查与加固",
+      "date": "2026-12-17",
+      "tags": [
+        "CVE分析",
+        "Snipe-IT",
+        "越权",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-09，NVD 收录 CVE-2026-130175，GitHub Advisory 同步公开 GHSA-8hq6-r8cw-gqwh：Snipe-IT（IT 资产/许可证管理系统）在 8.7.0 至 8.8.0 之前，严格 …",
+      "words": 2166,
+      "readingMinutes": 7,
+      "file": "content/posts/1479-cve-2026-130175-snipeit-fmcs-tenant-bypass.md"
+    },
+    {
+      "id": 1480,
+      "slug": "1480-malicious-mcp-server-detection-isolation",
+      "title": "恶意 MCP Server 的识别与隔离：从供应链入口到运行时的防守清单",
+      "date": "2026-12-17",
+      "tags": [
+        "AI安全",
+        "MCP供应链",
+        "工具投毒",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "MCP（Model Context Protocol）让 AI 客户端把本地或远程的「工具服务器」接入模型，工具描述、参数 schema 和执行逻辑都由 MCP Server 提供。这也带来一个新的供应链面：你接入的 MCP Server …",
+      "words": 2541,
+      "readingMinutes": 8,
+      "file": "content/posts/1480-malicious-mcp-server-detection-isolation.md"
+    },
+    {
+      "id": 1481,
+      "slug": "1481-model-supply-chain-poisoning-backdoor",
+      "title": "模型供应链安全：模型投毒与后门触发词的原理与防御落地",
+      "date": "2026-12-17",
+      "tags": [
+        "AI安全",
+        "模型供应链",
+        "后门触发词",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "很多团队把「从 Hugging Face 拉一个模型 / 用某个微调权重」当成普通的依赖安装，但模型文件本身就是可执行代码的载体：PyTorch 的 .bin 可用 torch.load 反序列化出任意对象，.safetensors 虽只存…",
+      "words": 2424,
+      "readingMinutes": 8,
+      "file": "content/posts/1481-model-supply-chain-poisoning-backdoor.md"
+    },
     {
       "id": 1472,
       "slug": "1472-cve-2026-126124-ivanti-itsm-deserialization-rce",

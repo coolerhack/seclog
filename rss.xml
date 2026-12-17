@@ -5,6 +5,61 @@
     <description>网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘</description>
     <language>zh-CN</language>
     <item>
+      <title>CVE-2026-95858：CircleCI MCP Server 共享令牌模式未认证远程调用的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1477-cve-2026-95858-circleci-mcp-unauth-access</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1477-cve-2026-95858-circleci-mcp-unauth-access</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-09，NVD 收录 CVE-2026-95858；GitHub Advisory 同步公开 GHSA-xv5j-cwgj-22r4（Reviewed，2026-12-11 更新）：@circleci/mcp-server-c…</description>
+      <category>CVE分析</category>
+      <category>CircleCI</category>
+      <category>认证绕过</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-118158：Microsoft Exchange Server 释放后使用未授权 RCE 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1478-cve-2026-118158-exchange-uaf-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1478-cve-2026-118158-exchange-uaf-rce</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-08（12 月补丁星期二），NVD 收录 CVE-2026-118158：Microsoft Exchange Server 存在释放后使用（Use-After-Free，UAF）缺陷，未经授权的远程攻击者可借此在网络上执行…</description>
+      <category>CVE分析</category>
+      <category>Microsoft Exchange</category>
+      <category>UAF-RCE</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-130175：Snipe-IT FMCS 租户隔离绕过的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1479-cve-2026-130175-snipeit-fmcs-tenant-bypass</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1479-cve-2026-130175-snipeit-fmcs-tenant-bypass</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-09，NVD 收录 CVE-2026-130175，GitHub Advisory 同步公开 GHSA-8hq6-r8cw-gqwh：Snipe-IT（IT 资产/许可证管理系统）在 8.7.0 至 8.8.0 之前，严格 …</description>
+      <category>CVE分析</category>
+      <category>Snipe-IT</category>
+      <category>越权</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>恶意 MCP Server 的识别与隔离：从供应链入口到运行时的防守清单</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1480-malicious-mcp-server-detection-isolation</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1480-malicious-mcp-server-detection-isolation</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MCP（Model Context Protocol）让 AI 客户端把本地或远程的「工具服务器」接入模型，工具描述、参数 schema 和执行逻辑都由 MCP Server 提供。这也带来一个新的供应链面：你接入的 MCP Server …</description>
+      <category>AI安全</category>
+      <category>MCP供应链</category>
+      <category>工具投毒</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>模型供应链安全：模型投毒与后门触发词的原理与防御落地</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1481-model-supply-chain-poisoning-backdoor</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1481-model-supply-chain-poisoning-backdoor</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>很多团队把「从 Hugging Face 拉一个模型 / 用某个微调权重」当成普通的依赖安装，但模型文件本身就是可执行代码的载体：PyTorch 的 .bin 可用 torch.load 反序列化出任意对象，.safetensors 虽只存…</description>
+      <category>AI安全</category>
+      <category>模型供应链</category>
+      <category>后门触发词</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-126124：Ivanti ITSM 反序列化未授权 RCE 的自查与加固</title>
       <link>https://coolerhack.github.io/seclog/#/post/1472-cve-2026-126124-ivanti-itsm-deserialization-rce</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1472-cve-2026-126124-ivanti-itsm-deserialization-rce</guid>
@@ -167,61 +222,6 @@
       <category>漏洞原理</category>
       <category>请求走私</category>
       <category>HTTP</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-150682：Incus 受限 TLS 证书授权绕过的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1452-cve-2026-150682-incus-tls-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1452-cve-2026-150682-incus-tls-auth-bypass</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Incus 是 Linux 上广泛使用的系统容器与虚拟机管理器（Canonical LXD 的社区分支），大量私有云与开发平台用它编排工作负载。2026-12-12，NVD 收录了 CVE-2026-150682：持有受限 TLS 证书的客…</description>
-      <category>CVE分析</category>
-      <category>Incus</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-114771：Hitachi Advanced Database 认证绕过的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1453-cve-2026-114771-hitachi-adb-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1453-cve-2026-114771-hitachi-adb-auth-bypass</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Hitachi Advanced Database（HADB，日立高级数据库）及其数据绑定组件 Advanced Data Binder 主要面向日本政企与关键行业的核心业务系统。2026-12-08，日立发布安全公告 hitachi-se…</description>
-      <category>CVE分析</category>
-      <category>Hitachi</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-133995：LM Studio MCP 工具 Schema 代码注入 RCE 的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1454-cve-2026-133995-lmstudio-mcp-code-injection</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1454-cve-2026-133995-lmstudio-mcp-code-injection</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>LM Studio 是流行的本地大模型桌面运行环境，越来越多人用它挂载 MCP（Model Context Protocol）工具，让模型调用本地脚本、文件与外部服务。2026-11-24，趋势科技 ZDI 披露 ZDI-26-1121（C…</description>
-      <category>CVE分析</category>
-      <category>LM Studio</category>
-      <category>代码注入</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>YARA 规则在恶意样本识别中的应用：从一条规则到批量检测</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1455-yara-malware-identification</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1455-yara-malware-identification</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>YARA 是威胁情报与恶意样本分析的事实标准：它用&quot;字符串 + 条件表达式&quot;描述样本特征，一条规则就能在一大堆文件里精准命中某一家族或某一类可疑样本。对 SOC 与检测工程师而言，YARA 的价值在于把分析师的研判结论固化成可复用、可批量执…</description>
-      <category>检测运营</category>
-      <category>YARA</category>
-      <category>恶意样本</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>大模型越狱手法与防护机制的原理：防守方的分类、检测与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1456-llm-jailbreak-defense</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1456-llm-jailbreak-defense</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>&quot;越狱（Jailbreak）&quot;指绕过大模型的安全对齐，让模型输出其本应拒绝的内容或执行被禁止的行为。对防守方而言，研究越狱不是为了拿到好用的人质话术，而是为了理解对齐为什么会被绕过、如何在输入/输出/系统三个层面检测与加固。本文从防御视角梳…</description>
-      <category>AI安全</category>
-      <category>越狱</category>
-      <category>LLM</category>
       <category>2026</category>
     </item>
 </channel></rss>
