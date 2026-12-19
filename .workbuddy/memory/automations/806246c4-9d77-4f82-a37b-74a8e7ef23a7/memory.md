@@ -252,3 +252,20 @@
 - 情报来源含 GitHub Advisory（GHSA-4c65-v2g7-669x、GHSA-782q-j36f-f24v、GHSA-xmf7-82qw-4rgv）、NVD、CVE Program、VulnCheck、Ivanti/Payara 厂商公告与修复清单；全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP。
 - 构建后 manifest 共 476 篇、最大 id 1476，tagGroups 内容类型含 CVE分析(372)/工具实战(23)；冒烟测试 36 通过 / 0 失败。
 - 已提交 f8461db（增稿）与 19ec442（台账），GitHub 与 Gitee 双远程均推送成功，三处 HEAD 一致，工作区干净。台账 `.workbuddy-ai/memory/automations/daily-cve-articles.md` 已更新，下次从 id 1477 开始。
+
+## 2026-12-17
+- 按规则不因当天已触发而跳过，仅做内容去重；周四栏目轮换（AI 安全 / AI安全）；新增 id 1477–1481（3 CVE + 2 栏目），与 manifest 476 篇/361 个历史 CVE 及台账无重复。
+- CVE：CVE-2026-95858（CircleCI MCP Server 共享令牌模式 Host/Origin 绕过未认证远程调用，CVSS 4.0 9.0，GHSA-xv5j-cwgj-22r4）、CVE-2026-118158（Exchange Server UAF 未授权 RCE，CVSS 3.1 9.8）、CVE-2026-130175（Snipe-IT FMCS 租户隔离绕过，CVSS 3.1 8.5，GHSA-8hq6-r8cw-gqwh），覆盖 AI/CI 工具链、邮件中间件、PHP Web 应用三个技术栈。
+- 栏目：恶意 MCP Server 的识别与隔离 / 模型供应链安全：模型投毒与后门触发词（backlog ④ 两条已标记 - [x]）。
+- 情报来源含 GitHub Advisory（必需来源）、NVD、CVE Program、厂商 PR/commit、MSRC、研究博客；全部防御/教学导向，含自查命令/检测规则/修复/授权声明，无武器化 EXP；Python 示例语法校验 5 块通过。
+- 构建后 manifest 共 481 篇、最大 id 1481，tagGroups 含 CVE分析(375)/AI安全(11)；冒烟测试 36 通过 / 0 失败。
+- 已提交 5f1d2f5（增稿）与 76f263d（台账），GitHub 与 Gitee 双远程均首次推送成功，三处 HEAD 一致，工作区干净。台账已更新，下次从 id 1482 开始。
+
+## 2026-12-19
+- 按规则不因当天已触发而跳过，仅做内容去重；周六自由选题；新增 id 1482–1486（3 CVE + 2 栏目），与 manifest 481 篇基线历史及台账无重复，三 CVE 互不重复。
+- 发现工作区遗留 5 篇本应今日交付的文章（1482–1486）已写好并构建但未记台账/未提交；经核验质量与去重后，作为本轮产出收尾。
+- CVE：CVE-2026-75789（Pandora ITSM 文件上传任意写未认证 RCE，v4.0 9.2，GHSA-3gp9-cgx6-2g5h）、CVE-2026-131524（Cisco ASA/FTD VPN Web Server 堆溢出 root RCE，10.0，CISA KEV 在野，cisco-sa-asaftd-vpn-rce-r4rHZ4QV）、CVE-2026-130807（Apache httpd mod_ssl HTTP/2 UAF，9.8，GHSA-px78-mw3v-849r），覆盖 Web/ITSM、边界网络设备、Web 服务器三个技术栈。
+- 栏目：模型窃取与成员推断攻击的原理（AI安全）/ Splunk SPL 安全分析常用语句速查（检测运营），backlog ④ ② 两条已标记 - [x]。
+- 情报含 GitHub Advisory（必需来源）、Cisco 官方公告、CVE.org、NVD、CISA KEV、Apache oss-security 及多家安全厂商交叉验证；3 个 CVE 均经 WebSearch 实时核实为真实编号；全部防御/教学导向，无武器化 EXP。
+- 构建后 manifest 共 486 篇、最大 id 1486，tagGroups 内容类型含 CVE分析/检测运营/AI安全；冒烟测试 36 通过 / 0 失败。
+- 已提交并推送 GitHub 与 Gitee 双远程。台账已更新，下次从 id 1487 开始。

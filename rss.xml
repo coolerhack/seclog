@@ -5,6 +5,61 @@
     <description>网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘</description>
     <language>zh-CN</language>
     <item>
+      <title>CVE-2026-75789：Pandora ITSM 文件上传任意写导致 RCE 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1482-cve-2026-75789-pandora-itsm-file-upload-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1482-cve-2026-75789-pandora-itsm-file-upload-rce</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-15，NVD 收录 CVE-2026-75789，GitHub Advisory 同步公开 GHSA-3gp9-cgx6-2g5h：Pandora ITSM 5.0.109-260603 的文件上传组件未校验目标路径与文件类…</description>
+      <category>CVE分析</category>
+      <category>Pandora FMS</category>
+      <category>文件上传</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-131524：Cisco ASA/FTD VPN Web 服务器未认证 RCE 的自查与狩猎</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1483-cve-2026-131524-cisco-asa-ftd-vpn-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1483-cve-2026-131524-cisco-asa-ftd-vpn-rce</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-16，Cisco 发布紧急公告 cisco-sa-asaftd-vpn-rce-r4rHZ4QV，披露 CVE-2026-131524：Secure Firewall ASA 与 FTD 的 VPN Web 服务器在处置内部…</description>
+      <category>CVE分析</category>
+      <category>Cisco</category>
+      <category>缓冲区溢出</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-130807：Apache HTTP Server mod_ssl HTTP/2 连接关闭 UAF 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1484-cve-2026-130807-apache-httpd-mod-ssl-uaf</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1484-cve-2026-130807-apache-httpd-mod-ssl-uaf</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-09，Apache HTTP Server 2.4.72 发布，修复 CVE-2026-130807：modssl 在 HTTP/2 连接进行中遇到 TLS 协议错误、进入连接关闭阶段时存在释放后使用（Use-After-F…</description>
+      <category>CVE分析</category>
+      <category>Apache</category>
+      <category>释放后使用</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>模型窃取与成员推断攻击的原理：用自己的模型做一次泄漏评估</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1485-model-extraction-membership-inference</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1485-model-extraction-membership-inference</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>模型即服务（MaaS）把一个原本封闭的模型变成了可调用的 API：调用方提交输入、拿到输出（标签、概率或生成文本）。这带来两类常被忽视的隐私与资产风险：成员推断（判断某条数据是否在训练集里）与模型窃取（通过大量查询训练一个行为近似的替代模型…</description>
+      <category>AI安全</category>
+      <category>模型窃取</category>
+      <category>机器学习</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>Splunk SPL 安全分析常用语句速查：从原始日志到可上线的告警</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1486-splunk-spl-security-analysis-cheatsheet</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1486-splunk-spl-security-analysis-cheatsheet</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>很多 SOC 的分析工作最终都会落到一行 SPL 上：从海量日志里找出「少数异常」。但 SPL 的灵活性也带来常见问题——搜索跑得慢、字段没对齐、告警误报成灾、同一条规则在不同环境结果完全不同。本文按「检索 → 提取 → 聚合 → 关联 →…</description>
+      <category>检测运营</category>
+      <category>SPL</category>
+      <category>Splunk</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-95858：CircleCI MCP Server 共享令牌模式未认证远程调用的自查与加固</title>
       <link>https://coolerhack.github.io/seclog/#/post/1477-cve-2026-95858-circleci-mcp-unauth-access</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1477-cve-2026-95858-circleci-mcp-unauth-access</guid>
@@ -167,61 +222,6 @@
       <category>检测运营</category>
       <category>ELK</category>
       <category>SIEM</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-93415：HAProxy OpenManager 脚本模板投毒导致节点 root 命令执行的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1462-cve-2026-93415-haproxy-openmanager-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1462-cve-2026-93415-haproxy-openmanager-rce</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>HAProxy OpenManager 是一个用于集中管理和监控 HAProxy 环境的 Web 平台。2026-12-11，NVD 收录了 CVE-2026-93415：该平台在 1.8.10 之前，POST /api/agents/sc…</description>
-      <category>CVE分析</category>
-      <category>HAProxy</category>
-      <category>命令注入</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-141353：NASA Trick 仿真环境变量服务器未认证 RCE 的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1463-cve-2026-141353-nasa-trick-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1463-cve-2026-141353-nasa-trick-rce</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>NASA Trick 是航空航天与科研领域广泛使用的仿真环境框架。2026-12-02，NVD 与 GitHub Advisory 收录了 CVE-2026-141353：Trick 在 25.1.0 之前默认启用「变量服务器（variab…</description>
-      <category>CVE分析</category>
-      <category>Trick</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-144665：Supabase Studio 表编辑器过滤器 SQL 注入的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1464-cve-2026-144665-supabase-studio-sqli</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1464-cve-2026-144665-supabase-studio-sqli</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Supabase Studio 是 Supabase 自托管栈的可视化管理控制台，其中 Table Editor（表编辑器）用于对数据库表进行增删改查。2026-12-04，GitHub Advisory 与 NVD 收录了 CVE-202…</description>
-      <category>CVE分析</category>
-      <category>Supabase</category>
-      <category>SQL注入</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>文件包含进阶：日志投毒、Session 包含与截断绕过（防御视角）</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1465-file-inclusion-advanced</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1465-file-inclusion-advanced</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文件包含（LFI/RFI）的入门篇文章通常止步于 php://filter 读源码、读取 /etc/passwd。但在真实攻防中，攻击者往往用三种「进阶手法」把只读的文件包含升级为代码执行：日志投毒（把 PHP 代码写进可被包含的日志）、S…</description>
-      <category>漏洞原理</category>
-      <category>文件包含</category>
-      <category>PHP</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CRLF 注入与 HTTP 请求走私的原理差异：防守方的识别与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1466-crlf-http-request-smuggling</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1466-crlf-http-request-smuggling</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>CRLF 注入（\r\n，即回车换行）与 HTTP 请求走私（HTTP Request Smuggling）经常被混为一谈：前者是「往协议里塞换行」的注入原语，后者是「前后端对请求边界理解不一致」导致的协议层攻击。二者有交集（走私常借助 C…</description>
-      <category>漏洞原理</category>
-      <category>请求走私</category>
-      <category>HTTP</category>
       <category>2026</category>
     </item>
 </channel></rss>

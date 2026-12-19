@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T01:19:46.249Z",
-  "count": 481,
+  "generatedAt": "2026-12-19T06:32:16.937Z",
+  "count": 486,
   "tagGroups": {
     "其它": [
       {
@@ -272,7 +272,15 @@
         "count": 1
       },
       {
+        "tag": "缓冲区溢出",
+        "count": 1
+      },
+      {
         "tag": "会话处理",
+        "count": 1
+      },
+      {
+        "tag": "机器学习",
         "count": 1
       },
       {
@@ -301,6 +309,10 @@
       },
       {
         "tag": "模型供应链",
+        "count": 1
+      },
+      {
+        "tag": "模型窃取",
         "count": 1
       },
       {
@@ -341,6 +353,10 @@
       },
       {
         "tag": "社会工程",
+        "count": 1
+      },
+      {
+        "tag": "释放后使用",
         "count": 1
       },
       {
@@ -436,6 +452,10 @@
         "count": 1
       },
       {
+        "tag": "Apache",
+        "count": 1
+      },
+      {
         "tag": "Apache Jena Fuseki",
         "count": 1
       },
@@ -513,6 +533,10 @@
       },
       {
         "tag": "CircleCI",
+        "count": 1
+      },
+      {
+        "tag": "Cisco",
         "count": 1
       },
       {
@@ -1000,6 +1024,10 @@
         "count": 1
       },
       {
+        "tag": "Pandora FMS",
+        "count": 1
+      },
+      {
         "tag": "Parse 3 10 0",
         "count": 1
       },
@@ -1149,6 +1177,14 @@
       },
       {
         "tag": "Sparkle 2 2 0",
+        "count": 1
+      },
+      {
+        "tag": "SPL",
+        "count": 1
+      },
+      {
+        "tag": "Splunk",
         "count": 1
       },
       {
@@ -1355,7 +1391,7 @@
     "年份": [
       {
         "tag": "2026",
-        "count": 451
+        "count": 456
       }
     ],
     "厂商/产品": [
@@ -1443,7 +1479,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 375
+        "count": 378
       },
       {
         "tag": "应急响应",
@@ -1451,7 +1487,7 @@
       },
       {
         "tag": "检测运营",
-        "count": 28
+        "count": 29
       },
       {
         "tag": "漏洞原理",
@@ -1463,7 +1499,7 @@
       },
       {
         "tag": "AI安全",
-        "count": 11
+        "count": 12
       },
       {
         "tag": "渗透测试",
@@ -1540,6 +1576,10 @@
         "count": 10
       },
       {
+        "tag": "文件上传",
+        "count": 8
+      },
+      {
         "tag": "Web安全",
         "count": 8
       },
@@ -1549,10 +1589,6 @@
       },
       {
         "tag": "权限治理",
-        "count": 7
-      },
-      {
-        "tag": "文件上传",
         "count": 7
       },
       {
@@ -1606,6 +1642,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1482,
+      "slug": "1482-cve-2026-75789-pandora-itsm-file-upload-rce",
+      "title": "CVE-2026-75789：Pandora ITSM 文件上传任意写导致 RCE 的自查与加固",
+      "date": "2026-12-19",
+      "tags": [
+        "CVE分析",
+        "Pandora FMS",
+        "文件上传",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-15，NVD 收录 CVE-2026-75789，GitHub Advisory 同步公开 GHSA-3gp9-cgx6-2g5h：Pandora ITSM 5.0.109-260603 的文件上传组件未校验目标路径与文件类…",
+      "words": 2365,
+      "readingMinutes": 8,
+      "file": "content/posts/1482-cve-2026-75789-pandora-itsm-file-upload-rce.md"
+    },
+    {
+      "id": 1483,
+      "slug": "1483-cve-2026-131524-cisco-asa-ftd-vpn-rce",
+      "title": "CVE-2026-131524：Cisco ASA/FTD VPN Web 服务器未认证 RCE 的自查与狩猎",
+      "date": "2026-12-19",
+      "tags": [
+        "CVE分析",
+        "Cisco",
+        "缓冲区溢出",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-16，Cisco 发布紧急公告 cisco-sa-asaftd-vpn-rce-r4rHZ4QV，披露 CVE-2026-131524：Secure Firewall ASA 与 FTD 的 VPN Web 服务器在处置内部…",
+      "words": 2473,
+      "readingMinutes": 8,
+      "file": "content/posts/1483-cve-2026-131524-cisco-asa-ftd-vpn-rce.md"
+    },
+    {
+      "id": 1484,
+      "slug": "1484-cve-2026-130807-apache-httpd-mod-ssl-uaf",
+      "title": "CVE-2026-130807：Apache HTTP Server mod_ssl HTTP/2 连接关闭 UAF 的自查与加固",
+      "date": "2026-12-19",
+      "tags": [
+        "CVE分析",
+        "Apache",
+        "释放后使用",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-09，Apache HTTP Server 2.4.72 发布，修复 CVE-2026-130807：modssl 在 HTTP/2 连接进行中遇到 TLS 协议错误、进入连接关闭阶段时存在释放后使用（Use-After-F…",
+      "words": 2083,
+      "readingMinutes": 7,
+      "file": "content/posts/1484-cve-2026-130807-apache-httpd-mod-ssl-uaf.md"
+    },
+    {
+      "id": 1485,
+      "slug": "1485-model-extraction-membership-inference",
+      "title": "模型窃取与成员推断攻击的原理：用自己的模型做一次泄漏评估",
+      "date": "2026-12-19",
+      "tags": [
+        "AI安全",
+        "模型窃取",
+        "机器学习",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "模型即服务（MaaS）把一个原本封闭的模型变成了可调用的 API：调用方提交输入、拿到输出（标签、概率或生成文本）。这带来两类常被忽视的隐私与资产风险：成员推断（判断某条数据是否在训练集里）与模型窃取（通过大量查询训练一个行为近似的替代模型…",
+      "words": 2656,
+      "readingMinutes": 9,
+      "file": "content/posts/1485-model-extraction-membership-inference.md"
+    },
+    {
+      "id": 1486,
+      "slug": "1486-splunk-spl-security-analysis-cheatsheet",
+      "title": "Splunk SPL 安全分析常用语句速查：从原始日志到可上线的告警",
+      "date": "2026-12-19",
+      "tags": [
+        "检测运营",
+        "SPL",
+        "Splunk",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "很多 SOC 的分析工作最终都会落到一行 SPL 上：从海量日志里找出「少数异常」。但 SPL 的灵活性也带来常见问题——搜索跑得慢、字段没对齐、告警误报成灾、同一条规则在不同环境结果完全不同。本文按「检索 → 提取 → 聚合 → 关联 →…",
+      "words": 2161,
+      "readingMinutes": 7,
+      "file": "content/posts/1486-splunk-spl-security-analysis-cheatsheet.md"
+    },
     {
       "id": 1477,
       "slug": "1477-cve-2026-95858-circleci-mcp-unauth-access",
