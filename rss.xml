@@ -5,6 +5,61 @@
     <description>网络安全个人博客 - 攻防笔记、CVE 分析与实战复盘</description>
     <language>zh-CN</language>
     <item>
+      <title>CVE-2026-143945：Node.js V8 JSON.parse 释放后使用漏洞的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1487-cve-2026-143945-nodejs-json-uaf</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1487-cve-2026-143945-nodejs-json-uaf</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-17，OpenJS Foundation 作为 CNA 发布 CVE-2026-143945：Node.js 内置 V8 引擎的 JSON 解析器存在释放后使用（Use-After-Free，CWE-416）。当 JSON.…</description>
+      <category>CVE分析</category>
+      <category>Node.js</category>
+      <category>释放后使用</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-130526：Adobe ColdFusion XXE 任意代码执行漏洞的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1488-cve-2026-130526-coldfusion-xxe-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1488-cve-2026-130526-coldfusion-xxe-rce</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-08，Adobe 发布安全公告 APSB26-192，修复 ColdFusion 的 19 个漏洞，其中最严重的是 CVE-2026-130526：XML 外部实体引用限制不当（XXE，CWE-611），可在当前用户上下文导…</description>
+      <category>CVE分析</category>
+      <category>Adobe ColdFusion</category>
+      <category>XXE</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-138348：Apache Pinot 时序计划反序列化 RCE 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1489-cve-2026-138348-apache-pinot-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1489-cve-2026-138348-apache-pinot-rce</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-17，NVD 收录 CVE-2026-138348：Apache Pinot 1.3.0 至 1.6.0 在时序（time-series）worker 计划反序列化时接受未注册的 plan-node 类型，并允许在时序叶表达…</description>
+      <category>CVE分析</category>
+      <category>Apache Pinot</category>
+      <category>反序列化RCE</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>反序列化一：PHP __wakeup 绕过与 POP 链的成因、检测与加固（防守方视角）</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1490-php-deserialization-wakeup-bypass-pop-chain</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1490-php-deserialization-wakeup-bypass-pop-chain</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>PHP 反序列化漏洞长期位居 Web 高危问题之列。很多人对它的印象停留在「能 RCE」，但对防守方而言，真正需要搞清楚的是三件事：为什么一个 unserialize() 会把数据变成代码、wakeup 绕过到底绕过了什么、以及POP 链是…</description>
+      <category>漏洞原理</category>
+      <category>PHP反序列化</category>
+      <category>POP链</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>反序列化二：Java gadget 链（CommonsCollections）成因逐层拆解与加固（防守方视角）</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1491-java-commonscollections-gadget-defense</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1491-java-commonscollections-gadget-defense</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Java 反序列化漏洞的知名度，很大程度上来自 Apache CommonsCollections（CC）这类gadget 链。对防守方来说，记住某条链的「成品 payload」没有意义——链会过期、库会升级。真正有长期价值的是理解：为什么…</description>
+      <category>漏洞原理</category>
+      <category>Java反序列化</category>
+      <category>gadget链</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-75789：Pandora ITSM 文件上传任意写导致 RCE 的自查与加固</title>
       <link>https://coolerhack.github.io/seclog/#/post/1482-cve-2026-75789-pandora-itsm-file-upload-rce</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1482-cve-2026-75789-pandora-itsm-file-upload-rce</guid>
@@ -167,61 +222,6 @@
       <category>工具实战</category>
       <category>靶场</category>
       <category>网络隔离</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-24224：NVIDIA CUDA-Quantum 命令注入的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1467-cve-2026-24224-cuda-quantum-command-injection</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1467-cve-2026-24224-cuda-quantum-command-injection</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-08，NVIDIA 发布安全公告 5934，修复 CUDA-Quantum（CUDA-Q）量子计算开发平台中的操作系统命令注入漏洞 CVE-2026-24224。CVSS v3.1 9.8（AV:N/AC:L/PR:N/UI…</description>
-      <category>CVE分析</category>
-      <category>NVIDIA</category>
-      <category>命令注入</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-55756：Aerospike Lua UDF 沙箱逃逸的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1468-cve-2026-55756-aerospike-lua-udf-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1468-cve-2026-55756-aerospike-lua-udf-rce</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-10，Aerospike 发布安全公告 AS-2026-005，GitHub Advisory 同步公开 GHSA-6xcw-p55g-prjw：Aerospike Database Server 的 Lua UDF 子系统…</description>
-      <category>CVE分析</category>
-      <category>Aerospike</category>
-      <category>沙箱逃逸</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-149213：Webmin/Usermin 外部认证换行注入的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1469-cve-2026-149213-webmin-extauth-auth-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1469-cve-2026-149213-webmin-extauth-auth-bypass</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-10，研究者公开了 CVE-2026-149213 的技术细节：启用外部认证（extauth）的 Webmin &lt; 2.680、Usermin &lt; 2.580，其 validateexternaluser() 在共享 hel…</description>
-      <category>CVE分析</category>
-      <category>Webmin</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>ATT&amp;CK 战术映射：把告警翻译成攻击链</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1470-attack-tactic-mapping-detection</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1470-attack-tactic-mapping-detection</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>SOC 里最常见的困境是：告警一条条来了，每条都有名字，却看不出「这是一次入侵」。ATT&amp;CK 战术映射就是把单条告警翻译成「攻击者在第几步、用的什么手法」，再按资产与时间拼回攻击链。本文给出一套只用 Python 标准库即可跑通的最小实现…</description>
-      <category>检测运营</category>
-      <category>ATT&amp;CK</category>
-      <category>威胁狩猎</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>ELK Stack 搭建安全日志分析平台：从零跑通一条 SSH 爆破检测</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1471-elk-security-log-platform</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1471-elk-security-log-platform</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>很多团队买了 SIEM，却连「SSH 爆破告警怎么从日志里跑出来」都要靠人工 grep。本文用 Docker Compose 在隔离实验环境里搭一套最小 ELK（Elasticsearch + Kibana + Logstash + Fil…</description>
-      <category>检测运营</category>
-      <category>ELK</category>
-      <category>SIEM</category>
       <category>2026</category>
     </item>
 </channel></rss>

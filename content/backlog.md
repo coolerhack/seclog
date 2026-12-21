@@ -33,8 +33,8 @@
 - [x] SQL 注入全解三：常见 WAF 绕过手法与等价变形 | SQL注入,WAF,绕过
 - [x] 文件包含入门：LFI/RFI 的判定与 php://filter 读源码 | 文件包含,LFI,PHP
 - [x] 文件包含进阶：日志投毒、Session 包含与截断绕过 | 文件包含,日志投毒,PHP
-- [ ] 反序列化一：PHP __wakeup 绕过与 POP 链构造 | 反序列化,PHP,POP链
-- [ ] 反序列化二：Java CommonsCollections gadget 链逐层拆解 | 反序列化,Java,gadget
+- [x] 反序列化一：PHP __wakeup 绕过与 POP 链构造 | 反序列化,PHP,POP链
+- [x] 反序列化二：Java CommonsCollections gadget 链逐层拆解 | 反序列化,Java,gadget
 - [ ] 反序列化三：Python pickle 与 .NET ViewState 反序列化的坑 | 反序列化,Python,.NET
 - [x] SSRF 从原理到云元数据窃取 | SSRF,云安全,元数据
 - [x] XXE 漏洞：从任意文件读取到 SSRF 打内网 | XXE,XML,SSRF
