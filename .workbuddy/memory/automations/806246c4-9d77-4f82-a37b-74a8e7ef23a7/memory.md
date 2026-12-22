@@ -277,3 +277,11 @@
 - 情报来源含 GitHub Advisory（必需来源）、NVD、cve.org、Adobe/Apache/Node.js 官方公告与修复提交，交叉验证；全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP。
 - 构建后 manifest 共 491 篇、最大 id 1491，tagGroups 内容类型含 CVE分析(381)/漏洞原理(29)；冒烟测试 36 通过 / 0 失败。
 - 已提交 68049f9，GitHub 与 Gitee 双远程首次推送即成功，三处 HEAD 一致，工作区干净。台账 `.workbuddy-ai/memory/automations/daily-cve-articles.md` 已更新，下次从 1492 开始。
+
+## 2026-12-23
+- 按规则不因当天已触发而跳过，仅做内容去重；周三栏目轮换（工具与实战 / 工具实战）；新增 id 1492–1496（3 CVE + 2 栏目），与 manifest 491 篇/372 个历史 CVE 及台账无重复，三 CVE 互不重复。
+- CVE：CVE-2026-127507（Oracle Database XDB 预认证 RCE，CVSS 3.1 9.8，GHSA-vq44-xm2j-h6g2，Oracle24Shell，数据库）、CVE-2026-122002（Kong Mesh 全局控制面 KDS 授权缺失签发管理员令牌，CVSS 4.0 9.3，GHSA-87wf-9jvx-vgfp，云基础设施/服务网格）、CVE-2026-121844（Quarkus 路径规范化分歧授权绕过，CVSS 3.1 9.1，GHSA-35q5-8wj7-cjg7，Java 框架/中间件）。
+- 栏目：自建 AD 域环境用于授权安全学习：隔离部署与防御基线核查 / Metasploit 基础：payload 与会话管理在授权测试中的规范与蓝队检测（backlog ③ 两条已标记 - [x]）。
+- 情报来源含 GitHub Advisory（必需来源）、NVD、CVE Program、Oracle CSPUDEC2026、Kong Mesh Changelog、Red Hat RHSA/Bugzilla、Quarkus 官方博客、CERT Polska 233/2026 与公开 PoC 仓库索引；全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP。
+- 构建后 manifest 共 496 篇、最大 id 1496，tagGroups 内容类型含 CVE分析(384)/工具实战(25)；冒烟测试 36 通过 / 0 失败。
+- 已提交 d35d18e，GitHub 与 Gitee 双远程均首次推送成功，工作区干净。台账 `.workbuddy-ai/memory/automations/daily-cve-articles.md` 已更新，下次从 1497 开始。
