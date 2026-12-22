@@ -74,10 +74,10 @@
 - [x] OWASP ZAP 自动化扫描与 API 集成 | ZAP,工具,自动化扫描
 - [x] sqlmap 实战参数速查与误报规避 | sqlmap,工具,SQL注入
 - [x] 用 Docker 搭建漏洞靶场：vulhub 使用指南 | 靶场,Docker,vulhub
-- [ ] 自建 AD 域环境用于内网渗透学习 | 靶场,AD,内网
+- [x] 自建 AD 域环境用于内网渗透学习 | 靶场,AD,内网
 - [x] 靶机网络隔离：用 VirtualBox/VMware 搭建安全实验环境 | 靶场,网络隔离,环境
 - [x] Nmap 在授权测试中的高级用法 | Nmap,工具,信息收集
-- [ ] Metasploit 基础：从 payload 到会话管理 | Metasploit,工具,渗透测试
+- [x] Metasploit 基础：从 payload 到会话管理 | Metasploit,工具,渗透测试
 - [x] 密码学工程实践：对称加密、非对称加密与哈希的正确用法 | 密码学,工程实践,开发
 
 ## ④ AI 安全（标签：AI安全）

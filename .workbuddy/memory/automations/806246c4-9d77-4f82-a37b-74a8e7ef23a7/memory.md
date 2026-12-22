@@ -269,3 +269,11 @@
 - 情报含 GitHub Advisory（必需来源）、Cisco 官方公告、CVE.org、NVD、CISA KEV、Apache oss-security 及多家安全厂商交叉验证；3 个 CVE 均经 WebSearch 实时核实为真实编号；全部防御/教学导向，无武器化 EXP。
 - 构建后 manifest 共 486 篇、最大 id 1486，tagGroups 内容类型含 CVE分析/检测运营/AI安全；冒烟测试 36 通过 / 0 失败。
 - 已提交并推送 GitHub 与 Gitee 双远程。台账已更新，下次从 id 1487 开始。
+
+## 2026-12-21
+- 按规则不因当天已触发而跳过，仅做内容去重；周一栏目轮换（漏洞技术深度 / 漏洞原理）；新增 id 1487–1491（3 CVE + 2 栏目），与 manifest 486 篇/366 个历史 CVE 及台账无重复，三 CVE 互不重复。
+- CVE：CVE-2026-143945（Node.js 26.x V8 JSON.parse UAF，CVSS 3.0 9.8，GHSA-x786-6gw9-p85p，修复 26.15.1）、CVE-2026-130526（Adobe ColdFusion XXE 任意代码执行，CVSS 3.1 10.0，APSB26-192，修复 CF2025 U15/CF2023 U27）、CVE-2026-138348（Apache Pinot 时序反序列化/Groovy RCE，CVSS 3.1 8.8，修复 1.6.1），覆盖运行时/Web应用服务器/数据库三个技术栈。
+- 栏目：反序列化一 PHP __wakeup 绕过与 POP 链 / 反序列化二 Java CommonsCollections gadget 链（均取自 backlog ① 漏洞技术深度，标签「漏洞原理」，两条已标记 - [x]）。
+- 情报来源含 GitHub Advisory（必需来源）、NVD、cve.org、Adobe/Apache/Node.js 官方公告与修复提交，交叉验证；全部防御/教学导向，含自查命令、检测规则、修复与授权声明，无武器化 EXP。
+- 构建后 manifest 共 491 篇、最大 id 1491，tagGroups 内容类型含 CVE分析(381)/漏洞原理(29)；冒烟测试 36 通过 / 0 失败。
+- 已提交 68049f9，GitHub 与 Gitee 双远程首次推送即成功，三处 HEAD 一致，工作区干净。台账 `.workbuddy-ai/memory/automations/daily-cve-articles.md` 已更新，下次从 1492 开始。

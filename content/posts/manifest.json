@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T08:56:22.918Z",
-  "count": 491,
+  "generatedAt": "2026-12-22T23:40:13.616Z",
+  "count": 496,
   "tagGroups": {
     "其它": [
       {
@@ -54,6 +54,10 @@
       {
         "tag": "WAF",
         "count": 4
+      },
+      {
+        "tag": "靶场",
+        "count": 3
       },
       {
         "tag": "拒绝服务",
@@ -114,10 +118,6 @@
       {
         "tag": "Tenda RX3",
         "count": 3
-      },
-      {
-        "tag": "靶场",
-        "count": 2
       },
       {
         "tag": "检测工程",
@@ -360,6 +360,10 @@
         "count": 1
       },
       {
+        "tag": "授权测试",
+        "count": 1
+      },
+      {
         "tag": "授权码流程",
         "count": 1
       },
@@ -429,6 +433,10 @@
       },
       {
         "tag": "自动化扫描",
+        "count": 1
+      },
+      {
+        "tag": "Active Directory",
         "count": 1
       },
       {
@@ -812,6 +820,10 @@
         "count": 1
       },
       {
+        "tag": "Kong Mesh",
+        "count": 1
+      },
+      {
         "tag": "LabelU",
         "count": 1
       },
@@ -913,6 +925,10 @@
       },
       {
         "tag": "Mendix OIDC Provider",
+        "count": 1
+      },
+      {
+        "tag": "Metasploit",
         "count": 1
       },
       {
@@ -1032,6 +1048,10 @@
         "count": 1
       },
       {
+        "tag": "Oracle Database",
+        "count": 1
+      },
+      {
         "tag": "OWASP ZAP",
         "count": 1
       },
@@ -1113,6 +1133,10 @@
       },
       {
         "tag": "Proxy Addr",
+        "count": 1
+      },
+      {
+        "tag": "Quarkus",
         "count": 1
       },
       {
@@ -1415,7 +1439,7 @@
     "年份": [
       {
         "tag": "2026",
-        "count": 461
+        "count": 466
       }
     ],
     "厂商/产品": [
@@ -1503,7 +1527,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 381
+        "count": 384
       },
       {
         "tag": "应急响应",
@@ -1519,7 +1543,7 @@
       },
       {
         "tag": "工具实战",
-        "count": 23
+        "count": 25
       },
       {
         "tag": "AI安全",
@@ -1565,7 +1589,7 @@
       },
       {
         "tag": "认证绕过",
-        "count": 51
+        "count": 52
       },
       {
         "tag": "XSS",
@@ -1577,11 +1601,11 @@
       },
       {
         "tag": "内存破坏",
-        "count": 39
+        "count": 40
       },
       {
         "tag": "越权访问",
-        "count": 26
+        "count": 27
       },
       {
         "tag": "命令注入",
@@ -1666,6 +1690,101 @@
     ]
   },
   "posts": [
+    {
+      "id": 1492,
+      "slug": "1492-cve-2026-127507-oracle-xdb-prereauth-rce",
+      "title": "CVE-2026-127507（Oracle24Shell）：Oracle XML DB 预认证 RCE 的自查与加固",
+      "date": "2026-12-23",
+      "tags": [
+        "CVE分析",
+        "Oracle Database",
+        "内存破坏",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-15，Oracle 在 2026 年 12 月 Critical Security Patch Update（CSPU）中修复了 CVE-2026-127507，研究团队 Xint 将其命名为 Oracle24Shell：O…",
+      "words": 2489,
+      "readingMinutes": 8,
+      "file": "content/posts/1492-cve-2026-127507-oracle-xdb-prereauth-rce.md"
+    },
+    {
+      "id": 1493,
+      "slug": "1493-cve-2026-122002-kong-mesh-kds-auth-bypass",
+      "title": "CVE-2026-122002：Kong Mesh 全局控制面授权缺失的管理员令牌签发风险与加固",
+      "date": "2026-12-23",
+      "tags": [
+        "CVE分析",
+        "Kong Mesh",
+        "越权访问",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-16，Kong 作为 CNA 发布 CVE-2026-122002：Kong Mesh 全局控制面（Global Control Plane）对 KDS（Kong Discovery Service）连接缺少授权检查，能够建…",
+      "words": 2073,
+      "readingMinutes": 7,
+      "file": "content/posts/1493-cve-2026-122002-kong-mesh-kds-auth-bypass.md"
+    },
+    {
+      "id": 1494,
+      "slug": "1494-cve-2026-121844-quarkus-path-auth-bypass",
+      "title": "CVE-2026-121844：Quarkus HTTP 路径规范化分歧导致授权绕过的自查与加固",
+      "date": "2026-12-23",
+      "tags": [
+        "CVE分析",
+        "Quarkus",
+        "认证绕过",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-11，Red Hat 发布 CVE-2026-121844：Quarkus HTTP 安全层（quarkus-vertx-http）与 Quarkus REST 路由器对特殊字符 URL 的规范化顺序不同，攻击者可构造带编码…",
+      "words": 2231,
+      "readingMinutes": 7,
+      "file": "content/posts/1494-cve-2026-121844-quarkus-path-auth-bypass.md"
+    },
+    {
+      "id": 1495,
+      "slug": "1495-ad-lab-isolated-deployment-defense-baseline",
+      "title": "自建 AD 域环境用于授权安全学习：隔离部署与防御基线核查",
+      "date": "2026-12-23",
+      "tags": [
+        "工具实战",
+        "Active Directory",
+        "靶场",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Active Directory（AD）是企业身份与权限的核心，也是攻防教学中最容易被「只讲攻击工具、不讲环境与防御」带偏的主题。本文从防守方与实验管理员视角出发，讲清楚如何在完全隔离的授权靶场里自建一套最小 AD 域，并用可执行命令完成域…",
+      "words": 2414,
+      "readingMinutes": 8,
+      "file": "content/posts/1495-ad-lab-isolated-deployment-defense-baseline.md"
+    },
+    {
+      "id": 1496,
+      "slug": "1496-metasploit-payload-session-defense-detection",
+      "title": "Metasploit 基础：payload 与会话管理在授权测试中的规范与蓝队检测",
+      "date": "2026-12-23",
+      "tags": [
+        "工具实战",
+        "Metasploit",
+        "授权测试",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "Metasploit Framework 是安全团队最熟悉的渗透测试框架之一，但对防守方而言，它的价值不只是「知道对手会用什么」，更在于理解 payload 的分类与会话生命周期会留下哪些可检测的痕迹。本文从授权测试规范与蓝队检测双视角讲清…",
+      "words": 2699,
+      "readingMinutes": 9,
+      "file": "content/posts/1496-metasploit-payload-session-defense-detection.md"
+    },
     {
       "id": 1487,
       "slug": "1487-cve-2026-143945-nodejs-json-uaf",
