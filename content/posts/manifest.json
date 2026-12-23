@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T23:40:13.616Z",
-  "count": 496,
+  "generatedAt": "2026-12-23T09:33:22.170Z",
+  "count": 501,
   "tagGroups": {
     "其它": [
       {
@@ -17,7 +17,7 @@
       },
       {
         "tag": "LLM",
-        "count": 6
+        "count": 7
       },
       {
         "tag": "反序列化RCE",
@@ -68,6 +68,10 @@
         "count": 3
       },
       {
+        "tag": "沙箱逃逸",
+        "count": 3
+      },
+      {
         "tag": "文件包含",
         "count": 3
       },
@@ -85,6 +89,10 @@
       },
       {
         "tag": "HPE Networking",
+        "count": 3
+      },
+      {
+        "tag": "Linux Kernel",
         "count": 3
       },
       {
@@ -121,10 +129,6 @@
       },
       {
         "tag": "检测工程",
-        "count": 2
-      },
-      {
-        "tag": "沙箱逃逸",
         "count": 2
       },
       {
@@ -181,10 +185,6 @@
       },
       {
         "tag": "JWT",
-        "count": 2
-      },
-      {
-        "tag": "Linux Kernel",
         "count": 2
       },
       {
@@ -365,6 +365,10 @@
       },
       {
         "tag": "授权码流程",
+        "count": 1
+      },
+      {
+        "tag": "输出处理",
         "count": 1
       },
       {
@@ -1216,6 +1220,10 @@
         "count": 1
       },
       {
+        "tag": "SolarWinds Web Help Desk",
+        "count": 1
+      },
+      {
         "tag": "SOP",
         "count": 1
       },
@@ -1439,16 +1447,16 @@
     "年份": [
       {
         "tag": "2026",
-        "count": 466
+        "count": 471
       }
     ],
     "厂商/产品": [
       {
-        "tag": "网络设备",
-        "count": 5
+        "tag": "Node.js",
+        "count": 6
       },
       {
-        "tag": "Node.js",
+        "tag": "网络设备",
         "count": 5
       },
       {
@@ -1527,7 +1535,7 @@
     "内容类型": [
       {
         "tag": "CVE分析",
-        "count": 384
+        "count": 387
       },
       {
         "tag": "应急响应",
@@ -1547,7 +1555,7 @@
       },
       {
         "tag": "AI安全",
-        "count": 12
+        "count": 14
       },
       {
         "tag": "渗透测试",
@@ -1593,15 +1601,15 @@
       },
       {
         "tag": "XSS",
-        "count": 44
+        "count": 45
       },
       {
         "tag": "RCE",
-        "count": 41
+        "count": 42
       },
       {
         "tag": "内存破坏",
-        "count": 40
+        "count": 41
       },
       {
         "tag": "越权访问",
@@ -1652,12 +1660,12 @@
         "count": 4
       },
       {
-        "tag": "XXE",
+        "tag": "信息泄露",
         "count": 4
       },
       {
-        "tag": "信息泄露",
-        "count": 3
+        "tag": "XXE",
+        "count": 4
       },
       {
         "tag": "密码学",
@@ -1784,6 +1792,101 @@
       "words": 2699,
       "readingMinutes": 9,
       "file": "content/posts/1496-metasploit-payload-session-defense-detection.md"
+    },
+    {
+      "id": 1497,
+      "slug": "1497-cve-2026-103934-enclave-vm-sandbox-escape",
+      "title": "CVE-2026-103934（@enclave-vm/core）：Node.js 沙箱逃逸的自查与加固",
+      "date": "2026-12-23",
+      "tags": [
+        "CVE分析",
+        "Node.js",
+        "沙箱逃逸",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-08，NVD 收录了 CVE-2026-103934；次日 GitHub Advisory Database 同步了 GHSA-r2vf-x7cg-3g52 条目（CVSS v4.0 10.0 Critical，CWE-69…",
+      "words": 2200,
+      "readingMinutes": 7,
+      "file": "content/posts/1497-cve-2026-103934-enclave-vm-sandbox-escape.md"
+    },
+    {
+      "id": 1498,
+      "slug": "1498-cve-2026-28333-solarwinds-whd-rce",
+      "title": "CVE-2026-28333（SolarWinds Web Help Desk）：已认证 RCE 的自查与加固",
+      "date": "2026-12-23",
+      "tags": [
+        "CVE分析",
+        "SolarWinds Web Help Desk",
+        "RCE",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-10，SolarWinds 发布 Web Help Desk（WHD）2026.4 版本，修复了 CVE-2026-28333：应用在处理注入的恶意载荷时存在远程代码执行缺陷，需要用户身份验证（CVSS v3.1 9.9 C…",
+      "words": 2181,
+      "readingMinutes": 7,
+      "file": "content/posts/1498-cve-2026-28333-solarwinds-whd-rce.md"
+    },
+    {
+      "id": 1499,
+      "slug": "1499-cve-2026-143204-linux-tcp-use-after-rebirth",
+      "title": "CVE-2026-143204（Use-After-Rebirth）：Linux TCP 本地提权的自查与加固",
+      "date": "2026-12-23",
+      "tags": [
+        "CVE分析",
+        "Linux Kernel",
+        "内存破坏",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "2026-12-03，NVD 收录了 Linux 内核 CVE-2026-143204（kernel.org CNA，CVSS v3.1 7.8 High）；12 月 9 日，研究者 Hyunwoo Kim（@v4bel）在 oss-sec…",
+      "words": 2408,
+      "readingMinutes": 8,
+      "file": "content/posts/1499-cve-2026-143204-linux-tcp-use-after-rebirth.md"
+    },
+    {
+      "id": 1500,
+      "slug": "1500-ai-unsafe-output-xss-command-injection",
+      "title": "AI 应用的不安全输出处理与 XSS/命令注入：从渲染到执行的全链路防守",
+      "date": "2026-12-23",
+      "tags": [
+        "AI安全",
+        "输出处理",
+        "XSS",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "很多团队把 Prompt 注入当成 AI 应用的唯一安全议题，却忽略了模型输出落地的那一公里：LLM 生成的 HTML 被直接 innerHTML 渲染、生成的 shell 命令被直接 subprocess(shell=True) 执行、生…",
+      "words": 2267,
+      "readingMinutes": 8,
+      "file": "content/posts/1500-ai-unsafe-output-xss-command-injection.md"
+    },
+    {
+      "id": 1501,
+      "slug": "1501-llm-sensitive-information-exposure",
+      "title": "LLM 应用中的敏感信息泄露面：从提示词到日志的全链路收敛",
+      "date": "2026-12-23",
+      "tags": [
+        "AI安全",
+        "信息泄露",
+        "LLM",
+        "2026"
+      ],
+      "status": "published",
+      "author": "K4",
+      "cover": "null",
+      "excerpt": "LLM 应用的敏感信息泄露往往不发生在\"模型被攻破\"的戏剧性瞬间，而是散落在最平庸的工程细节里：系统提示词里硬编码的 API Key、检索增强（RAG）把超出权限的文档塞进上下文、调试日志把完整请求与响应原样落盘、错误堆栈把向量库连接串返回…",
+      "words": 2531,
+      "readingMinutes": 8,
+      "file": "content/posts/1501-llm-sensitive-information-exposure.md"
     },
     {
       "id": 1487,

@@ -60,6 +60,61 @@
       <category>2026</category>
     </item>
     <item>
+      <title>CVE-2026-103934（@enclave-vm/core）：Node.js 沙箱逃逸的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1497-cve-2026-103934-enclave-vm-sandbox-escape</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1497-cve-2026-103934-enclave-vm-sandbox-escape</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-08，NVD 收录了 CVE-2026-103934；次日 GitHub Advisory Database 同步了 GHSA-r2vf-x7cg-3g52 条目（CVSS v4.0 10.0 Critical，CWE-69…</description>
+      <category>CVE分析</category>
+      <category>Node.js</category>
+      <category>沙箱逃逸</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-28333（SolarWinds Web Help Desk）：已认证 RCE 的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1498-cve-2026-28333-solarwinds-whd-rce</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1498-cve-2026-28333-solarwinds-whd-rce</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-10，SolarWinds 发布 Web Help Desk（WHD）2026.4 版本，修复了 CVE-2026-28333：应用在处理注入的恶意载荷时存在远程代码执行缺陷，需要用户身份验证（CVSS v3.1 9.9 C…</description>
+      <category>CVE分析</category>
+      <category>SolarWinds Web Help Desk</category>
+      <category>RCE</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>CVE-2026-143204（Use-After-Rebirth）：Linux TCP 本地提权的自查与加固</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1499-cve-2026-143204-linux-tcp-use-after-rebirth</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1499-cve-2026-143204-linux-tcp-use-after-rebirth</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-03，NVD 收录了 Linux 内核 CVE-2026-143204（kernel.org CNA，CVSS v3.1 7.8 High）；12 月 9 日，研究者 Hyunwoo Kim（@v4bel）在 oss-sec…</description>
+      <category>CVE分析</category>
+      <category>Linux Kernel</category>
+      <category>内存破坏</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>AI 应用的不安全输出处理与 XSS/命令注入：从渲染到执行的全链路防守</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1500-ai-unsafe-output-xss-command-injection</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1500-ai-unsafe-output-xss-command-injection</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>很多团队把 Prompt 注入当成 AI 应用的唯一安全议题，却忽略了模型输出落地的那一公里：LLM 生成的 HTML 被直接 innerHTML 渲染、生成的 shell 命令被直接 subprocess(shell=True) 执行、生…</description>
+      <category>AI安全</category>
+      <category>输出处理</category>
+      <category>XSS</category>
+      <category>2026</category>
+    </item>
+    <item>
+      <title>LLM 应用中的敏感信息泄露面：从提示词到日志的全链路收敛</title>
+      <link>https://coolerhack.github.io/seclog/#/post/1501-llm-sensitive-information-exposure</link>
+      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1501-llm-sensitive-information-exposure</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>LLM 应用的敏感信息泄露往往不发生在&quot;模型被攻破&quot;的戏剧性瞬间，而是散落在最平庸的工程细节里：系统提示词里硬编码的 API Key、检索增强（RAG）把超出权限的文档塞进上下文、调试日志把完整请求与响应原样落盘、错误堆栈把向量库连接串返回…</description>
+      <category>AI安全</category>
+      <category>信息泄露</category>
+      <category>LLM</category>
+      <category>2026</category>
+    </item>
+    <item>
       <title>CVE-2026-143945：Node.js V8 JSON.parse 释放后使用漏洞的自查与加固</title>
       <link>https://coolerhack.github.io/seclog/#/post/1487-cve-2026-143945-nodejs-json-uaf</link>
       <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1487-cve-2026-143945-nodejs-json-uaf</guid>
@@ -167,61 +222,6 @@
       <category>检测运营</category>
       <category>SPL</category>
       <category>Splunk</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-95858：CircleCI MCP Server 共享令牌模式未认证远程调用的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1477-cve-2026-95858-circleci-mcp-unauth-access</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1477-cve-2026-95858-circleci-mcp-unauth-access</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-09，NVD 收录 CVE-2026-95858；GitHub Advisory 同步公开 GHSA-xv5j-cwgj-22r4（Reviewed，2026-12-11 更新）：@circleci/mcp-server-c…</description>
-      <category>CVE分析</category>
-      <category>CircleCI</category>
-      <category>认证绕过</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-118158：Microsoft Exchange Server 释放后使用未授权 RCE 的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1478-cve-2026-118158-exchange-uaf-rce</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1478-cve-2026-118158-exchange-uaf-rce</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-08（12 月补丁星期二），NVD 收录 CVE-2026-118158：Microsoft Exchange Server 存在释放后使用（Use-After-Free，UAF）缺陷，未经授权的远程攻击者可借此在网络上执行…</description>
-      <category>CVE分析</category>
-      <category>Microsoft Exchange</category>
-      <category>UAF-RCE</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>CVE-2026-130175：Snipe-IT FMCS 租户隔离绕过的自查与加固</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1479-cve-2026-130175-snipeit-fmcs-tenant-bypass</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1479-cve-2026-130175-snipeit-fmcs-tenant-bypass</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-09，NVD 收录 CVE-2026-130175，GitHub Advisory 同步公开 GHSA-8hq6-r8cw-gqwh：Snipe-IT（IT 资产/许可证管理系统）在 8.7.0 至 8.8.0 之前，严格 …</description>
-      <category>CVE分析</category>
-      <category>Snipe-IT</category>
-      <category>越权</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>恶意 MCP Server 的识别与隔离：从供应链入口到运行时的防守清单</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1480-malicious-mcp-server-detection-isolation</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1480-malicious-mcp-server-detection-isolation</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description>MCP（Model Context Protocol）让 AI 客户端把本地或远程的「工具服务器」接入模型，工具描述、参数 schema 和执行逻辑都由 MCP Server 提供。这也带来一个新的供应链面：你接入的 MCP Server …</description>
-      <category>AI安全</category>
-      <category>MCP供应链</category>
-      <category>工具投毒</category>
-      <category>2026</category>
-    </item>
-    <item>
-      <title>模型供应链安全：模型投毒与后门触发词的原理与防御落地</title>
-      <link>https://coolerhack.github.io/seclog/#/post/1481-model-supply-chain-poisoning-backdoor</link>
-      <guid isPermaLink="true">https://coolerhack.github.io/seclog/#/post/1481-model-supply-chain-poisoning-backdoor</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description>很多团队把「从 Hugging Face 拉一个模型 / 用某个微调权重」当成普通的依赖安装，但模型文件本身就是可执行代码的载体：PyTorch 的 .bin 可用 torch.load 反序列化出任意对象，.safetensors 虽只存…</description>
-      <category>AI安全</category>
-      <category>模型供应链</category>
-      <category>后门触发词</category>
       <category>2026</category>
     </item>
 </channel></rss>
